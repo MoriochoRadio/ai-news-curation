@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The AI Brief — 2026년 11월 29일</title>
+<link rel="stylesheet" href="../assets/style.css" />
+
+<style>
+.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
+  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
+  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
+.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
+  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
+.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
+  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
+.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
+body.has-tb{padding-top:52px;}
+mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
+#goog-gt-tt,#goog-te-banner{display:none!important;}
+.goog-te-gadget{font-size:0!important;}
+.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
+  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
+</style>
+
+</head>
+<body>
+
+<div class="tb-fixed">
+  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
+  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
+  <div id="gt-mount"></div>
+</div>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand">The AI Brief</div>
+    <div class="issue-date">2026년 11월 29일</div>
+    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
+    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
+  </header>
+
+  
+    <section class="block tldr">
+      <header class="block-head">
+        <h2>한눈에 요약</h2>
+        <span class="block-sub">TL;DR</span>
+      </header>
+      <div class="block-body">
+        <p class="tldr-count">트렌딩 <b>5</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
+        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> SessionGraph: Visualize all your coding agent sessions in one interactive graph</li><li><span class="tldr-tag">논문 픽</span> Attack Policy Selection can Mislead Monitor Evaluators</li><li><span class="tldr-tag">프로젝트 픽</span> clipy-recorder/clipy</li></ul>
+      </div>
+    </section>
+  
+    <section class="block" data-section="trending">
+      <header class="block-head">
+        <h2>트렌딩</h2>
+        <span class="block-sub">지금 주목받는 AI 이야기</span>
+      </header>
+      <div class="block-body"><div class="grid">
+    <article class="card">
+      <a class="card-title" href="https://sessiongraph.ai/" target="_blank" rel="noopener">SessionGraph: Visualize all your coding agent sessions in one interactive graph</a>
+      <p class="item-desc">SessionGraph는 모든 코딩 에이전트 세션을 하나의 인터랙티브 그래프로 시각화해 디버깅과 워크플로 분석을 한눈에 가능하게 한다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 79 · 💬 33</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://fleetlayer.ai/" target="_blank" rel="noopener">Show HN: Fleetlayer – Framework for running many AI agents on multiple machines</a>
+      <p class="item-desc">Fleetlayer는 다수의 머신에서 수많은 AI 에이전트를 손쉽게 실행·관리할 수 있는 프레임워크로 대규모 자율 시스템 구축을 가속화한다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 31 · 💬 21</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/earendil-works/pi/pull/12614" target="_blank" rel="noopener">Google adding official Google AI plan support to Pi coding agent</a>
+      <p class="item-desc">구글이 Pi 코딩 에이전트에 공식 Google AI 플랜 지원을 추가해 클라우드 기반 모델 활용과 엔터프라이즈급 보안을 강화한다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 30 · 💬 6</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://www.theguardian.com/business/2026/nov/27/ai-agent-cardless-transaction-pizza-papa-john-uk-fca-truelayer" target="_blank" rel="noopener">Pizza history: AI agent&#x27;s cardless purchase is a first for UK</a>
+      <p class="item-desc">영국 최초로 AI 에이전트가 카드 없이 피자를 주문·결제한 사례가 등장해 무인 상거래와 자율 결제 기술의 실용화를 입증했다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 20 · 💬 45</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://news.ycombinator.com/item?id=50672702" target="_blank" rel="noopener">I was hired by an AI agent</a>
+      <p class="item-desc">AI 에이전트가 직접 채용 프로세스를 수행해 사람을 고용한 첫 사례로, 자율적 인재 선발과 HR 자동화의 새 지평을 열었다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 15 · 💬 19</span><span class="src">HackerNews</span></div>
+    </article></div></div>
+    </section>
+  
+    <section class="block" data-section="papers">
+      <header class="block-head">
+        <h2>논문</h2>
+        <span class="block-sub">새로 나온 연구</span>
+      </header>
+      <div class="block-body"><div class="rows">
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2611.34934v1" target="_blank" rel="noopener">Attack Policy Selection can Mislead Monitor Evaluators</a>
+        <p class="item-desc">AI monitors, classifiers that flag dangerous behaviour by AI agents, are often evaluated against transcripts generated by attack policies acting as proxies for dangerous behaviour in deployment. We evaluate an ex-production OpenAI monitor as a case study and find that measured fa</p>
+        <div class="card-foot"><span class="byline">Charlie Griffin, Oliver Makins, Asa Cooper Stickland</span><span class="date">2026-11-25</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2611.34754v1" target="_blank" rel="noopener">AutoRSP: An AI Agent for Radar Sensing Pipeline Design</a>
+        <p class="item-desc">Radar sensing demands a pipeline that is well-thought-out across hardware and software. We ask whether an AI agent can automatically design radar sensing pipelines at a fraction of the time, cost, and expertise that current practice needs. We present AutoRSP, an agent that embeds</p>
+        <div class="card-foot"><span class="byline">Zhi Zheng, Xincheng Xie, Avery Gump</span><span class="date">2026-11-25</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2611.34646v1" target="_blank" rel="noopener">REE: A Scientific Research Entrance Exam for AI Agents</a>
+        <p class="item-desc">Autonomous research agents are emerging as a promising approach to scientific problem-solving across disciplines, owing to their growing ability to improve a solution through repeated experiments. Evaluating this ability requires benchmarks that pose open-ended research problems </p>
+        <div class="card-foot"><span class="byline">Zeqi Zhou, Minghao Liu, Jiarui Liu</span><span class="date">2026-11-25</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2611.34536v1" target="_blank" rel="noopener">Kant-Q: A Q-Learning Algorithm for Kantian Equilibrium in Symmetric Markov Games</a>
+        <p class="item-desc">AI agents increasingly interact with one another, and many of these interactions are mixed-motive games, which have posed a persistent challenge for learning algorithms. Most multi-agent reinforcement learning (MARL) algorithms are designed to reach Nash equilibria, yet in many s</p>
+        <div class="card-foot"><span class="byline">Rishi Bharadwaj, Sujit Gujar, Yadati Narahari</span><span class="date">2026-11-25</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2611.33926v1" target="_blank" rel="noopener">Connecting AI Agents to Live Discrete Element Simulations via the Model Context Protocol</a>
+        <p class="item-desc">This paper describes a Model Context Protocol (MCP) server through which a general-purpose AI agent operates a discrete element engine, commercial or open-source, while the simulation runs. The agent submits a long simulation to the engine and, while it computes, reads the runnin</p>
+        <div class="card-foot"><span class="byline">Yusong Han, Ryosuke Uzuoka, Kyohei Ueda</span><span class="date">2026-11-25</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2611.33513v1" target="_blank" rel="noopener">Learning to Reason in Real-Time</a>
+        <p class="item-desc">AI agents that operate in the real world must reason correctly and on-time, yet they currently do not account for how time should alter their reasoning. Modern agents learn to do tasks in environments that are entirely synchronous: where the world waits for the agent to act befor</p>
+        <div class="card-foot"><span class="byline">Xavier Schneider, Benjamin Schneider, Sun Sun</span><span class="date">2026-11-24</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2611.33459v1" target="_blank" rel="noopener">AI-human hybrid conversations: Can AI Agents Improve Discourse Quality?</a>
+        <p class="item-desc">Conversations are central to how people exchange information, share experiences, and develop collective understanding. Yet, across conversational settings, discussions often suffer from uneven participation, unanswered contributions, and a narrow range of perspectives. As generat</p>
+        <div class="card-foot"><span class="byline">Ishita Chakraborty, Xingjian You, Shrabastee Banerjee</span><span class="date">2026-11-24</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2611.33394v1" target="_blank" rel="noopener">Confidence scores for gated automation of large language models</a>
+        <p class="item-desc">AI agents built on large language models (LLMs) demonstrate strong capabilities in automated decision-making. However, LLMs may produce incorrect answers with high confidence, limiting their applicability in decisions that affect individuals and organizations. Reliable confidence</p>
+        <div class="card-foot"><span class="byline">Luiz G. A. Alves, Aaron Vermeersch</span><span class="date">2026-11-24</span><span class="src">ArXiv</span></div>
+      </div>
+    </article></div></div>
+    </section>
+  
+    <section class="block" data-section="tools">
+      <header class="block-head">
+        <h2>오픈소스</h2>
+        <span class="block-sub">움직이는 프로젝트</span>
+      </header>
+      <div class="block-body"><div class="grid">
+    <article class="card">
+      <a class="card-title" href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy-recorder/clipy</a>
+      <p class="item-desc">The AI-native screen recorder. Record your screen and talk; the people you share it with and your AI agents both get it.</p>
+      <div class="card-foot"><span class="badges">★ 591 · Rust</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/erkamyaman/unslop-anything" target="_blank" rel="noopener">erkamyaman/unslop-anything</a>
+      <p class="item-desc">Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites.</p>
+      <div class="card-foot"><span class="badges">★ 506 · JavaScript</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/hridaya423/phonedriver" target="_blank" rel="noopener">hridaya423/phonedriver</a>
+      <p class="item-desc">MCP server and CLI that lets AI agents (Claude Code, Codex, Cursor) see and control Android phones and iPhones. Reads the screen as text. Asks before it pays.</p>
+      <div class="card-foot"><span class="badges">★ 432 · Rust</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/sii-nex/Nex-N2.6" target="_blank" rel="noopener">sii-nex/Nex-N2.6</a>
+      <p class="item-desc">Nex-N2.6: Multimodal Agentic Model for Computer Use and Long-Horizon Workflows</p>
+      <div class="card-foot"><span class="badges">★ 29</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/andykear/Peer" target="_blank" rel="noopener">andykear/Peer</a>
+      <p class="item-desc">Peer makes Claude act like an experienced colleague you can use as a sounding board, so you can work through ideas and problems without the frustrating AI habits of echoing you back, flattering you, agreeing too easily and shotgunning lists at you. It holds its view when you push back without a reason, and changes it when you give one.</p>
+      <div class="card-foot"><span class="badges">★ 28 · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/NVIDIA-BioNeMo/BioReason-Pro-2" target="_blank" rel="noopener">NVIDIA-BioNeMo/BioReason-Pro-2</a>
+      <p class="item-desc">BioReason-Pro 2: Multimodal Reasoning LLM for Protein Function Prediction</p>
+      <div class="card-foot"><span class="badges">★ 24 · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/fujc683/qwen4-max-api" target="_blank" rel="noopener">fujc683/qwen4-max-api</a>
+      <p class="item-desc">Qwen4 Max API: chat completions, streaming defaults and reasoning tokens.</p>
+      <div class="card-foot"><span class="badges">★ 19</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/swagshaw/verispoof" target="_blank" rel="noopener">swagshaw/verispoof</a>
+      <p class="item-desc">VeriSpoof: one audio LLM for speech deepfake detection, source verification and grounded reasoning</p>
+      <div class="card-foot"><span class="badges">★ 18 · Python</span><span class="src">GitHub</span></div>
+    </article></div></div>
+    </section>
+
+  <footer class="site-foot">
+    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
+    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var b=document.body; b.classList.add('has-tb');
+  // 다크모드
+  var dt=document.getElementById('darkToggle');
+  var saved=localStorage.getItem('aibrief-theme');
+  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
+  dt.addEventListener('click',function(){
+    var dark=dt.textContent.indexOf('라이트')===-1;
+    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
+    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
+  });
+  // 검색 (호 내 하이라이팅 + 필터)
+  var s=document.getElementById('siteSearch');
+  s.addEventListener('input',function(){
+    var q=s.value.trim().toLowerCase();
+    var cards=document.querySelectorAll('.card,.row');
+    cards.forEach(function(c){
+      var t=c.textContent.toLowerCase();
+      var hit=!q||t.indexOf(q)>-1;
+      c.style.display=hit?'':'none';
+      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
+      if(q&&hit){var tt=c.innerHTML;
+        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
+    });
+    document.querySelectorAll('.block').forEach(function(bl){
+      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
+      bl.style.display=(q&&!any)?'none':'';
+    });
+  });
+  // Google 번역 위젯 (키 불필요)
+  var g=document.createElement('script');
+  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
+  window.__aibT=function(){
+    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
+    var sel=document.querySelector('#gt-mount .goog-te-combo');
+    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
+  };
+  document.body.appendChild(g);
+})();
+</script>
+
+</body>
+</html>
