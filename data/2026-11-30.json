@@ -1,0 +1,201 @@
+{
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T12:29:17+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 3,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 3
+    }
+  ],
+  "trending": [
+    {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "source": "HackerNews",
+      "points": 92,
+      "comments": 87,
+      "author": "whatisthiseven",
+      "date": "2026-11-29",
+      "desc": "",
+      "summary_ko": "P=NP 문제 해결을 위해 다수 AI 에이전트를 크라우드소싱으로 협업시키는 새로운 접근법이 등장했습니다."
+    },
+    {
+      "title": "Show HN: Fleetlayer – Framework for running many AI agents on multiple machines",
+      "url": "https://fleetlayer.ai/",
+      "source": "HackerNews",
+      "points": 34,
+      "comments": 30,
+      "author": "nathan_f77",
+      "date": "2026-11-28",
+      "desc": "",
+      "summary_ko": "여러 머신에서 다수의 AI 에이전트를 효율적으로 실행할 수 있는 분산 프레임워크 Fleetlayer가 공개되었습니다."
+    },
+    {
+      "title": "Google adding official Google AI plan support to Pi coding agent",
+      "url": "https://github.com/earendil-works/pi/pull/12614",
+      "source": "HackerNews",
+      "points": 30,
+      "comments": 6,
+      "author": "mtford",
+      "date": "2026-11-28",
+      "desc": "",
+      "summary_ko": "구글이 자사 AI 플랜을 파이 코딩 에이전트에 공식 지원하며 개발자 생산성 향상을 도모합니다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "DeltaScience: Benchmarking AI Agents on Real Scientific Problems",
+      "url": "https://arxiv.org/pdf/2611.35868v1",
+      "source": "ArXiv",
+      "authors": "Mingjun Xu, Xinyu Shen, Shigang Ou",
+      "date": "2026-11-26",
+      "desc": "AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables pass scientific acceptance. We introduce DeltaScience, an open evaluation platform for large models and AI "
+    },
+    {
+      "title": "Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\\mathbb{R}^3$",
+      "url": "https://arxiv.org/pdf/2611.35799v1",
+      "source": "ArXiv",
+      "authors": "Zhengyu Li, Vijay Ganesh",
+      "date": "2026-11-26",
+      "desc": "Can an AI agent find new techniques for a search problem that experts already optimised? Can we trust a \"no\" answer that the agent's own code produced? We introduce SkyLadder, a protocol for agent-driven research on exact search problems. The agent climbs the problem one size at "
+    },
+    {
+      "title": "Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents",
+      "url": "https://arxiv.org/pdf/2611.35777v1",
+      "source": "ArXiv",
+      "authors": "Artem Vazhentsev, Viktor Mazanov, Aleksandr Kutsakov",
+      "date": "2026-11-26",
+      "desc": "AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) techniques typically assess the reliability of individual LLM generations, leaving open how to aggregate and "
+    },
+    {
+      "title": "Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass",
+      "url": "https://arxiv.org/pdf/2611.35673v1",
+      "source": "ArXiv",
+      "authors": "Jeremias Ferrao, Abhinav Rajeev Kumar",
+      "date": "2026-11-26",
+      "desc": "Monitors that review the actions of AI agents add cost and latency to every action they check, and the strongest monitors reason at length before they answer. We present Gleipnir, small open-weight monitors that learn the decision of a frontier teacher directly and score an agent"
+    },
+    {
+      "title": "Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents",
+      "url": "https://arxiv.org/pdf/2611.35642v1",
+      "source": "ArXiv",
+      "authors": "David Hyland-Wood, Peter Robinson, Rob Ewin",
+      "date": "2026-11-26",
+      "desc": "Guardrails for agents built on large language models (LLMs) are most commonly applied by the party that operates the agent: within the model, through training; or around a single agent through prompts and monitors. When agents that belong to different parties interact, no party c"
+    },
+    {
+      "title": "Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)",
+      "url": "https://arxiv.org/pdf/2611.35556v1",
+      "source": "ArXiv",
+      "authors": "Edward Eichhorn, Mona Schirmer, Colette Baek",
+      "date": "2026-11-26",
+      "desc": "Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do so, and whether this communication improves their performance. Research on human social learning predicts that individua"
+    },
+    {
+      "title": "CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management",
+      "url": "https://arxiv.org/pdf/2611.35236v1",
+      "source": "ArXiv",
+      "authors": "Vladislav Esaulov, Lipeng Wan",
+      "date": "2026-11-25",
+      "desc": "Managing Ceph storage clusters is challenging because operators must reason across interacting subsystems such as OSDs, placement groups, pools, CRUSH topology, and recovery behavior, and many tasks require multi-step diagnosis and careful verification. Large language models (LLM"
+    },
+    {
+      "title": "Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems",
+      "url": "https://arxiv.org/pdf/2611.35150v1",
+      "source": "ArXiv",
+      "authors": "Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo",
+      "date": "2026-11-25",
+      "desc": "AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect prompt injection attack"
+    }
+  ],
+  "tools": [
+    {
+      "title": "SamuelZ12/research-sources",
+      "url": "https://github.com/SamuelZ12/research-sources",
+      "source": "GitHub",
+      "stars": 545,
+      "language": "Python",
+      "desc": "Lets AI agents read what web search misses on X, Reddit and more"
+    },
+    {
+      "title": "google-deepmind/robotics-antigravity-plugin",
+      "url": "https://github.com/google-deepmind/robotics-antigravity-plugin",
+      "source": "GitHub",
+      "stars": 451,
+      "language": "Python",
+      "desc": "GDM Robotics Skills for agentic robotics workflows across simulation and real robots."
+    },
+    {
+      "title": "fahniazz/claude-shorts-skills",
+      "url": "https://github.com/fahniazz/claude-shorts-skills",
+      "source": "GitHub",
+      "stars": 416,
+      "language": "TypeScript",
+      "desc": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator."
+    },
+    {
+      "title": "MZULALI/xj-scanner",
+      "url": "https://github.com/MZULALI/xj-scanner",
+      "source": "GitHub",
+      "stars": 415,
+      "language": "Python",
+      "desc": "Read a 1991-95 Jeep's engine computer from a laptop with a $3 Arduino Nano, and let an AI agent do the reading."
+    },
+    {
+      "title": "Junhan2/ztd-charts",
+      "url": "https://github.com/Junhan2/ztd-charts",
+      "source": "GitHub",
+      "stars": 405,
+      "language": "TypeScript",
+      "desc": "47 animated, interactive React charts in pure SVG with zero runtime dependencies, a JSON spec, and CLI and MCP tools for AI agents"
+    },
+    {
+      "title": "xlang-ai/RoboWild",
+      "url": "https://github.com/xlang-ai/RoboWild",
+      "source": "GitHub",
+      "stars": 114,
+      "language": "Python",
+      "desc": "RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?"
+    },
+    {
+      "title": "ProjectKangcutz/modelfusion",
+      "url": "https://github.com/ProjectKangcutz/modelfusion",
+      "source": "GitHub",
+      "stars": 22,
+      "language": "Shell",
+      "desc": "A TypeScript library for AI applications with shared APIs for text streaming, structured output, multimodal models, and provider integrations."
+    },
+    {
+      "title": "LENS-Lab-AI/Awesome-Frontier-Model-Robotics",
+      "url": "https://github.com/LENS-Lab-AI/Awesome-Frontier-Model-Robotics",
+      "source": "GitHub",
+      "stars": 17,
+      "language": "",
+      "desc": "Curated evaluations of frontier language and multimodal models in robotics: control, reasoning, coding agents, safety, and benchmarks."
+    }
+  ]
+}
