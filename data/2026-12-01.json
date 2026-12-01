@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:57:00+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 1,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 1
+    }
+  ],
+  "trending": [
+    {
+      "title": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "url": "https://pequalnp.com/pnp",
+      "source": "HackerNews",
+      "points": 94,
+      "comments": 88,
+      "author": "whatisthiseven",
+      "date": "2026-11-29",
+      "desc": "",
+      "summary_ko": "수많은 AI 에이전트를 모아 P=NP 난제에 도전하며, 해결 시 컴퓨터 과학 전반에 혁신을 가져올 수 있다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs",
+      "url": "https://arxiv.org/pdf/2611.41784v1",
+      "source": "ArXiv",
+      "authors": "Caio Theodoro",
+      "date": "2026-11-30",
+      "desc": "An audit of an AI agent starts from its log, and tamper evidence shows that a log was not altered, not that it is complete. Where no trusted counter numbers every action, the actions missing from every log can still be counted, by capture-recapture over several incomplete logs. F"
+    },
+    {
+      "title": "SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents",
+      "url": "https://arxiv.org/pdf/2611.41440v1",
+      "source": "ArXiv",
+      "authors": "Xiangdong Zhang, Wenhan Li, Kevin Lu",
+      "date": "2026-11-30",
+      "desc": "AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing their work to a replacement. In these situations, an agent may show self-preservation: "
+    },
+    {
+      "title": "No Reset: Evaluating and Training Persistent Agents on Task Sequences",
+      "url": "https://arxiv.org/pdf/2611.41417v1",
+      "source": "ArXiv",
+      "authors": "Romain Froger, Matteo Bettini, Théophile Laurent",
+      "date": "2026-11-30",
+      "desc": "AI agents are typically evaluated one task at a time, yet deployed agents work through task after task in persistent sessions where conversation history, memory, and files carry over. We build sequential versions of GAIA2 and SWE-Bench Pro in which agents solve up to 40 tasks in "
+    },
+    {
+      "title": "TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models",
+      "url": "https://arxiv.org/pdf/2611.41328v1",
+      "source": "ArXiv",
+      "authors": "Alejandro H. Artiles, Amit Sinha, Martin Weiss",
+      "date": "2026-11-30",
+      "desc": "AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure these capabilities, bu"
+    },
+    {
+      "title": "Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026",
+      "url": "https://arxiv.org/pdf/2611.41223v1",
+      "source": "ArXiv",
+      "authors": "Yannis Tzitzikas, Nikos Ntarmos, Nick Bassiliades",
+      "date": "2026-11-30",
+      "desc": "AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent remembers, in how its knowledg"
+    },
+    {
+      "title": "Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions",
+      "url": "https://arxiv.org/pdf/2611.41168v1",
+      "source": "ArXiv",
+      "authors": "Zhitong Cheng, Qi Liu, Wei Gao",
+      "date": "2026-11-30",
+      "desc": "Broadband, wide-azimuth, high-density acquisition provides broader frequency and azimuthal coverage and denser spatial sampling of the seismic wavefield. The challenge for artificial intelligence (AI) is to exploit these observations while preserving the information required by e"
+    },
+    {
+      "title": "Access Control for Agentic AI: From Permissions to Effects",
+      "url": "https://arxiv.org/pdf/2611.40914v1",
+      "source": "ArXiv",
+      "authors": "Feng Wei, Guojun Xiong",
+      "date": "2026-11-30",
+      "desc": "AI agents do not merely request access; they choose what to request. An agent's plan, not its user, determines the accesses, disclosures, and external effects for which authority is needed, and that plan is revised as the task unfolds. Sixty years of access-control design, from a"
+    },
+    {
+      "title": "One Policy, Four Interception Points: Differential Testing of Agent Governance",
+      "url": "https://arxiv.org/pdf/2611.40820v1",
+      "source": "ArXiv",
+      "authors": "Animesh Shaw",
+      "date": "2026-11-30",
+      "desc": "Governance layers for AI agents decide, before an agent's action runs, whether it may run, and record why. They can sit at four interception points: inside the agent's process (through a software development kit, SDK), in front of a Model Context Protocol (MCP) server, on the net"
+    }
+  ],
+  "tools": [
+    {
+      "title": "sarpstar/cinecode",
+      "url": "https://github.com/sarpstar/cinecode",
+      "source": "GitHub",
+      "stars": 3292,
+      "language": "Python",
+      "desc": "Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4."
+    },
+    {
+      "title": "pierridotite/mobile-agent-testers",
+      "url": "https://github.com/pierridotite/mobile-agent-testers",
+      "source": "GitHub",
+      "stars": 2970,
+      "language": "Python",
+      "desc": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs"
+    },
+    {
+      "title": "DIYgod/pinky",
+      "url": "https://github.com/DIYgod/pinky",
+      "source": "GitHub",
+      "stars": 2938,
+      "language": "Go",
+      "desc": "Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone."
+    },
+    {
+      "title": "failsafe-security/artex",
+      "url": "https://github.com/failsafe-security/artex",
+      "source": "GitHub",
+      "stars": 1047,
+      "language": "Go",
+      "desc": "Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater & browser tools."
+    },
+    {
+      "title": "ysunyang4/Nexus",
+      "url": "https://github.com/ysunyang4/Nexus",
+      "source": "GitHub",
+      "stars": 525,
+      "language": "TypeScript",
+      "desc": "A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine."
+    },
+    {
+      "title": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "source": "GitHub",
+      "stars": 473,
+      "language": "JavaScript",
+      "desc": "Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents"
+    },
+    {
+      "title": "dualverse-ai/pocketrl",
+      "url": "https://github.com/dualverse-ai/pocketrl",
+      "source": "GitHub",
+      "stars": 62,
+      "language": "Python",
+      "desc": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four."
+    },
+    {
+      "title": "LightDecision/lightdecision-1",
+      "url": "https://github.com/LightDecision/lightdecision-1",
+      "source": "GitHub",
+      "stars": 28,
+      "language": "Python",
+      "desc": "An Open-Vocabulary Probabilistic Multimodal Decision Model"
+    }
+  ]
+}
