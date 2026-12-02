@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T02:30:11+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 1,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 1
+    }
+  ],
+  "trending": [
+    {
+      "title": "Ask HN: How do independent engineers make a living from open-source work?",
+      "url": "https://news.ycombinator.com/item?id=50713247",
+      "source": "HackerNews",
+      "points": 23,
+      "comments": 24,
+      "author": "imparikalp",
+      "date": "2026-12-01",
+      "desc": "",
+      "summary_ko": "독립 엔지니어들이 오픈소스 작업으로 생계를 유지하는 방법을 묻는 HN 질문, 지속 가능한 수익 모델 탐색에 중요."
+    }
+  ],
+  "papers": [
+    {
+      "title": "EnterpriseSim: A Transactional Gym and Benchmark for AI Agent Reliability",
+      "url": "https://arxiv.org/pdf/2612.01881v1",
+      "source": "ArXiv",
+      "authors": "Dolly Sah, Tanmay Sah, Harshul Jain",
+      "date": "2026-12-01",
+      "desc": "Most AI agent benchmarks test agents in single-actor settings. If an agent calls tools and closes a ticket, it passes. Production enterprise systems behave differently. An agent can satisfy a user's request while breaking the database, such as duplicating a refund after a network"
+    },
+    {
+      "title": "Collaborative AI agents uncover compact symbolic patterns in human behaviour",
+      "url": "https://arxiv.org/pdf/2612.01742v1",
+      "source": "ArXiv",
+      "authors": "Qifei Li, Jiaxu Cui, Nachuan Xing",
+      "date": "2026-12-01",
+      "desc": "Discovering concise and generalizable mathematical laws governing human behaviour remains a fundamental challenge due to its inherent complexity, stochasticity, and contextual dependence. Although growing observational data offer unprecedented opportunities for equation discovery"
+    },
+    {
+      "title": "Time-Consistent Evidence Assembly for AI Agents",
+      "url": "https://arxiv.org/pdf/2612.01400v1",
+      "source": "ArXiv",
+      "authors": "Genliang Zhu, Ziyuan Wang, Xiaobo Chen",
+      "date": "2026-12-01",
+      "desc": "Records retrieved from different systems can each be valid yet fail to support a common business answer. We develop a finite evidence contract that separates temporal compatibility, typed answerability, and complete citation support. It combines valid and knowledge times, source "
+    },
+    {
+      "title": "Dependency-Complete Tool Discovery for Enterprise AI Agents",
+      "url": "https://arxiv.org/pdf/2612.01375v1",
+      "source": "ArXiv",
+      "authors": "Genliang Zhu, Ziyuan Wang, Xiaobo Chen",
+      "date": "2026-12-01",
+      "desc": "Tool retrieval can identify a relevant operation while omitting the prerequisites or completion evidence required to finish a task. We formulate version-conditioned executable support and implement dependency-guided discovery with source-bound index reuse. A finite study covers 7"
+    },
+    {
+      "title": "Imagine, Don't Narrate: The Generative Bottleneck in World Models of Interaction Dynamics",
+      "url": "https://arxiv.org/pdf/2612.01242v1",
+      "source": "ArXiv",
+      "authors": "Daniel Platnick, Marjan Alirezaie, Hossein Rahnama",
+      "date": "2026-12-01",
+      "desc": "Modern AI agents can plan, reflect, reason, and act over long-horizon digital tasks. Even so, they cannot plan to steer a social interaction in real time. Doing so requires anticipating how latent factors like trust and resistance will evolve under the agent's actions, fast enoug"
+    },
+    {
+      "title": "VishingArena: Evaluating Role-Dependent Safety of AI Agents under Social-Engineering Attacks",
+      "url": "https://arxiv.org/pdf/2612.01196v1",
+      "source": "ArXiv",
+      "authors": "Jeongmin Lee, Seung Yun, Jinxia Huang",
+      "date": "2026-12-01",
+      "desc": "As AI systems are increasingly delegated authority to act on a user's behalf (holding credentials, executing transactions, and mediating communications), their safety is typically treated as a fixed property of the model and assessed in a single interaction setup. We argue instea"
+    },
+    {
+      "title": "From Traces to Work Representations: Supporting Sensemaking of Long-Horizon AI Agent Work",
+      "url": "https://arxiv.org/pdf/2612.01143v1",
+      "source": "ArXiv",
+      "authors": "Chengbo Zheng, Yujie Zheng, Shuai Ma",
+      "date": "2026-12-01",
+      "desc": "AI agents increasingly perform long-horizon work through extended sequences of tool calls, file edits, and decisions. Because users may return only intermittently, they must understand an evolving body of work they did not directly perform or continuously observe. Existing agent "
+    },
+    {
+      "title": "CytoAgent: An Agentic AI System Integrating Multiple Diagnostic Tools for Pulmonary Cytology",
+      "url": "https://arxiv.org/pdf/2612.01018v1",
+      "source": "ArXiv",
+      "authors": "Atsushi Teramoto, Hiroshi Fujita, Yuka Kiriyama",
+      "date": "2026-12-01",
+      "desc": "Deep learning-based image classification and cytological finding generation have been investigated to support pulmonary cytology diagnosis. We propose CytoAgent, an AI agent system integrating three diagnostic support tools for benign-malignant classification, lung cancer subtype"
+    }
+  ],
+  "tools": [
+    {
+      "title": "voyager-so/vork",
+      "url": "https://github.com/voyager-so/vork",
+      "source": "GitHub",
+      "stars": 2210,
+      "language": "Rust",
+      "desc": "3D, VFX and motion graphics engine for AI agents. Written in Rust on Vulkan and Metal to render fast on your GPU."
+    },
+    {
+      "title": "agentes-chat/agentes-chat",
+      "url": "https://github.com/agentes-chat/agentes-chat",
+      "source": "GitHub",
+      "stars": 2170,
+      "language": "TypeScript",
+      "desc": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0."
+    },
+    {
+      "title": "Dodaios/ste80-humanizer",
+      "url": "https://github.com/Dodaios/ste80-humanizer",
+      "source": "GitHub",
+      "stars": 1213,
+      "language": "Python",
+      "desc": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared."
+    },
+    {
+      "title": "ThreatDefence/agentic-attack-detections",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "source": "GitHub",
+      "stars": 1100,
+      "language": "Python",
+      "desc": "Detection rules and IOCs for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL hunts for Microsoft Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1."
+    },
+    {
+      "title": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "source": "GitHub",
+      "stars": 968,
+      "language": "Rust",
+      "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust."
+    },
+    {
+      "title": "w01fb0ss/PiBot",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "source": "GitHub",
+      "stars": 800,
+      "language": "TypeScript",
+      "desc": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry."
+    },
+    {
+      "title": "Developing-Gamer/agent-sim",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "source": "GitHub",
+      "stars": 682,
+      "language": "Rust",
+      "desc": "iOS simulators for AI agents, on Linux VMs (No GPU)."
+    },
+    {
+      "title": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub",
+      "stars": 607,
+      "language": "TypeScript",
+      "desc": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion."
+    }
+  ]
+}
