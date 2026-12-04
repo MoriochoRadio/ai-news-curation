@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-04T06:35:05+09:00",
+  "generated_at": "2026-12-04T20:04:51+09:00",
   "topics": [
     "AI agents",
     "LLM reasoning",
@@ -18,36 +18,37 @@
     "AI safety": "AI 안전성"
   },
   "counts": {
-    "trending": 2,
-    "papers": 0,
+    "trending": 3,
+    "papers": 8,
     "tools": 8
   },
-  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_model": "google/gemma-4-31b-it:free",
   "summary_attempts": [
     {
       "model": "google/gemma-4-31b-it:free",
-      "outcome": "rate_limited",
-      "status": 429
-    },
-    {
-      "model": "google/gemma-4-26b-a4b-it:free",
-      "outcome": "rate_limited",
-      "status": 429
-    },
-    {
-      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "outcome": "ok",
-      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "n": 2
+      "served_by": "google/gemma-4-31b-it:free",
+      "n": 1
     }
   ],
   "trending": [
     {
-      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts (MoE) model",
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "source": "HackerNews",
+      "points": 617,
+      "comments": 297,
+      "author": "James_Stryker_D",
+      "date": "2026-12-04",
+      "desc": "",
+      "summary_ko": "빅테크 기업을 떠나 AI 개발에 뛰어든 사례로, AI 기술의 잠재력이 숙련된 개발자들을 창업 생태계로 이끌고 있음을 보여줍니다."
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
       "url": "https://github.com/MiniMax-AI/MiniMax-M4",
       "source": "HackerNews",
-      "points": 339,
-      "comments": 113,
+      "points": 510,
+      "comments": 170,
       "author": "cmrdporcupine",
       "date": "2026-12-03",
       "desc": "",
@@ -65,13 +66,78 @@
       "summary_ko": "Pump Up은 스타트업 성장을 위한 에이전트형 워크플로우 구축 도구로, 자동화된 작업 오케스트레이션을 지원합니다."
     }
   ],
-  "papers": [],
+  "papers": [
+    {
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/pdf/2612.06322v1",
+      "source": "ArXiv",
+      "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki",
+      "date": "2026-12-03",
+      "desc": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio"
+    },
+    {
+      "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+      "url": "https://arxiv.org/pdf/2612.06139v1",
+      "source": "ArXiv",
+      "authors": "Frederic Lemieux, Shadi Abouzeid",
+      "date": "2026-12-03",
+      "desc": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the "
+    },
+    {
+      "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "url": "https://arxiv.org/pdf/2612.06014v1",
+      "source": "ArXiv",
+      "authors": "John Francis, Jonathan Bright, John D Gallacher",
+      "date": "2026-12-03",
+      "desc": "AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres"
+    },
+    {
+      "title": "Large Language Models for Computational Social Science",
+      "url": "https://arxiv.org/pdf/2612.05848v1",
+      "source": "ArXiv",
+      "authors": "Fengli Xu, Chenyang Shao, Lin Chen",
+      "date": "2026-12-03",
+      "desc": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that"
+    },
+    {
+      "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+      "url": "https://arxiv.org/pdf/2612.05774v1",
+      "source": "ArXiv",
+      "authors": "Hernan Huwyler",
+      "date": "2026-12-03",
+      "desc": "Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or \"the business\", accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted, Informed) workbook for pr"
+    },
+    {
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "url": "https://arxiv.org/pdf/2612.05675v1",
+      "source": "ArXiv",
+      "authors": "Tong Zheng, Yanshuo Chen, Xidong Wu",
+      "date": "2026-12-03",
+      "desc": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basi"
+    },
+    {
+      "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
+      "url": "https://arxiv.org/pdf/2612.05644v1",
+      "source": "ArXiv",
+      "authors": "Diego Marcondes, Ulisses Braga-Neto",
+      "date": "2026-12-03",
+      "desc": "We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned from data. This revolution is made possible by the mathematical reasoning powers of AI at scale. Computer vision is the best known example of an area where interp"
+    },
+    {
+      "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
+      "url": "https://arxiv.org/pdf/2612.05556v1",
+      "source": "ArXiv",
+      "authors": "Nils Lukas, Tameem Bakr",
+      "date": "2026-12-03",
+      "desc": "Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cos"
+    }
+  ],
   "tools": [
     {
       "title": "wrong-nebula/forma",
       "url": "https://github.com/wrong-nebula/forma",
       "source": "GitHub",
-      "stars": 4670,
+      "stars": 6471,
       "language": "Rust",
       "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
     },
@@ -79,7 +145,7 @@
       "title": "boringmarketer/boring-marketing-skills",
       "url": "https://github.com/boringmarketer/boring-marketing-skills",
       "source": "GitHub",
-      "stars": 960,
+      "stars": 966,
       "language": "Python",
       "desc": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT."
     },
@@ -87,7 +153,7 @@
       "title": "Tencent/WePocketModel",
       "url": "https://github.com/Tencent/WePocketModel",
       "source": "GitHub",
-      "stars": 774,
+      "stars": 815,
       "language": "Python",
       "desc": "A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence."
     },
@@ -95,7 +161,7 @@
       "title": "berkantay/gpucanvas",
       "url": "https://github.com/berkantay/gpucanvas",
       "source": "GitHub",
-      "stars": 576,
+      "stars": 577,
       "language": "TypeScript",
       "desc": "Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point at them."
     },
@@ -111,9 +177,17 @@
       "title": "op7418/guizang-game-skill",
       "url": "https://github.com/op7418/guizang-game-skill",
       "source": "GitHub",
-      "stars": 549,
+      "stars": 551,
       "language": "JavaScript",
       "desc": "歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included."
+    },
+    {
+      "title": "lumtekvn/lumreels",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "source": "GitHub",
+      "stars": 508,
+      "language": "JavaScript",
+      "desc": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents."
     },
     {
       "title": "mbzuai-oryx/LoopedWSP",
@@ -122,14 +196,6 @@
       "stars": 148,
       "language": "Python",
       "desc": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
-    },
-    {
-      "title": "Tencent/WeMM-Ecom",
-      "url": "https://github.com/Tencent/WeMM-Ecom",
-      "source": "GitHub",
-      "stars": 96,
-      "language": "Shell",
-      "desc": "WeMM-Ecom is a family of multimodal foundation models by the WeChat Vision Team at Tencent, built for frontier E-commerce understanding and SoTA general vision-language performance."
     }
   ]
 }
