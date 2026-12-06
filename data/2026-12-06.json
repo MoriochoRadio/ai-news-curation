@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T12:17:16+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 1,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 1
+    }
+  ],
+  "trending": [
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "HackerNews",
+      "points": 343,
+      "comments": 120,
+      "author": "doener",
+      "date": "2026-12-05",
+      "desc": "",
+      "summary_ko": "미스트랄 바이브는 대규모 코드베이스를 위한 코딩 에이전트로, 복잡한 리포지토리에서도 빠른 탐색과 수정을 지원해 개발 생산성을 높인다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/pdf/2612.06322v1",
+      "source": "ArXiv",
+      "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki",
+      "date": "2026-12-03",
+      "desc": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio"
+    },
+    {
+      "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+      "url": "https://arxiv.org/pdf/2612.06139v1",
+      "source": "ArXiv",
+      "authors": "Frederic Lemieux, Shadi Abouzeid",
+      "date": "2026-12-03",
+      "desc": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the "
+    },
+    {
+      "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "url": "https://arxiv.org/pdf/2612.06014v1",
+      "source": "ArXiv",
+      "authors": "John Francis, Jonathan Bright, John D Gallacher",
+      "date": "2026-12-03",
+      "desc": "AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres"
+    },
+    {
+      "title": "Large Language Models for Computational Social Science",
+      "url": "https://arxiv.org/pdf/2612.05848v1",
+      "source": "ArXiv",
+      "authors": "Fengli Xu, Chenyang Shao, Lin Chen",
+      "date": "2026-12-03",
+      "desc": "Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that"
+    },
+    {
+      "title": "A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems",
+      "url": "https://arxiv.org/pdf/2612.05774v1",
+      "source": "ArXiv",
+      "authors": "Hernan Huwyler",
+      "date": "2026-12-03",
+      "desc": "Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or \"the business\", accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted, Informed) workbook for pr"
+    },
+    {
+      "title": "Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?",
+      "url": "https://arxiv.org/pdf/2612.05675v1",
+      "source": "ArXiv",
+      "authors": "Tong Zheng, Yanshuo Chen, Xidong Wu",
+      "date": "2026-12-03",
+      "desc": "Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basi"
+    },
+    {
+      "title": "The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale",
+      "url": "https://arxiv.org/pdf/2612.05644v1",
+      "source": "ArXiv",
+      "authors": "Diego Marcondes, Ulisses Braga-Neto",
+      "date": "2026-12-03",
+      "desc": "We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned from data. This revolution is made possible by the mathematical reasoning powers of AI at scale. Computer vision is the best known example of an area where interp"
+    },
+    {
+      "title": "DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance",
+      "url": "https://arxiv.org/pdf/2612.05556v1",
+      "source": "ArXiv",
+      "authors": "Nils Lukas, Tameem Bakr",
+      "date": "2026-12-03",
+      "desc": "Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cos"
+    }
+  ],
+  "tools": [
+    {
+      "title": "simplexai-labs/linger",
+      "url": "https://github.com/simplexai-labs/linger",
+      "source": "GitHub",
+      "stars": 6208,
+      "language": "TypeScript",
+      "desc": "Linger is An Open-Source Personal Agent That Runs Fully on Your PC.  We aim to break Big Tech’s grip on AI by bringing powerful local AI to everyday computers through efficient model–harness co-design, so everyone can run their own."
+    },
+    {
+      "title": "okimesem1983/blender-ai-mcp-addon",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "source": "GitHub",
+      "stars": 1081,
+      "language": "",
+      "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration."
+    },
+    {
+      "title": "jackson-cmd/risk-aware-trading-agents",
+      "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
+      "source": "GitHub",
+      "stars": 535,
+      "language": "Python",
+      "desc": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. 风险感知美股交易智能体 · 新闻回测 · LLM 榜单"
+    },
+    {
+      "title": "sqwishai/ippon",
+      "url": "https://github.com/sqwishai/ippon",
+      "source": "GitHub",
+      "stars": 71,
+      "language": "Python",
+      "desc": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API."
+    },
+    {
+      "title": "allenzg/beyond-feature-fidelity",
+      "url": "https://github.com/allenzg/beyond-feature-fidelity",
+      "source": "GitHub",
+      "stars": 47,
+      "language": "Python",
+      "desc": "Beyond Feature Fidelity: Recovery and Readout Adaptation in Multimodal Large Language Models"
+    },
+    {
+      "title": "InternLM/Sage-S2.1-Flash",
+      "url": "https://github.com/InternLM/Sage-S2.1-Flash",
+      "source": "GitHub",
+      "stars": 43,
+      "language": "",
+      "desc": "Sage S2.1 Flash — A scientific multimodal model. Explore through reasoning. Verify through action."
+    },
+    {
+      "title": "haris525/local-multimodal-rag",
+      "url": "https://github.com/haris525/local-multimodal-rag",
+      "source": "GitHub",
+      "stars": 17,
+      "language": "Python",
+      "desc": "Cited answers from your own documents (PDF, Excel, CSV, text, images) with local models on one GPU"
+    },
+    {
+      "title": "BeatAPI/BeatCMO",
+      "url": "https://github.com/BeatAPI/BeatCMO",
+      "source": "GitHub",
+      "stars": 17,
+      "language": "Python",
+      "desc": "Open-source AI CMO skills for SaaS, AI products & global websites — Evidence-first growth diagnosis, SEE→BET→SHIP→LEARN operating loop, and 32 multimodal creative models powered by BeatAPI."
+    }
+  ]
+}
