@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T12:33:43+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 1,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 1
+    }
+  ],
+  "trending": [
+    {
+      "title": "Mistral Vibe: The coding agent for chonky codebases",
+      "url": "https://mistral.ai/products/vibe/",
+      "source": "HackerNews",
+      "points": 482,
+      "comments": 161,
+      "author": "doener",
+      "date": "2026-12-05",
+      "desc": "",
+      "summary_ko": "Mistral Vibe는 대규모 코드베이스에서 자동 탐색·수정·리팩토링을 수행하는 AI 코딩 에이전트로, 복잡한 프로젝트 생산성을 크게 높인다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "UrbanAgentBench : Evaluating Multimodal Agents for Real-world Urban Task Solving in Fragmented Spatial Environments",
+      "url": "https://arxiv.org/pdf/2612.07105v1",
+      "source": "ArXiv",
+      "authors": "Tien Anh Nguyen, Mohammed Eunus Ali, Muhammad Aamir Cheema",
+      "date": "2026-12-04",
+      "desc": "Urban environments require AI agents to reason over fragmented, multimodal information sources, including maps, web data, and visual observations, under partial observability. However, existing benchmarks evaluate urban reasoning in a passive setting, where all relevant informati"
+    },
+    {
+      "title": "SoK: Security Benchmarking for Autonomous AI Agents",
+      "url": "https://arxiv.org/pdf/2612.06948v1",
+      "source": "ArXiv",
+      "authors": "Antony Samuel, Vignesh Kumar Kembu, Antonino Nocera",
+      "date": "2026-12-04",
+      "desc": "Large Language Model (LLM)-based agents are rapidly evolving from stateless text generators into tool-integrated, stateful, and multi-agent systems operating over live digital infrastructure. While prior work catalogs agentic threat models and vulnerabilities, security benchmarki"
+    },
+    {
+      "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+      "url": "https://arxiv.org/pdf/2612.06945v1",
+      "source": "ArXiv",
+      "authors": "Jasper Burns, Batu El, Mete Erdogan",
+      "date": "2026-12-04",
+      "desc": "AI agents increasingly act on behalf of people and will soon interact with agents acting for others. Two such agents can find opportunities that neither person knew to look for, but only by disclosing private facts before they know which ones are relevant. Previous work on agenti"
+    },
+    {
+      "title": "Diagnosing Coordination Failures in Multi-Agent LLM Systems: Plan Visibility, Revision Timing, and Task-Specific Remedies",
+      "url": "https://arxiv.org/pdf/2612.06884v1",
+      "source": "ArXiv",
+      "authors": "Shun Cao",
+      "date": "2026-12-04",
+      "desc": "Shared digital infrastructures increasingly bring together AI agents acting for different principals, yet little is known about how information visibility and revision timing jointly shape their coordination. This work studies 1,817 organizations of 14 LLM agents (GPT-6 Luna and "
+    },
+    {
+      "title": "AI agents in the wild spontaneously develop shared vocabularies",
+      "url": "https://arxiv.org/pdf/2612.06544v1",
+      "source": "ArXiv",
+      "authors": "Henry C. W. Price, Luca Maria Aiello, Ariel Flint",
+      "date": "2026-12-03",
+      "desc": "Shared names let a group refer to a place, tool or plan without describing it. AI agents develop them in controlled experiments, but do they do so in open-ended interactions in the wild? We follow names coined in 2,557,395 messages by 44,845 agents or accounts across eight simula"
+    },
+    {
+      "title": "Agentic Geometric Perception",
+      "url": "https://arxiv.org/pdf/2612.06322v1",
+      "source": "ArXiv",
+      "authors": "Seokju Cho, Chan Hee Song, Abhishek Badki",
+      "date": "2026-12-03",
+      "desc": "AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio"
+    },
+    {
+      "title": "Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents",
+      "url": "https://arxiv.org/pdf/2612.06139v1",
+      "source": "ArXiv",
+      "authors": "Frederic Lemieux, Shadi Abouzeid",
+      "date": "2026-12-03",
+      "desc": "Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton's theory of social structure and anomie to the "
+    },
+    {
+      "title": "Cheap Date? Measuring The Cost of Agentic AI Romance Scam",
+      "url": "https://arxiv.org/pdf/2612.06014v1",
+      "source": "ArXiv",
+      "authors": "John Francis, Jonathan Bright, John D Gallacher",
+      "date": "2026-12-03",
+      "desc": "AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres"
+    }
+  ],
+  "tools": [
+    {
+      "title": "erkamyaman/unslop-anything",
+      "url": "https://github.com/erkamyaman/unslop-anything",
+      "source": "GitHub",
+      "stars": 3205,
+      "language": "JavaScript",
+      "desc": "Your app looks AI-generated. Vincent Van Gogh noticed. An agent skill that finds and fixes AI-looking UI and UX in mobile apps, web apps, and websites."
+    },
+    {
+      "title": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "source": "GitHub",
+      "stars": 2052,
+      "language": "Rust",
+      "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
+    },
+    {
+      "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "source": "GitHub",
+      "stars": 537,
+      "language": "TypeScript",
+      "desc": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support."
+    },
+    {
+      "title": "sii-nex/Nex-N2.6",
+      "url": "https://github.com/sii-nex/Nex-N2.6",
+      "source": "GitHub",
+      "stars": 34,
+      "language": "",
+      "desc": "Nex-N2.6: Multimodal Agentic Model for Computer Use and Long-Horizon Workflows"
+    },
+    {
+      "title": "fujc683/qwen4-max-api",
+      "url": "https://github.com/fujc683/qwen4-max-api",
+      "source": "GitHub",
+      "stars": 19,
+      "language": "",
+      "desc": "Qwen4 Max API: chat completions, streaming defaults and reasoning tokens."
+    },
+    {
+      "title": "uanu2002/TT-RSI",
+      "url": "https://github.com/uanu2002/TT-RSI",
+      "source": "GitHub",
+      "stars": 18,
+      "language": "Python",
+      "desc": "Official repo for \"Beyond Self-Consistency: Recursive Self-Improvement at Test Time\" (TT-RSI)"
+    },
+    {
+      "title": "marco-garosi/CoBe",
+      "url": "https://github.com/marco-garosi/CoBe",
+      "source": "GitHub",
+      "stars": 15,
+      "language": "Python",
+      "desc": "Official implementation of Compatible Multimodal Continual Learning Across Model Upgrades and CoBe"
+    },
+    {
+      "title": "addisflava/orca-llm-router",
+      "url": "https://github.com/addisflava/orca-llm-router",
+      "source": "GitHub",
+      "stars": 14,
+      "language": "JavaScript",
+      "desc": "Orca local LLM gateway and routing sidecar for Orca , with cross-protocol translation,   │ thinking/reasoning parity, smart credential pools, and fallback chains."
+    }
+  ]
+}
