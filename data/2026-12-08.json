@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-08",
+  "generated_at": "2026-12-08T16:44:33+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 2,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 2
+    }
+  ],
+  "trending": [
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "source": "HackerNews",
+      "points": 16,
+      "comments": 5,
+      "author": "01-_-",
+      "date": "2026-12-07",
+      "desc": "",
+      "summary_ko": "애플이 AI 에이전트용 앱스토어를 구축할 수 있다는 소식은 개발자 생태계 확장과 수익 모델 다변화를 예고한다."
+    },
+    {
+      "title": "Ask HN: Is there a real need for agentic transactions?",
+      "url": "https://news.ycombinator.com/item?id=50796130",
+      "source": "HackerNews",
+      "points": 16,
+      "comments": 17,
+      "author": "dzikimarian",
+      "date": "2026-12-07",
+      "desc": "",
+      "summary_ko": "HN 질문 '에이전트 거래의 실제 필요성'은 자율 에이전트 간 경제 활동의 실효성과 보안 과제를 짚는다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Terminal-Bench-Science: A Task-Level Analysis",
+      "url": "https://arxiv.org/pdf/2612.11203v1",
+      "source": "ArXiv",
+      "authors": "Jiahao Zhao, Fengwei Teng, Haoran Zhang",
+      "date": "2026-12-07",
+      "desc": "AI agents could help researchers design more effective studies and accelerate scientific discovery. Terminal-Bench-Science 0.1 (TBS) provides a common benchmark grounded in research across five disciplines. Its combination of domain expertise and long-horizon reasoning creates an"
+    },
+    {
+      "title": "Agentic Demand Curves: When Large Language Models Become Consumers",
+      "url": "https://arxiv.org/pdf/2612.11150v1",
+      "source": "ArXiv",
+      "authors": "Manon Reusens, Sofie Goethals, Nathalie Dens",
+      "date": "2026-12-07",
+      "desc": "As AI agents increasingly make purchasing decisions on behalf of consumers, demand is no longer generated solely by humans. When consumer choices are delegated to Large Language Models (LLMs), a new class of economic decision-makers enters the market, potentially altering demand "
+    },
+    {
+      "title": "RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science",
+      "url": "https://arxiv.org/pdf/2612.10785v1",
+      "source": "ArXiv",
+      "authors": "Munan Ning, Yuwei Niu, Hao Li",
+      "date": "2026-12-07",
+      "desc": "Long-horizon scientific research requires AI agents that collect data, run experiments, and refine their methods. Recursive self-improvement (RSI) extends this capability from improving scientific solutions to improving the programs that produce them, including the self-improver "
+    },
+    {
+      "title": "Alibaba Cloud DMS: An Agent-Native Gateway for Database Access Governance",
+      "url": "https://arxiv.org/pdf/2612.10717v1",
+      "source": "ArXiv",
+      "authors": "Jiajun Zhu, Tianzhen Wang, Bin Wu",
+      "date": "2026-12-07",
+      "desc": "AI agents increasingly query and modify enterprise databases, requiring access governance across context retrieval, SQL verification, and execution. Existing tools enforce permissions or block unsafe requests, but rarely guide an agent's next step, recheck policies after confirma"
+    },
+    {
+      "title": "TxRCA-Bench: Evaluating Agentic Root-Cause Analysis of EVM Exploits from On-Chain Evidence",
+      "url": "https://arxiv.org/pdf/2612.10624v1",
+      "source": "ArXiv",
+      "authors": "Xiaohai Xu",
+      "date": "2026-12-07",
+      "desc": "DeFi exploit transactions offer a well-specified testbed for AI security agents because each incident pairs a deterministic, publicly auditable on-chain event with a documented root cause. We present TxRCA-Bench, a benchmark of 70 real-world EVM exploit transactions spanning eigh"
+    },
+    {
+      "title": "Finance Last Exam: Can Frontier Agents Survive Senior Review on Practitioner-Built Financial Work?",
+      "url": "https://arxiv.org/pdf/2612.10511v1",
+      "source": "ArXiv",
+      "authors": "Han Wu, Lu Zhang, Jihao Gu",
+      "date": "2026-12-07",
+      "desc": "As frontier AI agents advance on financial QA and structured workbook tasks, maintaining benchmark headroom while staying grounded in real-world economic work remains a central challenge; we show that forward, first-principles construction -- faithfully reproducing core instituti"
+    },
+    {
+      "title": "Anydev-Auto: A Self-Improving System, from Human-in-the-Loop to Fully Automatic. Recursive Self-Improvement for AI Inference Infrastructure",
+      "url": "https://arxiv.org/pdf/2612.10445v1",
+      "source": "ArXiv",
+      "authors": "Liang Su, David Chen, Jason Li",
+      "date": "2026-12-07",
+      "desc": "Recursive self-improvement (RSI) for AI infrastructure asks whether AI agents can improve the software that AI models run on. We present Anydev-Auto, a self-improving system for Physical AI inference infrastructure built from a coding worker agent, a Verified Harness and an RSI l"
+    },
+    {
+      "title": "Which Tool Writes the Bytes? Measuring How AI Agents Produce PDF Documents",
+      "url": "https://arxiv.org/pdf/2612.10139v1",
+      "source": "ArXiv",
+      "authors": "Xingyu Shen, Ankit Raj, Huaiyu Guo",
+      "date": "2026-12-07",
+      "desc": "Byte-level forensics of an AI agent's PDF sees mostly its writer (library, tool or code), not the model. We ran nine models as coding agents in five sandbox images, asking for whole documents, filled templates and new or edited versions of public issuer samples. We read the write"
+    }
+  ],
+  "tools": [
+    {
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub",
+      "stars": 13163,
+      "language": "Rust",
+      "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
+    },
+    {
+      "title": "SamuelZ12/research-sources",
+      "url": "https://github.com/SamuelZ12/research-sources",
+      "source": "GitHub",
+      "stars": 780,
+      "language": "Python",
+      "desc": "Lets AI agents read what web search misses on X, Reddit and more"
+    },
+    {
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "source": "GitHub",
+      "stars": 634,
+      "language": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+    },
+    {
+      "title": "fahniazz/claude-shorts-skills",
+      "url": "https://github.com/fahniazz/claude-shorts-skills",
+      "source": "GitHub",
+      "stars": 612,
+      "language": "TypeScript",
+      "desc": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator."
+    },
+    {
+      "title": "jackson-cmd/zeus-options-terminal",
+      "url": "https://github.com/jackson-cmd/zeus-options-terminal",
+      "source": "GitHub",
+      "stars": 563,
+      "language": "Python",
+      "desc": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端"
+    },
+    {
+      "title": "MZULALI/xj-scanner",
+      "url": "https://github.com/MZULALI/xj-scanner",
+      "source": "GitHub",
+      "stars": 560,
+      "language": "Python",
+      "desc": "Read a 1991-95 Jeep's engine computer from a laptop with a $3 Arduino Nano, and let an AI agent do the reading."
+    },
+    {
+      "title": "xlang-ai/RoboWild",
+      "url": "https://github.com/xlang-ai/RoboWild",
+      "source": "GitHub",
+      "stars": 126,
+      "language": "Python",
+      "desc": "RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?"
+    },
+    {
+      "title": "ProjectKangcutz/modelfusion",
+      "url": "https://github.com/ProjectKangcutz/modelfusion",
+      "source": "GitHub",
+      "stars": 23,
+      "language": "Shell",
+      "desc": "A TypeScript library for AI applications with shared APIs for text streaming, structured output, multimodal models, and provider integrations."
+    }
+  ]
+}
