@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The AI Brief — 2026년 12월 09일</title>
+<link rel="stylesheet" href="../assets/style.css" />
+
+<style>
+.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
+  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
+  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
+.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
+  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
+.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
+  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
+.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
+body.has-tb{padding-top:52px;}
+mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
+#goog-gt-tt,#goog-te-banner{display:none!important;}
+.goog-te-gadget{font-size:0!important;}
+.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
+  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
+</style>
+
+</head>
+<body>
+
+<div class="tb-fixed">
+  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
+  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
+  <div id="gt-mount"></div>
+</div>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand">The AI Brief</div>
+    <div class="issue-date">2026년 12월 09일</div>
+    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
+    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
+  </header>
+
+  
+    <section class="block tldr">
+      <header class="block-head">
+        <h2>한눈에 요약</h2>
+        <span class="block-sub">TL;DR</span>
+      </header>
+      <div class="block-body">
+        <p class="tldr-count">트렌딩 <b>6</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
+        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> Ask HN: I&#x27;m burned out</li><li><span class="tldr-tag">논문 픽</span> Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</li><li><span class="tldr-tag">프로젝트 픽</span> pierridotite/mobile-agent-testers</li></ul>
+      </div>
+    </section>
+  
+    <section class="block" data-section="trending">
+      <header class="block-head">
+        <h2>트렌딩</h2>
+        <span class="block-sub">지금 주목받는 AI 이야기</span>
+      </header>
+      <div class="block-body"><div class="grid">
+    <article class="card">
+      <a class="card-title" href="https://news.ycombinator.com/item?id=50808749" target="_blank" rel="noopener">Ask HN: I&#x27;m burned out</a>
+      <p class="item-desc">HN 사용자가 번아웃을 호소하며 커뮤니티의 공감과 조언을 구하는 글입니다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 798 · 💬 443</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/" target="_blank" rel="noopener">Copilot Fusion</a>
+      <p class="item-desc">GitHub Copilot Fusion이 여러 AI 모델을 결합해 코드 생성을 더 정확하게 만듭니다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 191 · 💬 116</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/" target="_blank" rel="noopener">Asked coding agents to record the problems while working, they recorded nothing</a>
+      <p class="item-desc">코딩 에이전트에게 작업 중 문제 기록을 요청했으나 아무 것도 기록하지 못했습니다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 49 · 💬 22</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/riseandignite/minimail" target="_blank" rel="noopener">Show HN: Minimail – A Gmail client for multiple accounts and AI agents</a>
+      <p class="item-desc">Minimail은 다중 계정과 AI 에이전트 지원을 갖춘 Gmail 클라이언트로 생산성을 높입니다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 38 · 💬 21</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://news.ycombinator.com/item?id=50796130" target="_blank" rel="noopener">Ask HN: Is there a real need for agentic transactions?</a>
+      <p class="item-desc">HN에서 에이전트형 트랜잭션의 실제 필요성을 묻으며 아키텍처 논의를 촉발합니다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 19 · 💬 26</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store" target="_blank" rel="noopener">Apple could build an App Store for AI agents</a>
+      
+      <div class="card-foot"><span class="meta-line">▲ 16 · 💬 5</span><span class="src">HackerNews</span></div>
+    </article></div></div>
+    </section>
+  
+    <section class="block" data-section="papers">
+      <header class="block-head">
+        <h2>논문</h2>
+        <span class="block-sub">새로 나온 연구</span>
+      </header>
+      <div class="block-body"><div class="rows">
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.13673v1" target="_blank" rel="noopener">Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</a>
+        <p class="item-desc">AI systems increasingly act as social actors in people&#x27;s decisions: they persuade, negotiate, and take actions on a person&#x27;s behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person&#x27;s agency or exploits them. Large langua</p>
+        <div class="card-foot"><span class="byline">Laurentiu-Georgian Vasilescu, Ritvik Gupta, Pavlos Andreadis</span><span class="date">2026-12-08</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.13520v1" target="_blank" rel="noopener">Toward Self-Evolving AI Agents: Wireless Digital Twins as Training Grounds</a>
+        <p class="item-desc">Artificial intelligence (AI) agents can write code and run engineering experiments; we propose a framework that trains them to carry lessons from past wireless experiments forward, so they improve on tasks they have not seen. Wireless network digital twins (DTs) give the agent a </p>
+        <div class="card-foot"><span class="byline">Ali Saeizadeh, Pedram Johari, Tommaso Melodia</span><span class="date">2026-12-08</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.13505v1" target="_blank" rel="noopener">Open-ended and auditable chemical discovery with AI agents</a>
+        <p class="item-desc">Chemistry is investigated using analytical techniques, which measure signals that reveal the structure and properties of molecules. Interpreting these measurements takes significant effort, and their automated analysis has been a long-standing goal. Here we introduce SpecDeck, an</p>
+        <div class="card-foot"><span class="byline">Nicholas T. Runcie, Andrew S. Hackett, Jeremy Robertson</span><span class="date">2026-12-08</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.13502v1" target="_blank" rel="noopener">AI4Sci-Bench: End-To-End Science Tasks for AI Agents</a>
+        <p class="item-desc">We introduce AI4Sci-Bench, a benchmark of 100 end-to-end analysis tasks built with scientists and principal investigators from more than 10 universities, institutes, and national laboratories. Each task is an analysis the contributing group performs in its own research. The tasks</p>
+        <div class="card-foot"><span class="byline">Guangze Luo, Weijun Luo, Ying Wang</span><span class="date">2026-12-08</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.13308v1" target="_blank" rel="noopener">KeyholeBench: Reducing Evaluation Awareness with Least Privilege</a>
+        <p class="item-desc">Evaluations measure AI agents&#x27; capabilities across domains, the cybersecurity risks they pose, and their safety; frontier labs and governments rely on them to decide how agents are developed and released. Yet models increasingly recognize when they are being evaluated, a behavior</p>
+        <div class="card-foot"><span class="byline">Jason Kao</span><span class="date">2026-12-08</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.13140v1" target="_blank" rel="noopener">Evaluating Human Intervention to Mitigate Methodological Homogenization in AI-Assisted Research</a>
+        <p class="item-desc">Researchers are beginning to delegate methodological decisions, not just coding, to AI agents, raising concerns that repeated use of the same agents could homogenize research. Prior work found an individual--collective reversal: single agent runs were more methodologically divers</p>
+        <div class="card-foot"><span class="byline">Meysam Alizadeh, Nils A. Herrmann, Mohsen Mosleh</span><span class="date">2026-12-08</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.13014v1" target="_blank" rel="noopener">Auto-Evolved Kits for Nucleic Acid Design</a>
+        <p class="item-desc">Designing nucleic acids, whether to fold to a particular structure or to bind a target molecule, is a challenging combinatorial search problem. Moreover, validating designs is itself difficult; it often cannot be done in real time and existing validated designs are relatively few</p>
+        <div class="card-foot"><span class="byline">Amit Kohli, Ishan Dave, Prabhnoor Sodhi</span><span class="date">2026-12-08</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.12909v1" target="_blank" rel="noopener">FrontierEcon: Can AI Agents Meet the Standards of Economics&#x27; Top Five Journals?</a>
+        <p class="item-desc">We introduce FrontierEcon to evaluate whether AI agents can carry out empirical economics studies and support their conclusions with evidence. Economists and AI researchers built the benchmark from 30 studies published or released online in 2026 in five leading economics journals</p>
+        <div class="card-foot"><span class="byline">Yi Duan, Haoran Zhang, Jingwen Wang</span><span class="date">2026-12-08</span><span class="src">ArXiv</span></div>
+      </div>
+    </article></div></div>
+    </section>
+  
+    <section class="block" data-section="tools">
+      <header class="block-head">
+        <h2>오픈소스</h2>
+        <span class="block-sub">움직이는 프로젝트</span>
+      </header>
+      <div class="block-body"><div class="grid">
+    <article class="card">
+      <a class="card-title" href="https://github.com/pierridotite/mobile-agent-testers" target="_blank" rel="noopener">pierridotite/mobile-agent-testers</a>
+      <p class="item-desc">20 AI testers on 20 different phones, in parallel, on GitHub&#x27;s free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs</p>
+      <div class="card-foot"><span class="badges">★ 4.1k · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/failsafe-security/artex" target="_blank" rel="noopener">failsafe-security/artex</a>
+      <p class="item-desc">Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater &amp; browser tools.</p>
+      <div class="card-foot"><span class="badges">★ 1.2k · Go</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/mocasus/unprompted" target="_blank" rel="noopener">mocasus/unprompted</a>
+      <p class="item-desc">Art-directed web design engine &amp; anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 &amp; shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server.</p>
+      <div class="card-foot"><span class="badges">★ 720 · JavaScript</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/blotato/contentskills" target="_blank" rel="noopener">blotato/contentskills</a>
+      <p class="item-desc">Content Skills for AI Agents: create videos, edit videos, full video editor, write scripts, 1000+ effects, post to social media, and create DM automations. Ready-to-deploy whitelabel for your agency &amp; SaaS.</p>
+      <div class="card-foot"><span class="badges">★ 580 · JavaScript</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/google-deepmind/robotics-antigravity-plugin" target="_blank" rel="noopener">google-deepmind/robotics-antigravity-plugin</a>
+      <p class="item-desc">GDM Robotics Skills for agentic robotics workflows across simulation and real robots.</p>
+      <div class="card-foot"><span class="badges">★ 541 · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/ysunyang4/Nexus" target="_blank" rel="noopener">ysunyang4/Nexus</a>
+      <p class="item-desc">A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.</p>
+      <div class="card-foot"><span class="badges">★ 541 · TypeScript</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/dualverse-ai/pocketrl" target="_blank" rel="noopener">dualverse-ai/pocketrl</a>
+      <p class="item-desc">Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.</p>
+      <div class="card-foot"><span class="badges">★ 140 · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/om-ai-lab/VLX-Decide" target="_blank" rel="noopener">om-ai-lab/VLX-Decide</a>
+      <p class="item-desc">A robust decision model for multimodal agents with MoR</p>
+      <div class="card-foot"><span class="badges">★ 88</span><span class="src">GitHub</span></div>
+    </article></div></div>
+    </section>
+
+  <footer class="site-foot">
+    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
+    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var b=document.body; b.classList.add('has-tb');
+  // 다크모드
+  var dt=document.getElementById('darkToggle');
+  var saved=localStorage.getItem('aibrief-theme');
+  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
+  dt.addEventListener('click',function(){
+    var dark=dt.textContent.indexOf('라이트')===-1;
+    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
+    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
+  });
+  // 검색 (호 내 하이라이팅 + 필터)
+  var s=document.getElementById('siteSearch');
+  s.addEventListener('input',function(){
+    var q=s.value.trim().toLowerCase();
+    var cards=document.querySelectorAll('.card,.row');
+    cards.forEach(function(c){
+      var t=c.textContent.toLowerCase();
+      var hit=!q||t.indexOf(q)>-1;
+      c.style.display=hit?'':'none';
+      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
+      if(q&&hit){var tt=c.innerHTML;
+        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
+    });
+    document.querySelectorAll('.block').forEach(function(bl){
+      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
+      bl.style.display=(q&&!any)?'none':'';
+    });
+  });
+  // Google 번역 위젯 (키 불필요)
+  var g=document.createElement('script');
+  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
+  window.__aibT=function(){
+    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
+    var sel=document.querySelector('#gt-mount .goog-te-combo');
+    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
+  };
+  document.body.appendChild(g);
+})();
+</script>
+
+</body>
+</html>
