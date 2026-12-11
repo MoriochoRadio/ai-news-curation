@@ -1,0 +1,222 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T20:35:53+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 4,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 4
+    }
+  ],
+  "trending": [
+    {
+      "title": "Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "HackerNews",
+      "points": 94,
+      "comments": 104,
+      "author": "rbinv",
+      "date": "2026-12-09",
+      "desc": "",
+      "summary_ko": "구글 AI 울트라 플랜이 적격 코딩 에이전트에 적용되어 고성능 모델을 바로 활용할 수 있게 되었습니다."
+    },
+    {
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "source": "HackerNews",
+      "points": 75,
+      "comments": 41,
+      "author": "atarus",
+      "date": "2026-12-10",
+      "desc": "",
+      "summary_ko": "Cekura가 음성 AI의 감성 지능을 벤치마크해 공감 능력 평가를 표준화합니다."
+    },
+    {
+      "title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+      "url": "https://github.com/yourappspace/yourappspace-mcp",
+      "source": "HackerNews",
+      "points": 15,
+      "comments": 1,
+      "author": "tim_yas",
+      "date": "2026-12-09",
+      "desc": "",
+      "summary_ko": "Entity MCP가 AI 에이전트용 스키마·UI·RLS/FLS를 제공해 로우 SQL 없이 안전한 데이터 접근을 가능하게 합니다."
+    },
+    {
+      "title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+      "url": "https://commonplace-technologies.github.io/kernel/testbed/",
+      "source": "HackerNews",
+      "points": 15,
+      "comments": 7,
+      "author": "johnbacus",
+      "date": "2026-12-09",
+      "desc": "",
+      "summary_ko": "종이 표면 기반 아키텍처 모델링 커널이 1인 개발로 제공되어 빠른 설계 프로토타이핑을 지원합니다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "url": "https://arxiv.org/pdf/2612.17271v1",
+      "source": "ArXiv",
+      "authors": "Hanav Modasiya, R. Patrick Xian, Ahmed Alaa",
+      "date": "2026-12-10",
+      "desc": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions o"
+    },
+    {
+      "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+      "url": "https://arxiv.org/pdf/2612.17087v1",
+      "source": "ArXiv",
+      "authors": "Karuna Grewal, P. Brighten Godfrey, Justin Hsu",
+      "date": "2026-12-10",
+      "desc": "The execution of a complex agentic task can be viewed as a tree of nested calls to agents and tools. Safety policies for such executions may impose constraints on the relative positions of calls in the tree and the data communicated between them. An agent may successfully complet"
+    },
+    {
+      "title": "An Autonomous AI Agent for Validating External Attack-Surface Exploitability",
+      "url": "https://arxiv.org/pdf/2612.17044v1",
+      "source": "ArXiv",
+      "authors": "Ralph Elsaghbini, Omran Berjawi, Walid Fahs",
+      "date": "2026-12-10",
+      "desc": "Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front of it. We present an "
+    },
+    {
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "url": "https://arxiv.org/pdf/2612.16993v1",
+      "source": "ArXiv",
+      "authors": "Jun Yang, Wei Zhang, Kexin Pei",
+      "date": "2026-12-10",
+      "desc": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's proper"
+    },
+    {
+      "title": "MemCtrl: Do users have control over their agent's memory?",
+      "url": "https://arxiv.org/pdf/2612.16892v1",
+      "source": "ArXiv",
+      "authors": "Yao Tong, Jie Zhang, Avital Shafran",
+      "date": "2026-12-10",
+      "desc": "As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent's memory? Prior work largely f"
+    },
+    {
+      "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+      "url": "https://arxiv.org/pdf/2612.16603v1",
+      "source": "ArXiv",
+      "authors": "Shawn Wanxiang Zhong, Junxuan Liao, Xiangpeng Hao",
+      "date": "2026-12-10",
+      "desc": "AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past states hard to reprod"
+    },
+    {
+      "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+      "url": "https://arxiv.org/pdf/2612.16477v1",
+      "source": "ArXiv",
+      "authors": "Xinhua Xiao",
+      "date": "2026-12-10",
+      "desc": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash, time out, emit malformed or schema-incomplete output, regi"
+    },
+    {
+      "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+      "url": "https://arxiv.org/pdf/2612.16375v1",
+      "source": "ArXiv",
+      "authors": "Shailesh K. R., Mohammed Jamil Nasir",
+      "date": "2026-12-10",
+      "desc": "Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or refuse to change one patient's appointment at another caller's "
+    }
+  ],
+  "tools": [
+    {
+      "title": "ThreatDefence/agentic-attack-detections",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "source": "GitHub",
+      "stars": 1900,
+      "language": "Python",
+      "desc": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS."
+    },
+    {
+      "title": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "source": "GitHub",
+      "stars": 1122,
+      "language": "Rust",
+      "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust."
+    },
+    {
+      "title": "w01fb0ss/PiBot",
+      "url": "https://github.com/w01fb0ss/PiBot",
+      "source": "GitHub",
+      "stars": 954,
+      "language": "TypeScript",
+      "desc": "Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code & Codex as Bots, computer use, browser, MCP. Open source, no telemetry."
+    },
+    {
+      "title": "infinitary-labs/infinitary-apps",
+      "url": "https://github.com/infinitary-labs/infinitary-apps",
+      "source": "GitHub",
+      "stars": 920,
+      "language": "TypeScript",
+      "desc": "Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion."
+    },
+    {
+      "title": "maobao-ai/banana3-25d-parallax",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "source": "GitHub",
+      "stars": 747,
+      "language": "Python",
+      "desc": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)"
+    },
+    {
+      "title": "Developing-Gamer/agent-sim",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "source": "GitHub",
+      "stars": 722,
+      "language": "Rust",
+      "desc": "MacOS & iOS simulators for AI agents, on Linux VMs (No GPU)."
+    },
+    {
+      "title": "meka-im/google-trends-for-agent",
+      "url": "https://github.com/meka-im/google-trends-for-agent",
+      "source": "GitHub",
+      "stars": 510,
+      "language": "TypeScript",
+      "desc": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors"
+    },
+    {
+      "title": "agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "source": "GitHub",
+      "stars": 470,
+      "language": "Rust",
+      "desc": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting."
+    }
+  ]
+}
