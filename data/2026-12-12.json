@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:52:08+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 1,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 1
+    }
+  ],
+  "trending": [
+    {
+      "title": "Show HN: Cekura – Benchmarking emotional intelligence in voice AI",
+      "url": "https://news.ycombinator.com/item?id=50840628",
+      "source": "HackerNews",
+      "points": 81,
+      "comments": 46,
+      "author": "atarus",
+      "date": "2026-12-10",
+      "desc": "",
+      "summary_ko": "Cekura는 음성 AI의 감성 지능을 벤치마크하는 도구로, 감정 이해 능력을 정량 평가해 서비스 품질 향상에 기여한다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Intervened partial replay for multi-turn agent trajectory repair",
+      "url": "https://arxiv.org/pdf/2612.17271v1",
+      "source": "ArXiv",
+      "authors": "Hanav Modasiya, R. Patrick Xian, Ahmed Alaa",
+      "date": "2026-12-10",
+      "desc": "The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions o"
+    },
+    {
+      "title": "Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents",
+      "url": "https://arxiv.org/pdf/2612.17087v1",
+      "source": "ArXiv",
+      "authors": "Karuna Grewal, P. Brighten Godfrey, Justin Hsu",
+      "date": "2026-12-10",
+      "desc": "The execution of a complex agentic task can be viewed as a tree of nested calls to agents and tools. Safety policies for such executions may impose constraints on the relative positions of calls in the tree and the data communicated between them. An agent may successfully complet"
+    },
+    {
+      "title": "An Autonomous AI Agent for Validating External Attack-Surface Exploitability",
+      "url": "https://arxiv.org/pdf/2612.17044v1",
+      "source": "ArXiv",
+      "authors": "Ralph Elsaghbini, Omran Berjawi, Walid Fahs",
+      "date": "2026-12-10",
+      "desc": "Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front of it. We present an "
+    },
+    {
+      "title": "From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM",
+      "url": "https://arxiv.org/pdf/2612.16993v1",
+      "source": "ArXiv",
+      "authors": "Jun Yang, Wei Zhang, Kexin Pei",
+      "date": "2026-12-10",
+      "desc": "AI4Code models have made \"vibe-coding\" routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent's proper"
+    },
+    {
+      "title": "MemCtrl: Do users have control over their agent's memory?",
+      "url": "https://arxiv.org/pdf/2612.16892v1",
+      "source": "ArXiv",
+      "authors": "Yao Tong, Jie Zhang, Avital Shafran",
+      "date": "2026-12-10",
+      "desc": "As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent's memory? Prior work largely f"
+    },
+    {
+      "title": "PicoVMs: Agent Environments as Deterministic State Machines",
+      "url": "https://arxiv.org/pdf/2612.16603v1",
+      "source": "ArXiv",
+      "authors": "Shawn Wanxiang Zhong, Junxuan Liao, Xiangpeng Hao",
+      "date": "2026-12-10",
+      "desc": "AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past states hard to reprod"
+    },
+    {
+      "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+      "url": "https://arxiv.org/pdf/2612.16477v1",
+      "source": "ArXiv",
+      "authors": "Xinhua Xiao",
+      "date": "2026-12-10",
+      "desc": "Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash, time out, emit malformed or schema-incomplete output, regi"
+    },
+    {
+      "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
+      "url": "https://arxiv.org/pdf/2612.16375v1",
+      "source": "ArXiv",
+      "authors": "Shailesh K. R., Mohammed Jamil Nasir",
+      "date": "2026-12-10",
+      "desc": "Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or refuse to change one patient's appointment at another caller's "
+    }
+  ],
+  "tools": [
+    {
+      "title": "Tencent/WePocketModel",
+      "url": "https://github.com/Tencent/WePocketModel",
+      "source": "GitHub",
+      "stars": 1237,
+      "language": "Python",
+      "desc": "A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence."
+    },
+    {
+      "title": "boringmarketer/boring-marketing-skills",
+      "url": "https://github.com/boringmarketer/boring-marketing-skills",
+      "source": "GitHub",
+      "stars": 1041,
+      "language": "Python",
+      "desc": "32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT."
+    },
+    {
+      "title": "lumtekvn/lumreels",
+      "url": "https://github.com/lumtekvn/lumreels",
+      "source": "GitHub",
+      "stars": 751,
+      "language": "JavaScript",
+      "desc": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents."
+    },
+    {
+      "title": "51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "source": "GitHub",
+      "stars": 576,
+      "language": "Python",
+      "desc": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex."
+    },
+    {
+      "title": "deemo0666/pallas-agent",
+      "url": "https://github.com/deemo0666/pallas-agent",
+      "source": "GitHub",
+      "stars": 412,
+      "language": "Swift",
+      "desc": "Personal AI agent for iPhone, iPad & Mac — operates your signed-in apps without passwords, makes AI phone calls with live takeover, and connects your devices. Open core (Swift/SwiftUI)."
+    },
+    {
+      "title": "mbzuai-oryx/LoopedWSP",
+      "url": "https://github.com/mbzuai-oryx/LoopedWSP",
+      "source": "GitHub",
+      "stars": 153,
+      "language": "Python",
+      "desc": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning"
+    },
+    {
+      "title": "SergiuDeveloper/OpenAristotle",
+      "url": "https://github.com/SergiuDeveloper/OpenAristotle",
+      "source": "GitHub",
+      "stars": 14,
+      "language": "Prolog",
+      "desc": "Verifiable AI reasoning: an open knowledge base of logical facts from Wikipedia. Every answer is derived by a logic engine and traced to its source. Prolog, API + MCP."
+    },
+    {
+      "title": "AI-Prompt-Development/chain-of-thought-prompts",
+      "url": "https://github.com/AI-Prompt-Development/chain-of-thought-prompts",
+      "source": "GitHub",
+      "stars": 12,
+      "language": "",
+      "desc": "Chain-of-Thought, Tree-of-Thought, and ReAct prompt collections — step-by-step reasoning frameworks for complex problem solving"
+    }
+  ]
+}

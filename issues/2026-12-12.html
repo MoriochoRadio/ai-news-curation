@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The AI Brief — 2026년 12월 12일</title>
+<link rel="stylesheet" href="../assets/style.css" />
+
+<style>
+.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
+  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
+  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
+.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
+  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
+.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
+  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
+.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
+body.has-tb{padding-top:52px;}
+mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
+#goog-gt-tt,#goog-te-banner{display:none!important;}
+.goog-te-gadget{font-size:0!important;}
+.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
+  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
+</style>
+
+</head>
+<body>
+
+<div class="tb-fixed">
+  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
+  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
+  <div id="gt-mount"></div>
+</div>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand">The AI Brief</div>
+    <div class="issue-date">2026년 12월 12일</div>
+    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
+    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
+  </header>
+
+  
+    <section class="block tldr">
+      <header class="block-head">
+        <h2>한눈에 요약</h2>
+        <span class="block-sub">TL;DR</span>
+      </header>
+      <div class="block-body">
+        <p class="tldr-count">트렌딩 <b>1</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
+        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> Show HN: Cekura – Benchmarking emotional intelligence in voice AI</li><li><span class="tldr-tag">논문 픽</span> Intervened partial replay for multi-turn agent trajectory repair</li><li><span class="tldr-tag">프로젝트 픽</span> Tencent/WePocketModel</li></ul>
+      </div>
+    </section>
+  
+    <section class="block" data-section="trending">
+      <header class="block-head">
+        <h2>트렌딩</h2>
+        <span class="block-sub">지금 주목받는 AI 이야기</span>
+      </header>
+      <div class="block-body"><div class="grid">
+    <article class="card">
+      <a class="card-title" href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener">Show HN: Cekura – Benchmarking emotional intelligence in voice AI</a>
+      <p class="item-desc">Cekura는 음성 AI의 감성 지능을 벤치마크하는 도구로, 감정 이해 능력을 정량 평가해 서비스 품질 향상에 기여한다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 81 · 💬 46</span><span class="src">HackerNews</span></div>
+    </article></div></div>
+    </section>
+  
+    <section class="block" data-section="papers">
+      <header class="block-head">
+        <h2>논문</h2>
+        <span class="block-sub">새로 나온 연구</span>
+      </header>
+      <div class="block-body"><div class="rows">
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.17271v1" target="_blank" rel="noopener">Intervened partial replay for multi-turn agent trajectory repair</a>
+        <p class="item-desc">The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions o</p>
+        <div class="card-foot"><span class="byline">Hanav Modasiya, R. Patrick Xian, Ahmed Alaa</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.17087v1" target="_blank" rel="noopener">Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents</a>
+        <p class="item-desc">The execution of a complex agentic task can be viewed as a tree of nested calls to agents and tools. Safety policies for such executions may impose constraints on the relative positions of calls in the tree and the data communicated between them. An agent may successfully complet</p>
+        <div class="card-foot"><span class="byline">Karuna Grewal, P. Brighten Godfrey, Justin Hsu</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.17044v1" target="_blank" rel="noopener">An Autonomous AI Agent for Validating External Attack-Surface Exploitability</a>
+        <p class="item-desc">Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front of it. We present an </p>
+        <div class="card-foot"><span class="byline">Ralph Elsaghbini, Omran Berjawi, Walid Fahs</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.16993v1" target="_blank" rel="noopener">From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM</a>
+        <p class="item-desc">AI4Code models have made &quot;vibe-coding&quot; routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent&#x27;s proper</p>
+        <div class="card-foot"><span class="byline">Jun Yang, Wei Zhang, Kexin Pei</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.16892v1" target="_blank" rel="noopener">MemCtrl: Do users have control over their agent&#x27;s memory?</a>
+        <p class="item-desc">As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent&#x27;s memory? Prior work largely f</p>
+        <div class="card-foot"><span class="byline">Yao Tong, Jie Zhang, Avital Shafran</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.16603v1" target="_blank" rel="noopener">PicoVMs: Agent Environments as Deterministic State Machines</a>
+        <p class="item-desc">AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past states hard to reprod</p>
+        <div class="card-foot"><span class="byline">Shawn Wanxiang Zhong, Junxuan Liao, Xiangpeng Hao</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.16477v1" target="_blank" rel="noopener">When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents</a>
+        <p class="item-desc">Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash, time out, emit malformed or schema-incomplete output, regi</p>
+        <div class="card-foot"><span class="byline">Xinhua Xiao</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.16375v1" target="_blank" rel="noopener">CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?</a>
+        <p class="item-desc">Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or refuse to change one patient&#x27;s appointment at another caller&#x27;s </p>
+        <div class="card-foot"><span class="byline">Shailesh K. R., Mohammed Jamil Nasir</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
+      </div>
+    </article></div></div>
+    </section>
+  
+    <section class="block" data-section="tools">
+      <header class="block-head">
+        <h2>오픈소스</h2>
+        <span class="block-sub">움직이는 프로젝트</span>
+      </header>
+      <div class="block-body"><div class="grid">
+    <article class="card">
+      <a class="card-title" href="https://github.com/Tencent/WePocketModel" target="_blank" rel="noopener">Tencent/WePocketModel</a>
+      <p class="item-desc">A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.</p>
+      <div class="card-foot"><span class="badges">★ 1.2k · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/boringmarketer/boring-marketing-skills" target="_blank" rel="noopener">boringmarketer/boring-marketing-skills</a>
+      <p class="item-desc">32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.</p>
+      <div class="card-foot"><span class="badges">★ 1.0k · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/lumtekvn/lumreels" target="_blank" rel="noopener">lumtekvn/lumreels</a>
+      <p class="item-desc">Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.</p>
+      <div class="card-foot"><span class="badges">★ 751 · JavaScript</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener">51bodila/awesome-chatgpt-trading</a>
+      <p class="item-desc">Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.</p>
+      <div class="card-foot"><span class="badges">★ 576 · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/deemo0666/pallas-agent" target="_blank" rel="noopener">deemo0666/pallas-agent</a>
+      <p class="item-desc">Personal AI agent for iPhone, iPad &amp; Mac — operates your signed-in apps without passwords, makes AI phone calls with live takeover, and connects your devices. Open core (Swift/SwiftUI).</p>
+      <div class="card-foot"><span class="badges">★ 412 · Swift</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/mbzuai-oryx/LoopedWSP" target="_blank" rel="noopener">mbzuai-oryx/LoopedWSP</a>
+      <p class="item-desc">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</p>
+      <div class="card-foot"><span class="badges">★ 153 · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/SergiuDeveloper/OpenAristotle" target="_blank" rel="noopener">SergiuDeveloper/OpenAristotle</a>
+      <p class="item-desc">Verifiable AI reasoning: an open knowledge base of logical facts from Wikipedia. Every answer is derived by a logic engine and traced to its source. Prolog, API + MCP.</p>
+      <div class="card-foot"><span class="badges">★ 14 · Prolog</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/AI-Prompt-Development/chain-of-thought-prompts" target="_blank" rel="noopener">AI-Prompt-Development/chain-of-thought-prompts</a>
+      <p class="item-desc">Chain-of-Thought, Tree-of-Thought, and ReAct prompt collections — step-by-step reasoning frameworks for complex problem solving</p>
+      <div class="card-foot"><span class="badges">★ 12</span><span class="src">GitHub</span></div>
+    </article></div></div>
+    </section>
+
+  <footer class="site-foot">
+    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
+    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var b=document.body; b.classList.add('has-tb');
+  // 다크모드
+  var dt=document.getElementById('darkToggle');
+  var saved=localStorage.getItem('aibrief-theme');
+  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
+  dt.addEventListener('click',function(){
+    var dark=dt.textContent.indexOf('라이트')===-1;
+    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
+    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
+  });
+  // 검색 (호 내 하이라이팅 + 필터)
+  var s=document.getElementById('siteSearch');
+  s.addEventListener('input',function(){
+    var q=s.value.trim().toLowerCase();
+    var cards=document.querySelectorAll('.card,.row');
+    cards.forEach(function(c){
+      var t=c.textContent.toLowerCase();
+      var hit=!q||t.indexOf(q)>-1;
+      c.style.display=hit?'':'none';
+      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
+      if(q&&hit){var tt=c.innerHTML;
+        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
+    });
+    document.querySelectorAll('.block').forEach(function(bl){
+      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
+      bl.style.display=(q&&!any)?'none':'';
+    });
+  });
+  // Google 번역 위젯 (키 불필요)
+  var g=document.createElement('script');
+  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
+  window.__aibT=function(){
+    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
+    var sel=document.querySelector('#gt-mount .goog-te-combo');
+    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
+  };
+  document.body.appendChild(g);
+})();
+</script>
+
+</body>
+</html>
