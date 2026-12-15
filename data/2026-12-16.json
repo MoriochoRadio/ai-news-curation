@@ -1,0 +1,212 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T01:03:29+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 4,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 4
+    }
+  ],
+  "trending": [
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "source": "HackerNews",
+      "points": 108,
+      "comments": 75,
+      "author": "Anon84",
+      "date": "2026-12-13",
+      "desc": "",
+      "summary_ko": "AI Hulud는 AI 에이전트를 노리는 실시간 악성 캠페인으로 확산 중이며, 보안 대응이 시급하다."
+    },
+    {
+      "title": "Brazil's Nubank will provide an MCP server for AI agents",
+      "url": "https://nu-mcp.nubank.com.br/?lang=en",
+      "source": "HackerNews",
+      "points": 107,
+      "comments": 52,
+      "author": "vilasa",
+      "date": "2026-12-15",
+      "desc": "",
+      "summary_ko": "브라질 누뱅크가 AI 에이전트용 MCP 서버를 제공해 금융 자동화 생태계를 확장한다."
+    },
+    {
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "source": "HackerNews",
+      "points": 76,
+      "comments": 44,
+      "author": "4architmehta",
+      "date": "2026-12-14",
+      "desc": "",
+      "summary_ko": "YC W25 출신 AgentJam이 웹 상의 모든 에이전트와 대화할 수 있는 프로토콜을 공개했다."
+    },
+    {
+      "title": "Perplexity: The Browser in the Agent API",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
+      "source": "HackerNews",
+      "points": 26,
+      "comments": 7,
+      "author": "gmays",
+      "date": "2026-12-15",
+      "desc": "",
+      "summary_ko": "Perplexity가 에이전트 API에 내장 브라우저를 추가해 실시간 웹 검색과 상호작용을 가능하게 했다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
+      "url": "https://arxiv.org/pdf/2612.22831v1",
+      "source": "ArXiv",
+      "authors": "Jasin Cekinmez, Addison J. Wu, Thomas L. Griffiths",
+      "date": "2026-12-14",
+      "desc": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble j"
+    },
+    {
+      "title": "Procedural VFX Generation with AI Agents",
+      "url": "https://arxiv.org/pdf/2612.22765v1",
+      "source": "ArXiv",
+      "authors": "Yuekun Dai, Weifeng Chen, Yijun Li",
+      "date": "2026-12-14",
+      "desc": "Professional visual effects (VFX) are authored as layered, procedural projects whose components, parameters, and timelines remain editable. Existing generative approaches instead synthesize flattened videos, limiting fine-grained control, reuse, and integration into authoring wor"
+    },
+    {
+      "title": "A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data",
+      "url": "https://arxiv.org/pdf/2612.22685v1",
+      "source": "ArXiv",
+      "authors": "Emanuele Nicoletti, Fabrizio Pittorino, Wesley Qi Tong Poh",
+      "date": "2026-12-14",
+      "desc": "Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on both sides of a split, the test includes conditions already seen in training. Wh"
+    },
+    {
+      "title": "CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle",
+      "url": "https://arxiv.org/pdf/2612.22656v1",
+      "source": "ArXiv",
+      "authors": "Guanyun Zou, Fei Ye, Tianyi Zhang",
+      "date": "2026-12-14",
+      "desc": "Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential workflows such as digital marketing. We argue that this disconnect reflects a core evaluation gap: existing benchmar"
+    },
+    {
+      "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
+      "url": "https://arxiv.org/pdf/2612.22551v1",
+      "source": "ArXiv",
+      "authors": "Anton Sokolov",
+      "date": "2026-12-14",
+      "desc": "An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can still see. Tokens removed against a task score, the usual evaluation, does not say which evidence was lost or on what material. Each case carrie"
+    },
+    {
+      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "url": "https://arxiv.org/pdf/2612.22462v1",
+      "source": "ArXiv",
+      "authors": "Bingxian Wu, Zhounan Yu, Jin Bai",
+      "date": "2026-12-14",
+      "desc": "Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdep"
+    },
+    {
+      "title": "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
+      "url": "https://arxiv.org/pdf/2612.22353v1",
+      "source": "ArXiv",
+      "authors": "Dan Mitrea, Tudor Cioara, Liana Toderean",
+      "date": "2026-12-14",
+      "desc": "The coordination of distributed grid-forming inverters is challenging because independently owned resources must achieve system-level stability and power-sharing objectives using decentralized and potentially malicious information about local capabilities and operating conditions"
+    },
+    {
+      "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
+      "url": "https://arxiv.org/pdf/2612.22068v1",
+      "source": "ArXiv",
+      "authors": "Jincen Luo, Rui Gao, Hao Liang",
+      "date": "2026-12-14",
+      "desc": "Existing financial LLM benchmarks mainly test reasoning over financial reports and tables or translating specified strategies into executable code. These tasks assess financial understanding and reliable execution, leaving open whether agents can independently construct financial"
+    }
+  ],
+  "tools": [
+    {
+      "title": "wrong-nebula/sculta",
+      "url": "https://github.com/wrong-nebula/sculta",
+      "source": "GitHub",
+      "stars": 27779,
+      "language": "Rust",
+      "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
+    },
+    {
+      "title": "clipy-recorder/clipy",
+      "url": "https://github.com/clipy-recorder/clipy",
+      "source": "GitHub",
+      "stars": 3947,
+      "language": "Rust",
+      "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
+    },
+    {
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "source": "GitHub",
+      "stars": 3054,
+      "language": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+    },
+    {
+      "title": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "source": "GitHub",
+      "stars": 970,
+      "language": "HTML",
+      "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally."
+    },
+    {
+      "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
+      "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
+      "source": "GitHub",
+      "stars": 899,
+      "language": "TypeScript",
+      "desc": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support."
+    },
+    {
+      "title": "SamuelZ12/research-sources",
+      "url": "https://github.com/SamuelZ12/research-sources",
+      "source": "GitHub",
+      "stars": 805,
+      "language": "Python",
+      "desc": "Lets AI agents read what web search misses on X, Reddit and more"
+    },
+    {
+      "title": "fahniazz/claude-shorts-skills",
+      "url": "https://github.com/fahniazz/claude-shorts-skills",
+      "source": "GitHub",
+      "stars": 774,
+      "language": "TypeScript",
+      "desc": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator."
+    },
+    {
+      "title": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "source": "GitHub",
+      "stars": 688,
+      "language": "TypeScript",
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
+    }
+  ]
+}

@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The AI Brief — 2026년 12월 16일</title>
+<link rel="stylesheet" href="../assets/style.css" />
+
+<style>
+.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
+  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
+  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
+.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
+  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
+.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
+  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
+.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
+body.has-tb{padding-top:52px;}
+mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
+#goog-gt-tt,#goog-te-banner{display:none!important;}
+.goog-te-gadget{font-size:0!important;}
+.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
+  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
+</style>
+
+</head>
+<body>
+
+<div class="tb-fixed">
+  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
+  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
+  <div id="gt-mount"></div>
+</div>
+
+<div class="wrap">
+  <header class="masthead">
+    <div class="brand">The AI Brief</div>
+    <div class="issue-date">2026년 12월 16일</div>
+    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
+    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
+  </header>
+
+  
+    <section class="block tldr">
+      <header class="block-head">
+        <h2>한눈에 요약</h2>
+        <span class="block-sub">TL;DR</span>
+      </header>
+      <div class="block-body">
+        <p class="tldr-count">트렌딩 <b>4</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
+        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</li><li><span class="tldr-tag">논문 픽</span> ConstructionBench: How Does Collaborative Visual Construction Scale?</li><li><span class="tldr-tag">프로젝트 픽</span> wrong-nebula/sculta</li></ul>
+      </div>
+    </section>
+  
+    <section class="block" data-section="trending">
+      <header class="block-head">
+        <h2>트렌딩</h2>
+        <span class="block-sub">지금 주목받는 AI 이야기</span>
+      </header>
+      <div class="block-body"><div class="grid">
+    <article class="card">
+      <a class="card-title" href="https://www.air.security/blog-posts/ai-hulud" target="_blank" rel="noopener">AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading</a>
+      <p class="item-desc">AI Hulud는 AI 에이전트를 노리는 실시간 악성 캠페인으로 확산 중이며, 보안 대응이 시급하다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 108 · 💬 75</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://nu-mcp.nubank.com.br/?lang=en" target="_blank" rel="noopener">Brazil&#x27;s Nubank will provide an MCP server for AI agents</a>
+      <p class="item-desc">브라질 누뱅크가 AI 에이전트용 MCP 서버를 제공해 금융 자동화 생태계를 확장한다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 107 · 💬 52</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://news.ycombinator.com/item?id=50891739" target="_blank" rel="noopener">Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web</a>
+      <p class="item-desc">YC W25 출신 AgentJam이 웹 상의 모든 에이전트와 대화할 수 있는 프로토콜을 공개했다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 76 · 💬 44</span><span class="src">HackerNews</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api" target="_blank" rel="noopener">Perplexity: The Browser in the Agent API</a>
+      <p class="item-desc">Perplexity가 에이전트 API에 내장 브라우저를 추가해 실시간 웹 검색과 상호작용을 가능하게 했다.</p>
+      <div class="card-foot"><span class="meta-line">▲ 26 · 💬 7</span><span class="src">HackerNews</span></div>
+    </article></div></div>
+    </section>
+  
+    <section class="block" data-section="papers">
+      <header class="block-head">
+        <h2>논문</h2>
+        <span class="block-sub">새로 나온 연구</span>
+      </header>
+      <div class="block-body"><div class="rows">
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.22831v1" target="_blank" rel="noopener">ConstructionBench: How Does Collaborative Visual Construction Scale?</a>
+        <p class="item-desc">Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble j</p>
+        <div class="card-foot"><span class="byline">Jasin Cekinmez, Addison J. Wu, Thomas L. Griffiths</span><span class="date">2026-12-14</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.22765v1" target="_blank" rel="noopener">Procedural VFX Generation with AI Agents</a>
+        <p class="item-desc">Professional visual effects (VFX) are authored as layered, procedural projects whose components, parameters, and timelines remain editable. Existing generative approaches instead synthesize flattened videos, limiting fine-grained control, reuse, and integration into authoring wor</p>
+        <div class="card-foot"><span class="byline">Yuekun Dai, Weifeng Chen, Yijun Li</span><span class="date">2026-12-14</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.22685v1" target="_blank" rel="noopener">A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data</a>
+        <p class="item-desc">Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on both sides of a split, the test includes conditions already seen in training. Wh</p>
+        <div class="card-foot"><span class="byline">Emanuele Nicoletti, Fabrizio Pittorino, Wesley Qi Tong Poh</span><span class="date">2026-12-14</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.22656v1" target="_blank" rel="noopener">CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle</a>
+        <p class="item-desc">Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential workflows such as digital marketing. We argue that this disconnect reflects a core evaluation gap: existing benchmar</p>
+        <div class="card-foot"><span class="byline">Guanyun Zou, Fei Ye, Tianyi Zhang</span><span class="date">2026-12-14</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.22551v1" target="_blank" rel="noopener">Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark</a>
+        <p class="item-desc">An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can still see. Tokens removed against a task score, the usual evaluation, does not say which evidence was lost or on what material. Each case carrie</p>
+        <div class="card-foot"><span class="byline">Anton Sokolov</span><span class="date">2026-12-14</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.22462v1" target="_blank" rel="noopener">EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation</a>
+        <p class="item-desc">Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdep</p>
+        <div class="card-foot"><span class="byline">Bingxian Wu, Zhounan Yu, Jin Bai</span><span class="date">2026-12-14</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.22353v1" target="_blank" rel="noopener">Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations</a>
+        <p class="item-desc">The coordination of distributed grid-forming inverters is challenging because independently owned resources must achieve system-level stability and power-sharing objectives using decentralized and potentially malicious information about local capabilities and operating conditions</p>
+        <div class="card-foot"><span class="byline">Dan Mitrea, Tudor Cioara, Liana Toderean</span><span class="date">2026-12-14</span><span class="src">ArXiv</span></div>
+      </div>
+    </article>
+    <article class="row">
+      <div class="row-main">
+        <a class="row-title" href="https://arxiv.org/pdf/2612.22068v1" target="_blank" rel="noopener">QuantModelBench: Can AI Agents Build Financial Models That Generalize?</a>
+        <p class="item-desc">Existing financial LLM benchmarks mainly test reasoning over financial reports and tables or translating specified strategies into executable code. These tasks assess financial understanding and reliable execution, leaving open whether agents can independently construct financial</p>
+        <div class="card-foot"><span class="byline">Jincen Luo, Rui Gao, Hao Liang</span><span class="date">2026-12-14</span><span class="src">ArXiv</span></div>
+      </div>
+    </article></div></div>
+    </section>
+  
+    <section class="block" data-section="tools">
+      <header class="block-head">
+        <h2>오픈소스</h2>
+        <span class="block-sub">움직이는 프로젝트</span>
+      </header>
+      <div class="block-body"><div class="grid">
+    <article class="card">
+      <a class="card-title" href="https://github.com/wrong-nebula/sculta" target="_blank" rel="noopener">wrong-nebula/sculta</a>
+      <p class="item-desc">A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server</p>
+      <div class="card-foot"><span class="badges">★ 27.8k · Rust</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/clipy-recorder/clipy" target="_blank" rel="noopener">clipy-recorder/clipy</a>
+      <p class="item-desc">Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots.</p>
+      <div class="card-foot"><span class="badges">★ 3.9k · Rust</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/sai2fast/zword" target="_blank" rel="noopener">sai2fast/zword</a>
+      <p class="item-desc">The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.</p>
+      <div class="card-foot"><span class="badges">★ 3.1k · Rust</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/PopostAI/popost" target="_blank" rel="noopener">PopostAI/popost</a>
+      <p class="item-desc">Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally.</p>
+      <div class="card-foot"><span class="badges">★ 970 · HTML</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G" target="_blank" rel="noopener">andrewngcanton-gif/MCP-SuperAssistant-G</a>
+      <p class="item-desc">Turn Gemini Web &amp; Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex &amp; RTK support.</p>
+      <div class="card-foot"><span class="badges">★ 899 · TypeScript</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/SamuelZ12/research-sources" target="_blank" rel="noopener">SamuelZ12/research-sources</a>
+      <p class="item-desc">Lets AI agents read what web search misses on X, Reddit and more</p>
+      <div class="card-foot"><span class="badges">★ 805 · Python</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/fahniazz/claude-shorts-skills" target="_blank" rel="noopener">fahniazz/claude-shorts-skills</a>
+      <p class="item-desc">Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.</p>
+      <div class="card-foot"><span class="badges">★ 774 · TypeScript</span><span class="src">GitHub</span></div>
+    </article>
+    <article class="card">
+      <a class="card-title" href="https://github.com/future-agi/omega" target="_blank" rel="noopener">future-agi/omega</a>
+      <p class="item-desc">Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)</p>
+      <div class="card-foot"><span class="badges">★ 688 · TypeScript</span><span class="src">GitHub</span></div>
+    </article></div></div>
+    </section>
+
+  <footer class="site-foot">
+    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
+    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  var b=document.body; b.classList.add('has-tb');
+  // 다크모드
+  var dt=document.getElementById('darkToggle');
+  var saved=localStorage.getItem('aibrief-theme');
+  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
+  dt.addEventListener('click',function(){
+    var dark=dt.textContent.indexOf('라이트')===-1;
+    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
+    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
+  });
+  // 검색 (호 내 하이라이팅 + 필터)
+  var s=document.getElementById('siteSearch');
+  s.addEventListener('input',function(){
+    var q=s.value.trim().toLowerCase();
+    var cards=document.querySelectorAll('.card,.row');
+    cards.forEach(function(c){
+      var t=c.textContent.toLowerCase();
+      var hit=!q||t.indexOf(q)>-1;
+      c.style.display=hit?'':'none';
+      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
+      if(q&&hit){var tt=c.innerHTML;
+        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
+    });
+    document.querySelectorAll('.block').forEach(function(bl){
+      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
+      bl.style.display=(q&&!any)?'none':'';
+    });
+  });
+  // Google 번역 위젯 (키 불필요)
+  var g=document.createElement('script');
+  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
+  window.__aibT=function(){
+    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
+    var sel=document.querySelector('#gt-mount .goog-te-combo');
+    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
+  };
+  document.body.appendChild(g);
+})();
+</script>
+
+</body>
+</html>
