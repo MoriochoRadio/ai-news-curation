@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T01:03:29+09:00",
+  "generated_at": "2026-12-16T14:52:08+09:00",
   "topics": [
     "AI agents",
     "LLM reasoning",
@@ -18,7 +18,7 @@
     "AI safety": "AI 안전성"
   },
   "counts": {
-    "trending": 4,
+    "trending": 5,
     "papers": 8,
     "tools": 8
   },
@@ -28,119 +28,130 @@
       "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
       "outcome": "ok",
       "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
-      "n": 4
+      "n": 2
     }
   ],
   "trending": [
     {
-      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "title": "Ask HN: How do I stop getting dumber",
+      "url": "https://news.ycombinator.com/item?id=50906074",
       "source": "HackerNews",
-      "points": 108,
-      "comments": 75,
-      "author": "Anon84",
-      "date": "2026-12-13",
+      "points": 595,
+      "comments": 428,
+      "author": "akapadia4",
+      "date": "2026-12-15",
       "desc": "",
-      "summary_ko": "AI Hulud는 AI 에이전트를 노리는 실시간 악성 캠페인으로 확산 중이며, 보안 대응이 시급하다."
+      "summary_ko": "인지 능력 저하를 막기 위한 학습 습관과 정보 섭취 전략을 묻는 개발자들의 진지한 토론 스레드입니다."
     },
     {
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "url": "https://nu-mcp.nubank.com.br/?lang=en",
       "source": "HackerNews",
-      "points": 107,
-      "comments": 52,
+      "points": 127,
+      "comments": 61,
       "author": "vilasa",
       "date": "2026-12-15",
       "desc": "",
       "summary_ko": "브라질 누뱅크가 AI 에이전트용 MCP 서버를 제공해 금융 자동화 생태계를 확장한다."
     },
     {
-      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
-      "url": "https://news.ycombinator.com/item?id=50891739",
+      "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
+      "url": "https://news.ycombinator.com/item?id=50905886",
       "source": "HackerNews",
-      "points": 76,
-      "comments": 44,
-      "author": "4architmehta",
-      "date": "2026-12-14",
+      "points": 113,
+      "comments": 54,
+      "author": "windsor",
+      "date": "2026-12-15",
       "desc": "",
-      "summary_ko": "YC W25 출신 AgentJam이 웹 상의 모든 에이전트와 대화할 수 있는 프로토콜을 공개했다."
+      "summary_ko": "EC2의 탄력성을 되살려 자동 확장과 비용 최적화를 쉽게 해주는 Dedalus Machines 도구를 소개합니다."
     },
     {
-      "title": "Perplexity: The Browser in the Agent API",
+      "title": "Browser in the Agent API",
       "url": "https://www.perplexity.ai/hub/blog/introducing-the-browser-in-the-agent-api",
       "source": "HackerNews",
-      "points": 26,
-      "comments": 7,
+      "points": 91,
+      "comments": 57,
       "author": "gmays",
       "date": "2026-12-15",
       "desc": "",
       "summary_ko": "Perplexity가 에이전트 API에 내장 브라우저를 추가해 실시간 웹 검색과 상호작용을 가능하게 했다."
+    },
+    {
+      "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
+      "url": "https://news.ycombinator.com/item?id=50891739",
+      "source": "HackerNews",
+      "points": 82,
+      "comments": 45,
+      "author": "4architmehta",
+      "date": "2026-12-14",
+      "desc": "",
+      "summary_ko": "YC W25 출신 AgentJam이 웹 상의 모든 에이전트와 대화할 수 있는 프로토콜을 공개했다."
     }
   ],
   "papers": [
     {
-      "title": "ConstructionBench: How Does Collaborative Visual Construction Scale?",
-      "url": "https://arxiv.org/pdf/2612.22831v1",
+      "title": "Memory-Enabled AI Agents Achieve Continual Improvement in Biomedical Science",
+      "url": "https://arxiv.org/pdf/2612.24873v1",
       "source": "ArXiv",
-      "authors": "Jasin Cekinmez, Addison J. Wu, Thomas L. Griffiths",
-      "date": "2026-12-14",
-      "desc": "Collaborating in the physical world requires agents to plan their work, keep track of progress, and coordinate their actions. How well do these abilities scale as AI agent teams grow? We introduce ConstructionBench, a benchmark where teams of AI agents work together to assemble j"
+      "authors": "Chen Jin, Kexin Xu, Hossein A. Rahmani",
+      "date": "2026-12-15",
+      "desc": "Scientific research is a cumulative endeavour, each investigation generating methodological knowledge that should inform the next. However, current AI scientific agents largely start each investigation from scratch and have limited ability to reliably accumulate capability from t"
     },
     {
-      "title": "Procedural VFX Generation with AI Agents",
-      "url": "https://arxiv.org/pdf/2612.22765v1",
+      "title": "ChemLean: Machine-Checked Formalisation and Relation Analysis of Chemical Theories in Lean 4",
+      "url": "https://arxiv.org/pdf/2612.24774v1",
       "source": "ArXiv",
-      "authors": "Yuekun Dai, Weifeng Chen, Yijun Li",
-      "date": "2026-12-14",
-      "desc": "Professional visual effects (VFX) are authored as layered, procedural projects whose components, parameters, and timelines remain editable. Existing generative approaches instead synthesize flattened videos, limiting fine-grained control, reuse, and integration into authoring wor"
+      "authors": "Junyi Gong, Zijie Qiu, Shuquan Ye",
+      "date": "2026-12-15",
+      "desc": "Chemical theories are often stated with implicit premises and relations. We present ChemLean, a distributed platform in which human-directed AI agents formalise chemical theories in Lean 4 and construct machine-checked relations between accepted formalisations. A versioned submis"
     },
     {
-      "title": "A file-level catalog of cells and test conditions for leakage-aware machine learning on public battery data",
-      "url": "https://arxiv.org/pdf/2612.22685v1",
+      "title": "Names Without Mandates: Who Answers When Machines Act in Someone's Name, from AI Agents to Robots and Autonomous Vehicles",
+      "url": "https://arxiv.org/pdf/2612.23936v1",
       "source": "ArXiv",
-      "authors": "Emanuele Nicoletti, Fabrizio Pittorino, Wesley Qi Tong Poh",
-      "date": "2026-12-14",
-      "desc": "Battery machine learning models learn from public data in which experiments often test several cells under one condition. Such cells form a condition group, and we call them twins. When twins fall on both sides of a split, the test includes conditions already seen in training. Wh"
+      "authors": "Hanjing Shi",
+      "date": "2026-12-15",
+      "desc": "Machines now act in people's names: software agents send messages and make purchases, household robots handle objects, driverless cars carry passengers. Each act raises three questions: who authorized it, who answers for it, and who can contest it. Industry and government are ans"
     },
     {
-      "title": "CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle",
-      "url": "https://arxiv.org/pdf/2612.22656v1",
+      "title": "CloudFS: An Agent-Native Interface for Cloud Infrastructure Management",
+      "url": "https://arxiv.org/pdf/2612.23711v1",
       "source": "ArXiv",
-      "authors": "Guanyun Zou, Fei Ye, Tianyi Zhang",
-      "date": "2026-12-14",
-      "desc": "Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential workflows such as digital marketing. We argue that this disconnect reflects a core evaluation gap: existing benchmar"
+      "authors": "Zhenning Yang, Minghao Li, Kaden Gruizenga",
+      "date": "2026-12-15",
+      "desc": "AI agents are increasingly used to manage live cloud infrastructure, where mistakes can disrupt services or destroy data. Reliable management requires discovering existing infrastructure, keeping that view current, and managing every operation, yet current cloud interfaces leave "
     },
     {
-      "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
-      "url": "https://arxiv.org/pdf/2612.22551v1",
+      "title": "Biomedical AI Agent Efficiency: Benchmarking and Improvement with TraceCoach",
+      "url": "https://arxiv.org/pdf/2612.23640v1",
       "source": "ArXiv",
-      "authors": "Anton Sokolov",
-      "date": "2026-12-14",
-      "desc": "An AI agent that works on a task for hours reads far more than it was asked, and compressing that material decides what evidence it can still see. Tokens removed against a task score, the usual evaluation, does not say which evidence was lost or on what material. Each case carrie"
+      "authors": "Zheren Zhu, Kento Tokuyama, Alisha Saboowala",
+      "date": "2026-12-15",
+      "desc": "Biomedical AI agents solve research tasks through iterative reasoning, retrieval, tool use, and code execution, yet evaluation typically emphasizes final-answer accuracy rather than end-to-end resource use. We instrument the open-source Biomni framework and serialize visible traj"
     },
     {
-      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
-      "url": "https://arxiv.org/pdf/2612.22462v1",
+      "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+      "url": "https://arxiv.org/pdf/2612.23541v1",
       "source": "ArXiv",
-      "authors": "Bingxian Wu, Zhounan Yu, Jin Bai",
-      "date": "2026-12-14",
-      "desc": "Scientific investigations in Earth observation (EO) rely heavily on rigorous spatiotemporal reasoning and physical modeling, combining multi-source heterogeneous sensor data, geospatial processing pipelines, and interdisciplinary analysis into long-horizon workflows with interdep"
+      "authors": "Joshua C. Yang, Catherine Ge-Wang, Addie Foote",
+      "date": "2026-12-15",
+      "desc": "Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering work, human auditors face a growing volume of increasingly complex records, including agentic traces of model reas"
     },
     {
-      "title": "Decentralized Coordination and Physics-Based Accountability of Grid-Forming Inverters through AI Agent Representations",
-      "url": "https://arxiv.org/pdf/2612.22353v1",
+      "title": "FalseLead: Auditing Research Records for Reliable AI Self-Improvement",
+      "url": "https://arxiv.org/pdf/2612.23467v1",
       "source": "ArXiv",
-      "authors": "Dan Mitrea, Tudor Cioara, Liana Toderean",
+      "authors": "Xingdi Yuan, Chang Su, Zigeng Xu",
       "date": "2026-12-14",
-      "desc": "The coordination of distributed grid-forming inverters is challenging because independently owned resources must achieve system-level stability and power-sharing objectives using decentralized and potentially malicious information about local capabilities and operating conditions"
+      "desc": "Imagine a recursive self-improvement (RSI) system that uses the records of its past experiments to decide what to try next. If those records contain incorrect or unsupported conclusions, the system may pursue unpromising ideas or abandon useful ones. Because these records can gro"
     },
     {
-      "title": "QuantModelBench: Can AI Agents Build Financial Models That Generalize?",
-      "url": "https://arxiv.org/pdf/2612.22068v1",
+      "title": "Guarding Agentic Conversations: Safety based Guard Models and Multi-Label Benchmark for Realtime Agent-to-Agent Traffic",
+      "url": "https://arxiv.org/pdf/2612.23324v1",
       "source": "ArXiv",
-      "authors": "Jincen Luo, Rui Gao, Hao Liang",
+      "authors": "Ray Joseph, Pranav Narayanan Venkit, Vaibhav Vats",
       "date": "2026-12-14",
-      "desc": "Existing financial LLM benchmarks mainly test reasoning over financial reports and tables or translating specified strategies into executable code. These tasks assess financial understanding and reliable execution, leaving open whether agents can independently construct financial"
+      "desc": "AI agents increasingly negotiate, delegate and transact across organizational boundaries, introducing risks beyond conventional content safety. Existing guards primarily judge isolated messages against fixed harm taxonomies, overlooking contextual violations and tenant-specific p"
     }
   ],
   "tools": [
@@ -148,7 +159,7 @@
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
       "source": "GitHub",
-      "stars": 27779,
+      "stars": 28719,
       "language": "Rust",
       "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
     },
@@ -156,7 +167,7 @@
       "title": "clipy-recorder/clipy",
       "url": "https://github.com/clipy-recorder/clipy",
       "source": "GitHub",
-      "stars": 3947,
+      "stars": 3982,
       "language": "Rust",
       "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
     },
@@ -164,7 +175,7 @@
       "title": "sai2fast/zword",
       "url": "https://github.com/sai2fast/zword",
       "source": "GitHub",
-      "stars": 3054,
+      "stars": 3107,
       "language": "Rust",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
     },
@@ -172,15 +183,23 @@
       "title": "PopostAI/popost",
       "url": "https://github.com/PopostAI/popost",
       "source": "GitHub",
-      "stars": 970,
+      "stars": 1501,
       "language": "HTML",
       "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally."
+    },
+    {
+      "title": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "source": "GitHub",
+      "stars": 963,
+      "language": "TypeScript",
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
     },
     {
       "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
       "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
       "source": "GitHub",
-      "stars": 899,
+      "stars": 906,
       "language": "TypeScript",
       "desc": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support."
     },
@@ -188,7 +207,7 @@
       "title": "SamuelZ12/research-sources",
       "url": "https://github.com/SamuelZ12/research-sources",
       "source": "GitHub",
-      "stars": 805,
+      "stars": 804,
       "language": "Python",
       "desc": "Lets AI agents read what web search misses on X, Reddit and more"
     },
@@ -196,17 +215,9 @@
       "title": "fahniazz/claude-shorts-skills",
       "url": "https://github.com/fahniazz/claude-shorts-skills",
       "source": "GitHub",
-      "stars": 774,
+      "stars": 789,
       "language": "TypeScript",
       "desc": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator."
-    },
-    {
-      "title": "future-agi/omega",
-      "url": "https://github.com/future-agi/omega",
-      "source": "GitHub",
-      "stars": 688,
-      "language": "TypeScript",
-      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
     }
   ]
 }
