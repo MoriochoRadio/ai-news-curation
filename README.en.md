@@ -20,12 +20,12 @@ publishes them as a static newsletter. It runs free forever, with no API keys or
 - **3 sections**: Trending (HN) · Papers (ArXiv) · Open Source (GitHub)
 - **Korean-friendly UX** (the site targets Korean readers):
   - Section names shown in Korean (트렌딩/논문/오픈소스 — Trending/Papers/Open Source)
-  - 📌 **Cover**: date and issue number, each section's lead story, and per-section counts as jump links
-  - 🔎 **In-issue search**: live filtering with highlighter marks (archive: dates and lead stories)
+  - 📌 **Contents and date strip**: on wide screens a full table of contents sits on the left (marks where you are reading); on phones, section tabs. A date strip jumps to the neighbouring days' issues
+  - 🔎 **In-issue search**: live filtering with highlighter marks (archive: dates and lead stories); press `/` to search
   - 🌙 **Dark mode**: follows the system setting; the toggle stores your choice locally
   - 🌐 **Korean translation**: Google Translate widget (English original → Korean)
 - **Static site**: HTML generated at build time → no browser-side parser bugs
-- **Archive**: every issue kept by month (previous/next navigation, opened issues marked)
+- **Archive**: every issue kept by month (publishing calendar shaded by that day's trending count, previous/next navigation, opened issues marked)
 
 ## View on the Web
 

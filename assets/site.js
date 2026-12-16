@@ -1,4 +1,4 @@
-/* The AI Brief — 검색 · 다크모드 · 번역 위젯 (키 없이 브라우저에서만 동작) */
+/* The AI Brief — 검색 · 다크모드 · 읽는 위치 표시 · 번역 위젯 (키 없이 브라우저에서만 동작) */
 (function () {
   'use strict';
   var root = document.documentElement;
@@ -82,6 +82,52 @@
     input.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && input.value) { input.value = ''; run(); }
     });
+  }
+
+  // ── "/" 로 검색창 열기 (입력 중일 땐 무시)
+  document.addEventListener('keydown', function (e) {
+    if (!input || e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey) return;
+    var t = e.target, tag = t && t.tagName;
+    if (tag === 'INPUT' || tag === 'TEXTAREA' || (t && t.isContentEditable)) return;
+    e.preventDefault();
+    input.focus();
+  });
+
+  // ── 지금 읽는 위치: 왼쪽 차례와 섹션 바로가기에 표시
+  var spyLinks = [].slice.call(document.querySelectorAll('[data-spy]'));
+  if (spyLinks.length && 'IntersectionObserver' in window) {
+    var byId = {};
+    spyLinks.forEach(function (a) { (byId[a.getAttribute('data-spy')] = byId[a.getAttribute('data-spy')] || []).push(a); });
+    var targets = Object.keys(byId).map(function (id) { return document.getElementById(id); }).filter(Boolean);
+    var visible = {};
+    function paint() {
+      var cur = null, sec = null;
+      for (var i = 0; i < targets.length; i++) {
+        var el = targets[i];
+        if (visible[el.id]) {
+          if (el.classList.contains('item')) { if (!cur) cur = el.id; }
+          else if (!sec) sec = el.id;
+        }
+      }
+      if (cur) sec = cur.split('-')[0];
+      spyLinks.forEach(function (a) {
+        var id = a.getAttribute('data-spy');
+        var on = id === cur || id === sec;
+        a.classList.toggle('is-active', on);
+        if (on && a.closest('.toc-items')) {
+          var box = a.closest('.rail');
+          if (box) {
+            var r = a.getBoundingClientRect(), b = box.getBoundingClientRect();
+            if (r.top < b.top || r.bottom > b.bottom) box.scrollTop += r.top - b.top - b.height / 3;
+          }
+        }
+      });
+    }
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) { visible[en.target.id] = en.isIntersecting; });
+      paint();
+    }, { rootMargin: '-96px 0px -55% 0px' });
+    targets.forEach(function (el) { io.observe(el); });
   }
 
   // ── Google 번역 위젯 (원문 영어 → 한국어, 키 불필요)
