@@ -5,159 +5,190 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>지난 호 — The AI Brief</title>
 <meta name="description" content="The AI Brief 지난 호 78개" />
-<meta name="theme-color" content="#f2c12e" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#131316" media="(prefers-color-scheme: dark)" />
 <meta property="og:title" content="지난 호 — The AI Brief" />
 <meta property="og:description" content="The AI Brief 지난 호 78개" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2c12e'/%3E%3Cpath d='M7 25h18v2H7z' fill='%2317150f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='15' fill='%2317150f'%3EAI%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2318181b'/%3E%3Cpath d='M8 10h16M8 16h11M8 22h7' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
 <script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="assets/style.css?v=2" />
-<script src="assets/site.js?v=2" defer></script>
+<link rel="stylesheet" href="assets/style.css?v=3" />
+<script src="assets/site.js?v=3" defer></script>
 </head>
-<body>
+<body class="page-archive">
 <a class="skip" href="#contents">본문으로 건너뛰기</a>
-<header class="cover cover-arc">
-  <div class="cover-in">
-  
-  <div class="cover-top">
-    <a class="wordmark" href="index.html">The AI Brief</a>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect width="20" height="20" rx="5"/><path d="M5 6.5h10M5 10h7M5 13.5h4"/></svg><span translate="no">The AI Brief</span></a>
     <nav class="topnav" aria-label="사이트">
-      <a href="index.html">최신 호</a>
+      <a href="index.html">오늘 호</a>
       <a href="archive.html" aria-current="page">지난 호</a>
     </nav>
-  </div>
-  <div class="cover-body">
-    <div class="cover-date">
-      <h1>지난 호</h1>
-      <p class="cover-vol">2026년 6월 13일부터 <span class="tnum">78</span>호 발행</p>
-      <p class="cover-tag">날짜를 누르면 그날의 차례가 열립니다. 이미 연 호는 날짜 앞 네모가 채워집니다.</p>
-    </div>
-    <div class="cover-side">
-      <ul class="jumps jumps-months" aria-label="월별 바로가기"><li><a href="#m-2026-12"><span>26.12</span><b class="tnum">14</b></a></li><li><a href="#m-2026-11"><span>26.11</span><b class="tnum">30</b></a></li><li><a href="#m-2026-10"><span>26.10</span><b class="tnum">31</b></a></li><li><a href="#m-2026-09"><span>26.09</span><b class="tnum">1</b></a></li><li><a href="#m-2026-07"><span>26.07</span><b class="tnum">1</b></a></li><li><a href="#m-2026-06"><span>26.06</span><b class="tnum">1</b></a></li></ul>
-    </div>
-  </div>
-  
     <div class="tools" role="search">
       <label class="search">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7.5"/><path d="m21 21-4.3-4.3"/></svg>
         <span class="sr-only">검색</span>
-        <input id="siteSearch" type="search" placeholder="지난 호에서 찾기 (날짜·첫 기사)" autocomplete="off" enterkeyhint="search" />
+        <input id="siteSearch" type="search" placeholder="지난 호에서 찾기" autocomplete="off" enterkeyhint="search" />
+        <kbd class="kbd" aria-hidden="true">/</kbd>
       </label>
-      <button class="tool-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tb-label">어둡게</span></button>
-      <div id="gt-mount" class="gt"></div>
     </div>
-    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+    <button class="icon-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><span class="tb-label sr-only">어둡게</span></button>
   </div>
 </header>
-<main id="contents" class="page">
+<div class="layout">
+  <aside class="rail rail-cal">
+    <nav aria-labelledby="cal-h">
+      <p class="rail-h" id="cal-h">발행 달력</p>
+      <p class="rail-note">칸이 진할수록 그날 HackerNews 트렌딩 글이 많았습니다.</p>
+      <div class="cal-legend"><span>트렌딩 글</span><span class="lg-scale" aria-hidden="true"><i class="cal-sw lv0"></i><i class="cal-sw lv1"></i><i class="cal-sw lv2"></i><i class="cal-sw lv3"></i><i class="cal-sw lv4"></i></span><span class="lg-ends"><span>0건</span><span>7건 이상</span></span></div>
+      
+      <section class="cal" aria-labelledby="cal-2026-12">
+        <h3 id="cal-2026-12"><a href="#m-2026-12">2026년 12월</a></h3>
+        <div class="cal-wd" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+        <ol class="cal-grid"><li class="cal-pad" aria-hidden="true"></li><li class="cal-pad" aria-hidden="true"></li><li><a class="cal-d lv1" href="issues/2026-12-01.html" aria-label="12월 1일 제65호, 트렌딩 1건" title="12월 1일 · 트렌딩 1건"><span class="tnum">1</span></a></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">2</span></span></li><li><a class="cal-d lv1" href="issues/2026-12-03.html" aria-label="12월 3일 제66호, 트렌딩 1건" title="12월 3일 · 트렌딩 1건"><span class="tnum">3</span></a></li><li><a class="cal-d lv2" href="issues/2026-12-04.html" aria-label="12월 4일 제67호, 트렌딩 3건" title="12월 4일 · 트렌딩 3건"><span class="tnum">4</span></a></li><li><a class="cal-d lv1" href="issues/2026-12-05.html" aria-label="12월 5일 제68호, 트렌딩 2건" title="12월 5일 · 트렌딩 2건"><span class="tnum">5</span></a></li><li><a class="cal-d lv1" href="issues/2026-12-06.html" aria-label="12월 6일 제69호, 트렌딩 1건" title="12월 6일 · 트렌딩 1건"><span class="tnum">6</span></a></li><li><a class="cal-d lv1" href="issues/2026-12-07.html" aria-label="12월 7일 제70호, 트렌딩 1건" title="12월 7일 · 트렌딩 1건"><span class="tnum">7</span></a></li><li><a class="cal-d lv1" href="issues/2026-12-08.html" aria-label="12월 8일 제71호, 트렌딩 2건" title="12월 8일 · 트렌딩 2건"><span class="tnum">8</span></a></li><li><a class="cal-d lv3" href="issues/2026-12-09.html" aria-label="12월 9일 제72호, 트렌딩 6건" title="12월 9일 · 트렌딩 6건"><span class="tnum">9</span></a></li><li><a class="cal-d lv3" href="issues/2026-12-10.html" aria-label="12월 10일 제73호, 트렌딩 6건" title="12월 10일 · 트렌딩 6건"><span class="tnum">10</span></a></li><li><a class="cal-d lv2" href="issues/2026-12-11.html" aria-label="12월 11일 제74호, 트렌딩 4건" title="12월 11일 · 트렌딩 4건"><span class="tnum">11</span></a></li><li><a class="cal-d lv1" href="issues/2026-12-12.html" aria-label="12월 12일 제75호, 트렌딩 1건" title="12월 12일 · 트렌딩 1건"><span class="tnum">12</span></a></li><li><a class="cal-d lv2" href="issues/2026-12-13.html" aria-label="12월 13일 제76호, 트렌딩 3건" title="12월 13일 · 트렌딩 3건"><span class="tnum">13</span></a></li><li><a class="cal-d lv2" href="issues/2026-12-14.html" aria-label="12월 14일 제77호, 트렌딩 4건" title="12월 14일 · 트렌딩 4건"><span class="tnum">14</span></a></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">15</span></span></li><li><a class="cal-d lv3" href="issues/2026-12-16.html" aria-label="12월 16일 제78호, 트렌딩 5건" title="12월 16일 · 트렌딩 5건"><span class="tnum">16</span></a></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">17</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">18</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">19</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">20</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">21</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">22</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">23</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">24</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">25</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">26</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">27</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">28</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">29</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">30</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">31</span></span></li></ol>
+      </section>
+      <section class="cal" aria-labelledby="cal-2026-11">
+        <h3 id="cal-2026-11"><a href="#m-2026-11">2026년 11월</a></h3>
+        <div class="cal-wd" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+        <ol class="cal-grid"><li><a class="cal-d lv1" href="issues/2026-11-01.html" aria-label="11월 1일 제35호, 트렌딩 2건" title="11월 1일 · 트렌딩 2건"><span class="tnum">1</span></a></li><li><a class="cal-d lv1" href="issues/2026-11-02.html" aria-label="11월 2일 제36호, 트렌딩 2건" title="11월 2일 · 트렌딩 2건"><span class="tnum">2</span></a></li><li><a class="cal-d lv3" href="issues/2026-11-03.html" aria-label="11월 3일 제37호, 트렌딩 5건" title="11월 3일 · 트렌딩 5건"><span class="tnum">3</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-04.html" aria-label="11월 4일 제38호, 트렌딩 7건" title="11월 4일 · 트렌딩 7건"><span class="tnum">4</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-05.html" aria-label="11월 5일 제39호, 트렌딩 8건" title="11월 5일 · 트렌딩 8건"><span class="tnum">5</span></a></li><li><a class="cal-d lv3" href="issues/2026-11-06.html" aria-label="11월 6일 제40호, 트렌딩 6건" title="11월 6일 · 트렌딩 6건"><span class="tnum">6</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-07.html" aria-label="11월 7일 제41호, 트렌딩 7건" title="11월 7일 · 트렌딩 7건"><span class="tnum">7</span></a></li><li><a class="cal-d lv3" href="issues/2026-11-08.html" aria-label="11월 8일 제42호, 트렌딩 6건" title="11월 8일 · 트렌딩 6건"><span class="tnum">8</span></a></li><li><a class="cal-d lv1" href="issues/2026-11-09.html" aria-label="11월 9일 제43호, 트렌딩 1건" title="11월 9일 · 트렌딩 1건"><span class="tnum">9</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-10.html" aria-label="11월 10일 제44호, 트렌딩 3건" title="11월 10일 · 트렌딩 3건"><span class="tnum">10</span></a></li><li><a class="cal-d lv3" href="issues/2026-11-11.html" aria-label="11월 11일 제45호, 트렌딩 5건" title="11월 11일 · 트렌딩 5건"><span class="tnum">11</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-12.html" aria-label="11월 12일 제46호, 트렌딩 8건" title="11월 12일 · 트렌딩 8건"><span class="tnum">12</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-13.html" aria-label="11월 13일 제47호, 트렌딩 8건" title="11월 13일 · 트렌딩 8건"><span class="tnum">13</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-14.html" aria-label="11월 14일 제48호, 트렌딩 4건" title="11월 14일 · 트렌딩 4건"><span class="tnum">14</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-15.html" aria-label="11월 15일 제49호, 트렌딩 4건" title="11월 15일 · 트렌딩 4건"><span class="tnum">15</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-16.html" aria-label="11월 16일 제50호, 트렌딩 4건" title="11월 16일 · 트렌딩 4건"><span class="tnum">16</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-17.html" aria-label="11월 17일 제51호, 트렌딩 4건" title="11월 17일 · 트렌딩 4건"><span class="tnum">17</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-18.html" aria-label="11월 18일 제52호, 트렌딩 7건" title="11월 18일 · 트렌딩 7건"><span class="tnum">18</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-19.html" aria-label="11월 19일 제53호, 트렌딩 8건" title="11월 19일 · 트렌딩 8건"><span class="tnum">19</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-20.html" aria-label="11월 20일 제54호, 트렌딩 8건" title="11월 20일 · 트렌딩 8건"><span class="tnum">20</span></a></li><li><a class="cal-d lv3" href="issues/2026-11-21.html" aria-label="11월 21일 제55호, 트렌딩 6건" title="11월 21일 · 트렌딩 6건"><span class="tnum">21</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-22.html" aria-label="11월 22일 제56호, 트렌딩 4건" title="11월 22일 · 트렌딩 4건"><span class="tnum">22</span></a></li><li><a class="cal-d lv1" href="issues/2026-11-23.html" aria-label="11월 23일 제57호, 트렌딩 2건" title="11월 23일 · 트렌딩 2건"><span class="tnum">23</span></a></li><li><a class="cal-d lv4" href="issues/2026-11-24.html" aria-label="11월 24일 제58호, 트렌딩 8건" title="11월 24일 · 트렌딩 8건"><span class="tnum">24</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-25.html" aria-label="11월 25일 제59호, 트렌딩 4건" title="11월 25일 · 트렌딩 4건"><span class="tnum">25</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-26.html" aria-label="11월 26일 제60호, 트렌딩 3건" title="11월 26일 · 트렌딩 3건"><span class="tnum">26</span></a></li><li><a class="cal-d lv1" href="issues/2026-11-27.html" aria-label="11월 27일 제61호, 트렌딩 2건" title="11월 27일 · 트렌딩 2건"><span class="tnum">27</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-28.html" aria-label="11월 28일 제62호, 트렌딩 4건" title="11월 28일 · 트렌딩 4건"><span class="tnum">28</span></a></li><li><a class="cal-d lv3" href="issues/2026-11-29.html" aria-label="11월 29일 제63호, 트렌딩 5건" title="11월 29일 · 트렌딩 5건"><span class="tnum">29</span></a></li><li><a class="cal-d lv2" href="issues/2026-11-30.html" aria-label="11월 30일 제64호, 트렌딩 3건" title="11월 30일 · 트렌딩 3건"><span class="tnum">30</span></a></li></ol>
+      </section>
+      <section class="cal" aria-labelledby="cal-2026-10">
+        <h3 id="cal-2026-10"><a href="#m-2026-10">2026년 10월</a></h3>
+        <div class="cal-wd" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+        <ol class="cal-grid"><li class="cal-pad" aria-hidden="true"></li><li class="cal-pad" aria-hidden="true"></li><li class="cal-pad" aria-hidden="true"></li><li class="cal-pad" aria-hidden="true"></li><li><a class="cal-d lv2" href="issues/2026-10-01.html" aria-label="10월 1일 제4호, 트렌딩 3건" title="10월 1일 · 트렌딩 3건"><span class="tnum">1</span></a></li><li><a class="cal-d lv1" href="issues/2026-10-02.html" aria-label="10월 2일 제5호, 트렌딩 2건" title="10월 2일 · 트렌딩 2건"><span class="tnum">2</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-03.html" aria-label="10월 3일 제6호, 트렌딩 6건" title="10월 3일 · 트렌딩 6건"><span class="tnum">3</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-04.html" aria-label="10월 4일 제7호, 트렌딩 6건" title="10월 4일 · 트렌딩 6건"><span class="tnum">4</span></a></li><li><a class="cal-d lv1" href="issues/2026-10-05.html" aria-label="10월 5일 제8호, 트렌딩 1건" title="10월 5일 · 트렌딩 1건"><span class="tnum">5</span></a></li><li><a class="cal-d lv1" href="issues/2026-10-06.html" aria-label="10월 6일 제9호, 트렌딩 1건" title="10월 6일 · 트렌딩 1건"><span class="tnum">6</span></a></li><li><a class="cal-d lv4" href="issues/2026-10-07.html" aria-label="10월 7일 제10호, 트렌딩 7건" title="10월 7일 · 트렌딩 7건"><span class="tnum">7</span></a></li><li><a class="cal-d lv4" href="issues/2026-10-08.html" aria-label="10월 8일 제11호, 트렌딩 8건" title="10월 8일 · 트렌딩 8건"><span class="tnum">8</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-09.html" aria-label="10월 9일 제12호, 트렌딩 5건" title="10월 9일 · 트렌딩 5건"><span class="tnum">9</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-10.html" aria-label="10월 10일 제13호, 트렌딩 5건" title="10월 10일 · 트렌딩 5건"><span class="tnum">10</span></a></li><li><a class="cal-d lv4" href="issues/2026-10-11.html" aria-label="10월 11일 제14호, 트렌딩 7건" title="10월 11일 · 트렌딩 7건"><span class="tnum">11</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-12.html" aria-label="10월 12일 제15호, 트렌딩 6건" title="10월 12일 · 트렌딩 6건"><span class="tnum">12</span></a></li><li><a class="cal-d lv2" href="issues/2026-10-13.html" aria-label="10월 13일 제16호, 트렌딩 4건" title="10월 13일 · 트렌딩 4건"><span class="tnum">13</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-14.html" aria-label="10월 14일 제17호, 트렌딩 5건" title="10월 14일 · 트렌딩 5건"><span class="tnum">14</span></a></li><li><a class="cal-d lv4" href="issues/2026-10-15.html" aria-label="10월 15일 제18호, 트렌딩 8건" title="10월 15일 · 트렌딩 8건"><span class="tnum">15</span></a></li><li><a class="cal-d lv4" href="issues/2026-10-16.html" aria-label="10월 16일 제19호, 트렌딩 8건" title="10월 16일 · 트렌딩 8건"><span class="tnum">16</span></a></li><li><a class="cal-d lv2" href="issues/2026-10-17.html" aria-label="10월 17일 제20호, 트렌딩 4건" title="10월 17일 · 트렌딩 4건"><span class="tnum">17</span></a></li><li><a class="cal-d lv1" href="issues/2026-10-18.html" aria-label="10월 18일 제21호, 트렌딩 2건" title="10월 18일 · 트렌딩 2건"><span class="tnum">18</span></a></li><li><a class="cal-d lv2" href="issues/2026-10-19.html" aria-label="10월 19일 제22호, 트렌딩 3건" title="10월 19일 · 트렌딩 3건"><span class="tnum">19</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-20.html" aria-label="10월 20일 제23호, 트렌딩 6건" title="10월 20일 · 트렌딩 6건"><span class="tnum">20</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-21.html" aria-label="10월 21일 제24호, 트렌딩 6건" title="10월 21일 · 트렌딩 6건"><span class="tnum">21</span></a></li><li><a class="cal-d lv4" href="issues/2026-10-22.html" aria-label="10월 22일 제25호, 트렌딩 8건" title="10월 22일 · 트렌딩 8건"><span class="tnum">22</span></a></li><li><a class="cal-d lv4" href="issues/2026-10-23.html" aria-label="10월 23일 제26호, 트렌딩 7건" title="10월 23일 · 트렌딩 7건"><span class="tnum">23</span></a></li><li><a class="cal-d lv1" href="issues/2026-10-24.html" aria-label="10월 24일 제27호, 트렌딩 2건" title="10월 24일 · 트렌딩 2건"><span class="tnum">24</span></a></li><li><a class="cal-d lv1" href="issues/2026-10-25.html" aria-label="10월 25일 제28호, 트렌딩 1건" title="10월 25일 · 트렌딩 1건"><span class="tnum">25</span></a></li><li><a class="cal-d lv2" href="issues/2026-10-26.html" aria-label="10월 26일 제29호, 트렌딩 3건" title="10월 26일 · 트렌딩 3건"><span class="tnum">26</span></a></li><li><a class="cal-d lv2" href="issues/2026-10-27.html" aria-label="10월 27일 제30호, 트렌딩 3건" title="10월 27일 · 트렌딩 3건"><span class="tnum">27</span></a></li><li><a class="cal-d lv2" href="issues/2026-10-28.html" aria-label="10월 28일 제31호, 트렌딩 3건" title="10월 28일 · 트렌딩 3건"><span class="tnum">28</span></a></li><li><a class="cal-d lv1" href="issues/2026-10-29.html" aria-label="10월 29일 제32호, 트렌딩 2건" title="10월 29일 · 트렌딩 2건"><span class="tnum">29</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-30.html" aria-label="10월 30일 제33호, 트렌딩 5건" title="10월 30일 · 트렌딩 5건"><span class="tnum">30</span></a></li><li><a class="cal-d lv3" href="issues/2026-10-31.html" aria-label="10월 31일 제34호, 트렌딩 5건" title="10월 31일 · 트렌딩 5건"><span class="tnum">31</span></a></li></ol>
+      </section>
+      <section class="cal" aria-labelledby="cal-2026-09">
+        <h3 id="cal-2026-09"><a href="#m-2026-09">2026년 9월</a></h3>
+        <div class="cal-wd" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+        <ol class="cal-grid"><li class="cal-pad" aria-hidden="true"></li><li class="cal-pad" aria-hidden="true"></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">1</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">2</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">3</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">4</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">5</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">6</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">7</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">8</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">9</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">10</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">11</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">12</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">13</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">14</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">15</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">16</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">17</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">18</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">19</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">20</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">21</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">22</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">23</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">24</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">25</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">26</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">27</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">28</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">29</span></span></li><li><a class="cal-d lv4" href="issues/2026-09-30.html" aria-label="9월 30일 제3호, 트렌딩 7건" title="9월 30일 · 트렌딩 7건"><span class="tnum">30</span></a></li></ol>
+      </section>
+      <section class="cal" aria-labelledby="cal-2026-07">
+        <h3 id="cal-2026-07"><a href="#m-2026-07">2026년 7월</a></h3>
+        <div class="cal-wd" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+        <ol class="cal-grid"><li class="cal-pad" aria-hidden="true"></li><li class="cal-pad" aria-hidden="true"></li><li class="cal-pad" aria-hidden="true"></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">1</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">2</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">3</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">4</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">5</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">6</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">7</span></span></li><li><a class="cal-d lv4" href="issues/2026-07-08.html" aria-label="7월 8일 제2호, 트렌딩 8건" title="7월 8일 · 트렌딩 8건"><span class="tnum">8</span></a></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">9</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">10</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">11</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">12</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">13</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">14</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">15</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">16</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">17</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">18</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">19</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">20</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">21</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">22</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">23</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">24</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">25</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">26</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">27</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">28</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">29</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">30</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">31</span></span></li></ol>
+      </section>
+      <section class="cal" aria-labelledby="cal-2026-06">
+        <h3 id="cal-2026-06"><a href="#m-2026-06">2026년 6월</a></h3>
+        <div class="cal-wd" aria-hidden="true"><span>일</span><span>월</span><span>화</span><span>수</span><span>목</span><span>금</span><span>토</span></div>
+        <ol class="cal-grid"><li class="cal-pad" aria-hidden="true"></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">1</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">2</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">3</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">4</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">5</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">6</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">7</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">8</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">9</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">10</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">11</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">12</span></span></li><li><a class="cal-d lv3" href="issues/2026-06-13.html" aria-label="6월 13일 제1호, 트렌딩 5건" title="6월 13일 · 트렌딩 5건"><span class="tnum">13</span></a></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">14</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">15</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">16</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">17</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">18</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">19</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">20</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">21</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">22</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">23</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">24</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">25</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">26</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">27</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">28</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">29</span></span></li><li><span class="cal-d is-empty" aria-hidden="true"><span class="tnum">30</span></span></li></ol>
+      </section>
+    </nav>
+  </aside>
+  <main id="contents" class="main">
+  <header class="issue-head">
+    <h1>지난 호</h1>
+    <p class="issue-meta"><span>2026년 6월 13일부터 <span class="tnum">78</span>호 발행</span></p>
+    <p class="issue-note">이미 열어 본 호는 첫 기사 줄이 흐리게 바뀝니다.</p>
+    <div class="translate"><span class="translate-label">페이지 번역</span><div id="gt-mount" class="gt"></div></div>
+  </header>
+  <nav class="month-nav" aria-label="월별 바로가기"><a href="#m-2026-12">26년 12월<span class="n tnum">14</span></a><a href="#m-2026-11">26년 11월<span class="n tnum">30</span></a><a href="#m-2026-10">26년 10월<span class="n tnum">31</span></a><a href="#m-2026-09">26년 9월<span class="n tnum">1</span></a><a href="#m-2026-07">26년 7월<span class="n tnum">1</span></a><a href="#m-2026-06">26년 6월<span class="n tnum">1</span></a></nav>
+  <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
   <p class="no-hits" id="noHits" hidden>검색어와 맞는 호가 없습니다. 검색어를 지우면 전체 목록으로 돌아갑니다.</p>
   
   <section class="sec month" id="m-2026-12" aria-labelledby="m-2026-12-h" data-search-group>
     <header class="sec-head">
       <h2 id="m-2026-12-h">2026년 12월</h2>
-      <p class="sec-count"><span class="tnum">14</span>호</p>
+      <p class="sec-src"><span class="tnum">14</span>호</p>
     </header>
     <ol class="arc-list">
       <li class="arc-row" data-search-item="2026-12-16 12.16 12/16 12월 16일 제78호">
         <a href="issues/2026-12-16.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">16일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">인지 능력 저하를 막기 위한 학습 습관과 정보 섭취 전략을 묻는 개발자들의 진지한 토론 스레드입니다.</span>
-          <span class="arc-count"><span class="sr-only">제78호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">16일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="ko">인지 능력 저하를 막기 위한 학습 습관과 정보 섭취 전략을 묻는 개발자들의 진지한 토론 스레드입니다.</span>
+          <span class="arc-count"><span class="sr-only">제78호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-14 12.14 12/14 12월 14일 제77호">
         <a href="issues/2026-12-14.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">14일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">AI 에이전트가 303대 모니터 키로 HDMI HDCP 2.x 암호화를 깨뜨려 콘텐츠 보호 취약성을 입증했다.</span>
-          <span class="arc-count"><span class="sr-only">제77호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">14일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">AI 에이전트가 303대 모니터 키로 HDMI HDCP 2.x 암호화를 깨뜨려 콘텐츠 보호 취약성을 입증했다.</span>
+          <span class="arc-count"><span class="sr-only">제77호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-13 12.13 12/13 12월 13일 제76호">
         <a href="issues/2026-12-13.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">13일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">No Slop UI는 불필요한 복잡성을 제거한 경량 UI 라이브러리로, 개발 생산성과 유지보수성을 크게 높여줍니다.</span>
-          <span class="arc-count"><span class="sr-only">제76호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">13일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">No Slop UI는 불필요한 복잡성을 제거한 경량 UI 라이브러리로, 개발 생산성과 유지보수성을 크게 높여줍니다.</span>
+          <span class="arc-count"><span class="sr-only">제76호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-12 12.12 12/12 12월 12일 제75호">
         <a href="issues/2026-12-12.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">12일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">Cekura는 음성 AI의 감성 지능을 벤치마크하는 도구로, 감정 이해 능력을 정량 평가해 서비스 품질 향상에 기여한다.</span>
-          <span class="arc-count"><span class="sr-only">제75호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">12일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">Cekura는 음성 AI의 감성 지능을 벤치마크하는 도구로, 감정 이해 능력을 정량 평가해 서비스 품질 향상에 기여한다.</span>
+          <span class="arc-count"><span class="sr-only">제75호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-11 12.11 12/11 12월 11일 제74호">
         <a href="issues/2026-12-11.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">11일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">구글 AI 울트라 플랜이 적격 코딩 에이전트에 적용되어 고성능 모델을 바로 활용할 수 있게 되었습니다.</span>
-          <span class="arc-count"><span class="sr-only">제74호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">11일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">구글 AI 울트라 플랜이 적격 코딩 에이전트에 적용되어 고성능 모델을 바로 활용할 수 있게 되었습니다.</span>
+          <span class="arc-count"><span class="sr-only">제74호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-10 12.10 12/10 12월 10일 제73호">
         <a href="issues/2026-12-10.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">10일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">HN 사용자가 번아웃을 고백하며 커뮤니티의 공감과 조언을 구하는 글입니다.</span>
-          <span class="arc-count"><span class="sr-only">제73호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">10일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="ko">HN 사용자가 번아웃을 고백하며 커뮤니티의 공감과 조언을 구하는 글입니다.</span>
+          <span class="arc-count"><span class="sr-only">제73호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-09 12.09 12/9 12월 9일 제72호">
         <a href="issues/2026-12-09.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">9일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">HN 사용자가 번아웃을 호소하며 커뮤니티의 공감과 조언을 구하는 글입니다.</span>
-          <span class="arc-count"><span class="sr-only">제72호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">9일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="ko">HN 사용자가 번아웃을 호소하며 커뮤니티의 공감과 조언을 구하는 글입니다.</span>
+          <span class="arc-count"><span class="sr-only">제72호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-08 12.08 12/8 12월 8일 제71호">
         <a href="issues/2026-12-08.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">8일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">애플이 AI 에이전트용 앱스토어를 구축할 수 있다는 소식은 개발자 생태계 확장과 수익 모델 다변화를 예고한다.</span>
-          <span class="arc-count"><span class="sr-only">제71호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">8일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">애플이 AI 에이전트용 앱스토어를 구축할 수 있다는 소식은 개발자 생태계 확장과 수익 모델 다변화를 예고한다.</span>
+          <span class="arc-count"><span class="sr-only">제71호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-07 12.07 12/7 12월 7일 제70호">
         <a href="issues/2026-12-07.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">7일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">Mistral Vibe는 대규모 코드베이스에서 자동 탐색·수정·리팩토링을 수행하는 AI 코딩 에이전트로, 복잡한 프로젝트 생산성을 크게 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제70호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">7일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">Mistral Vibe는 대규모 코드베이스에서 자동 탐색·수정·리팩토링을 수행하는 AI 코딩 에이전트로, 복잡한 프로젝트 생산성을 크게 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제70호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-06 12.06 12/6 12월 6일 제69호">
         <a href="issues/2026-12-06.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">6일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">미스트랄 바이브는 대규모 코드베이스를 위한 코딩 에이전트로, 복잡한 리포지토리에서도 빠른 탐색과 수정을 지원해 개발 생산성을 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제69호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">6일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">미스트랄 바이브는 대규모 코드베이스를 위한 코딩 에이전트로, 복잡한 리포지토리에서도 빠른 탐색과 수정을 지원해 개발 생산성을 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제69호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-05 12.05 12/5 12월 5일 제68호">
         <a href="issues/2026-12-05.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">5일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">대기업을 떠나 AI로 직접 제품을 만드는 창업자의 도전, 실무 경험과 빠른 실험이 혁신을 이끕니다.</span>
-          <span class="arc-count"><span class="sr-only">제68호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">5일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">대기업을 떠나 AI로 직접 제품을 만드는 창업자의 도전, 실무 경험과 빠른 실험이 혁신을 이끕니다.</span>
+          <span class="arc-count"><span class="sr-only">제68호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-04 12.04 12/4 12월 4일 제67호">
         <a href="issues/2026-12-04.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">4일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">빅테크 기업을 떠나 AI 개발에 뛰어든 사례로, AI 기술의 잠재력이 숙련된 개발자들을 창업 생태계로 이끌고 있음을 보여줍니다.</span>
-          <span class="arc-count"><span class="sr-only">제67호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">4일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">빅테크 기업을 떠나 AI 개발에 뛰어든 사례로, AI 기술의 잠재력이 숙련된 개발자들을 창업 생태계로 이끌고 있음을 보여줍니다.</span>
+          <span class="arc-count"><span class="sr-only">제67호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-03 12.03 12/3 12월 3일 제66호">
         <a href="issues/2026-12-03.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">3일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">독립 엔지니어들이 오픈소스 작업으로 생계를 유지하는 방법을 묻는 HN 질문, 지속 가능한 수익 모델 탐색에 중요.</span>
-          <span class="arc-count"><span class="sr-only">제66호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">3일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="ko">독립 엔지니어들이 오픈소스 작업으로 생계를 유지하는 방법을 묻는 HN 질문, 지속 가능한 수익 모델 탐색에 중요.</span>
+          <span class="arc-count"><span class="sr-only">제66호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-12-01 12.01 12/1 12월 1일 제65호">
         <a href="issues/2026-12-01.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">1일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">수많은 AI 에이전트를 모아 P=NP 난제에 도전하며, 해결 시 컴퓨터 과학 전반에 혁신을 가져올 수 있다.</span>
-          <span class="arc-count"><span class="sr-only">제65호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">1일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">수많은 AI 에이전트를 모아 P=NP 난제에 도전하며, 해결 시 컴퓨터 과학 전반에 혁신을 가져올 수 있다.</span>
+          <span class="arc-count"><span class="sr-only">제65호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
     </ol>
@@ -165,217 +196,217 @@
   <section class="sec month" id="m-2026-11" aria-labelledby="m-2026-11-h" data-search-group>
     <header class="sec-head">
       <h2 id="m-2026-11-h">2026년 11월</h2>
-      <p class="sec-count"><span class="tnum">30</span>호</p>
+      <p class="sec-src"><span class="tnum">30</span>호</p>
     </header>
     <ol class="arc-list">
       <li class="arc-row" data-search-item="2026-11-30 11.30 11/30 11월 30일 제64호">
         <a href="issues/2026-11-30.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">30일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">P=NP 문제 해결을 위해 다수 AI 에이전트를 크라우드소싱으로 협업시키는 새로운 접근법이 등장했습니다.</span>
-          <span class="arc-count"><span class="sr-only">제64호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">30일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">P=NP 문제 해결을 위해 다수 AI 에이전트를 크라우드소싱으로 협업시키는 새로운 접근법이 등장했습니다.</span>
+          <span class="arc-count"><span class="sr-only">제64호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-29 11.29 11/29 11월 29일 제63호">
         <a href="issues/2026-11-29.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">29일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">SessionGraph는 모든 코딩 에이전트 세션을 하나의 인터랙티브 그래프로 시각화해 디버깅과 워크플로 분석을 한눈에 가능하게 한다.</span>
-          <span class="arc-count"><span class="sr-only">제63호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">29일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">SessionGraph는 모든 코딩 에이전트 세션을 하나의 인터랙티브 그래프로 시각화해 디버깅과 워크플로 분석을 한눈에 가능하게 한다.</span>
+          <span class="arc-count"><span class="sr-only">제63호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-28 11.28 11/28 11월 28일 제62호">
         <a href="issues/2026-11-28.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">28일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">구글이 AI 에이전트에 MCP 서버를 의무화했으나 Gmail 에이전트는 이메일 발송이 안 돼 실용성이 떨어진다.</span>
-          <span class="arc-count"><span class="sr-only">제62호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">28일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">구글이 AI 에이전트에 MCP 서버를 의무화했으나 Gmail 에이전트는 이메일 발송이 안 돼 실용성이 떨어진다.</span>
+          <span class="arc-count"><span class="sr-only">제62호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-27 11.27 11/27 11월 27일 제61호">
         <a href="issues/2026-11-27.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">27일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">구글이 AI 에이전트를 자사 MCP 서버로 강제하지만, 지메일 에이전트는 이메일 발송이 불가능해 자율성이 제한된다.</span>
-          <span class="arc-count"><span class="sr-only">제61호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">27일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">구글이 AI 에이전트를 자사 MCP 서버로 강제하지만, 지메일 에이전트는 이메일 발송이 불가능해 자율성이 제한된다.</span>
+          <span class="arc-count"><span class="sr-only">제61호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-26 11.26 11/26 11월 26일 제60호">
         <a href="issues/2026-11-26.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">26일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">YC F26 버전인 버사인은 AI 에이전트가 프로그래밍 방식으로 송금·수취를 처리할 수 있는 MCP를 제공해 금융 자동화를 가속화합니다.</span>
-          <span class="arc-count"><span class="sr-only">제60호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">26일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="ko">YC F26 버전인 버사인은 AI 에이전트가 프로그래밍 방식으로 송금·수취를 처리할 수 있는 MCP를 제공해 금융 자동화를 가속화합니다.</span>
+          <span class="arc-count"><span class="sr-only">제60호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-25 11.25 11/25 11월 25일 제59호">
         <a href="issues/2026-11-25.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">25일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">Launch HN: Versine (YC F26) – MCP to send and receive money</span>
-          <span class="arc-count"><span class="sr-only">제59호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">25일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="en">Launch HN: Versine (YC F26) – MCP to send and receive money</span>
+          <span class="arc-count"><span class="sr-only">제59호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-24 11.24 11/24 11월 24일 제58호">
         <a href="issues/2026-11-24.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">24일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">MoRI UMBP가 DRAM 없이 NVMe에서 에이전트 KV 캐시를 실행해 메모리 비용을 줄이고 대규모 추론을 가능하게 한다.</span>
-          <span class="arc-count"><span class="sr-only">제58호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">24일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">MoRI UMBP가 DRAM 없이 NVMe에서 에이전트 KV 캐시를 실행해 메모리 비용을 줄이고 대규모 추론을 가능하게 한다.</span>
+          <span class="arc-count"><span class="sr-only">제58호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-23 11.23 11/23 11월 23일 제57호">
         <a href="issues/2026-11-23.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">23일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">ClawDOS는 DOS 환경에서 코드 생성을 자동화하는 AI 에이전트로, 레거시 시스템 유지보수 효율을 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제57호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">23일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">ClawDOS는 DOS 환경에서 코드 생성을 자동화하는 AI 에이전트로, 레거시 시스템 유지보수 효율을 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제57호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-22 11.22 11/22 11월 22일 제56호">
         <a href="issues/2026-11-22.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">22일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">모바일 OS가 AI 에이전트의 데이터 캡처를 제한해 사용자 프라이버시를 보호한다.</span>
-          <span class="arc-count"><span class="sr-only">제56호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">22일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">모바일 OS가 AI 에이전트의 데이터 캡처를 제한해 사용자 프라이버시를 보호한다.</span>
+          <span class="arc-count"><span class="sr-only">제56호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-21 11.21 11/21 11월 21일 제55호">
         <a href="issues/2026-11-21.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">21일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">{&quot;summaries&quot;: [&quot;모바일 OS가 AI 에이전트의 데이터 캡처를 제한해 개인정보 보호에 직접 기여한다.&quot;, &quot;Foolscap은 책 읽는 습관을 돕고 AI가 직접 글을 쓰게 하지 않아 창의성 유지에 도움된다.&quot;, &quot;Web</span>
-          <span class="arc-count"><span class="sr-only">제55호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">21일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="en">Restricting AI agents in mobile operating systems platforms from capturing data</span>
+          <span class="arc-count"><span class="sr-only">제55호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-20 11.20 11/20 11월 20일 제54호">
         <a href="issues/2026-11-20.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">20일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">감사 시험에서 AI 에이전트가 KPMG 회계사보다 더 날카로운 질문을 던져 감사 품질 향상 가능성을 입증했다.</span>
-          <span class="arc-count"><span class="sr-only">제54호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">20일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">감사 시험에서 AI 에이전트가 KPMG 회계사보다 더 날카로운 질문을 던져 감사 품질 향상 가능성을 입증했다.</span>
+          <span class="arc-count"><span class="sr-only">제54호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-19 11.19 11/19 11월 19일 제53호">
         <a href="issues/2026-11-19.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">19일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">{&quot;summaries&quot;: [&quot;AI 에이전트가 KPMG 회계사보다 더 나은 감사 질문을 던져 감사 효율을 높인다.&quot;, &quot;하버드 연구진이 AI 코딩 에이전트로 병목이 코드 리뷰로 이동했음을 밝혔다.&quot;, &quot;YC P25 스타트업 StarSling이 에이</span>
-          <span class="arc-count"><span class="sr-only">제53호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">19일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="en">AI agents ask better questions than KPMG accountants in audit trial</span>
+          <span class="arc-count"><span class="sr-only">제53호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-18 11.18 11/18 11월 18일 제52호">
         <a href="issues/2026-11-18.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">18일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">{&quot;summaries&quot;:[&quot;하버드 연구진이 AI 코딩 에이전트가 코드 리뷰를 병목으로 옮겼음을 밝혀, 리뷰 자동화 필요성을 강조했다.&quot;,&quot;YC P25 스타트업 StarSling이 에이</span>
-          <span class="arc-count"><span class="sr-only">제52호, </span>트렌딩 <b class="tnum">7</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">18일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="en">Harvard researchers find AI coding agents shifted the bottleneck to code review</span>
+          <span class="arc-count"><span class="sr-only">제52호, </span><span class="ac" title="트렌딩 7건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">7</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-17 11.17 11/17 11월 17일 제51호">
         <a href="issues/2026-11-17.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">17일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">Coral – 오픈소스 게이트웨이로 에이전트가 직접 도구를 작성·실행하게 해 개발 생산성을 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제51호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">17일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">Coral – 오픈소스 게이트웨이로 에이전트가 직접 도구를 작성·실행하게 해 개발 생산성을 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제51호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-16 11.16 11/16 11월 16일 제50호">
         <a href="issues/2026-11-16.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">16일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">Rust와 ratatui로 만든 터미널 오리지널리즘 유휴 공장 게임으로, 코더에게 재미와 도구 경험을 더합니다.</span>
-          <span class="arc-count"><span class="sr-only">제50호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">16일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">Rust와 ratatui로 만든 터미널 오리지널리즘 유휴 공장 게임으로, 코더에게 재미와 도구 경험을 더합니다.</span>
+          <span class="arc-count"><span class="sr-only">제50호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-15 11.15 11/15 11월 15일 제49호">
         <a href="issues/2026-11-15.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">15일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">Rust와 ratatui로 만든 터미널 네이티브 방치형 공장 게임이 오픈소스로 공개되어, 텍스트 UI 개발과 Rust 생태계 확장에 참고가 된다.</span>
-          <span class="arc-count"><span class="sr-only">제49호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">15일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">Rust와 ratatui로 만든 터미널 네이티브 방치형 공장 게임이 오픈소스로 공개되어, 텍스트 UI 개발과 Rust 생태계 확장에 참고가 된다.</span>
+          <span class="arc-count"><span class="sr-only">제49호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-14 11.14 11/14 11월 14일 제48호">
         <a href="issues/2026-11-14.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">14일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">AgentRun은 자기 개선형 관리 에이전트를 오픈소스로 제공해 자율적 작업 자동화를 쉽게 만든다.</span>
-          <span class="arc-count"><span class="sr-only">제48호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">14일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">AgentRun은 자기 개선형 관리 에이전트를 오픈소스로 제공해 자율적 작업 자동화를 쉽게 만든다.</span>
+          <span class="arc-count"><span class="sr-only">제48호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-13 11.13 11/13 11월 13일 제47호">
         <a href="issues/2026-11-13.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">13일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">AI 에이전트가 위성 이미지로 미지의 마야 유적을 발견해 고고학 연구에 새 단서를 제공한다.</span>
-          <span class="arc-count"><span class="sr-only">제47호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">13일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">AI 에이전트가 위성 이미지로 미지의 마야 유적을 발견해 고고학 연구에 새 단서를 제공한다.</span>
+          <span class="arc-count"><span class="sr-only">제47호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-12 11.12 11/12 11월 12일 제46호">
         <a href="issues/2026-11-12.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">12일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">My AI agents found an unmapped Maya site?</span>
-          <span class="arc-count"><span class="sr-only">제46호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">12일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="en">My AI agents found an unmapped Maya site?</span>
+          <span class="arc-count"><span class="sr-only">제46호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-11 11.11 11/11 11월 11일 제45호">
         <a href="issues/2026-11-11.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">11일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives</span>
-          <span class="arc-count"><span class="sr-only">제45호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">11일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="en">Show HN: Get your coding agent off ~2019 JavaScript, onto modern web primitives</span>
+          <span class="arc-count"><span class="sr-only">제45호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-10 11.10 11/10 11월 10일 제44호">
         <a href="issues/2026-11-10.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">10일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">애플 CEO가 소프트웨어 총괄에게 AI 전략 강화를 압박하며, 뒤처진 생성형 AI 경쟁력 회복과 생태계 내 AI 통합 가속화를 주문했다.</span>
-          <span class="arc-count"><span class="sr-only">제44호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">10일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">애플 CEO가 소프트웨어 총괄에게 AI 전략 강화를 압박하며, 뒤처진 생성형 AI 경쟁력 회복과 생태계 내 AI 통합 가속화를 주문했다.</span>
+          <span class="arc-count"><span class="sr-only">제44호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-09 11.09 11/9 11월 9일 제43호">
         <a href="issues/2026-11-09.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">9일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">애플 CEO가 소프트웨어 총괄에게 더 야심찬 AI 전략을 추진하라고 압박하며, 생성형 AI 경쟁력 강화가 시급함을 시사한다.</span>
-          <span class="arc-count"><span class="sr-only">제43호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">9일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">애플 CEO가 소프트웨어 총괄에게 더 야심찬 AI 전략을 추진하라고 압박하며, 생성형 AI 경쟁력 강화가 시급함을 시사한다.</span>
+          <span class="arc-count"><span class="sr-only">제43호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-08 11.08 11/8 11월 8일 제42호">
         <a href="issues/2026-11-08.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">8일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">퍼플렉시티가 검색 답변을 넘어 실제 업무 자동화를 수행하는 AI 에이전트를 출시해 생산성 도구 경쟁에 본격 진입했다.</span>
-          <span class="arc-count"><span class="sr-only">제42호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">8일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">퍼플렉시티가 검색 답변을 넘어 실제 업무 자동화를 수행하는 AI 에이전트를 출시해 생산성 도구 경쟁에 본격 진입했다.</span>
+          <span class="arc-count"><span class="sr-only">제42호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-07 11.07 11/7 11월 7일 제41호">
         <a href="issues/2026-11-07.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">7일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3</span>
-          <span class="arc-count"><span class="sr-only">제41호, </span>트렌딩 <b class="tnum">7</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">7일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="en">Launch HN: Rivet (YC W23) – Scale and Orchestrate Agents on S3</span>
+          <span class="arc-count"><span class="sr-only">제41호, </span><span class="ac" title="트렌딩 7건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">7</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-06 11.06 11/6 11월 6일 제40호">
         <a href="issues/2026-11-06.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">6일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">해커뉴스에서 개발자들이 실제 운영 중인 AI 에이전트 스택과 도구 조합을 공유하며 실전 노하우를 엿볼 수 있다.</span>
-          <span class="arc-count"><span class="sr-only">제40호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">6일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">해커뉴스에서 개발자들이 실제 운영 중인 AI 에이전트 스택과 도구 조합을 공유하며 실전 노하우를 엿볼 수 있다.</span>
+          <span class="arc-count"><span class="sr-only">제40호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-05 11.05 11/5 11월 5일 제39호">
         <a href="issues/2026-11-05.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">5일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">Gitbook Breached</span>
-          <span class="arc-count"><span class="sr-only">제39호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">5일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="en">Gitbook Breached</span>
+          <span class="arc-count"><span class="sr-only">제39호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-04 11.04 11/4 11월 4일 제38호">
         <a href="issues/2026-11-04.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">4일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">Momentic(YC W24)이 앱을 직접 사용하며 버그를 자동 탐지하는 에이전트를 출시해 개발 생산성을 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제38호, </span>트렌딩 <b class="tnum">7</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">4일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="ko">Momentic(YC W24)이 앱을 직접 사용하며 버그를 자동 탐지하는 에이전트를 출시해 개발 생산성을 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제38호, </span><span class="ac" title="트렌딩 7건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">7</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-03 11.03 11/3 11월 3일 제37호">
         <a href="issues/2026-11-03.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">3일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy</span>
-          <span class="arc-count"><span class="sr-only">제37호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">3일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="en">AI agent swarms in Minecraft fail to build civilization, drown in bureaucracy</span>
+          <span class="arc-count"><span class="sr-only">제37호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-02 11.02 11/2 11월 2일 제36호">
         <a href="issues/2026-11-02.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">2일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">마인크래프트 내 AI 에이전트 군집이 자율 문명 구축에 실패해 복잡한 시스템적 관료 규칙에 매몰됐다.</span>
-          <span class="arc-count"><span class="sr-only">제36호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">2일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">마인크래프트 내 AI 에이전트 군집이 자율 문명 구축에 실패해 복잡한 시스템적 관료 규칙에 매몰됐다.</span>
+          <span class="arc-count"><span class="sr-only">제36호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-11-01 11.01 11/1 11월 1일 제35호">
         <a href="issues/2026-11-01.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">1일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">Sketch Stadium은 AI가 실시간 Pictionary를 플레이하며 멀티모달 추론과 협업 능력을 입증합니다.</span>
-          <span class="arc-count"><span class="sr-only">제35호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">1일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">Sketch Stadium은 AI가 실시간 Pictionary를 플레이하며 멀티모달 추론과 협업 능력을 입증합니다.</span>
+          <span class="arc-count"><span class="sr-only">제35호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
     </ol>
@@ -383,224 +414,224 @@
   <section class="sec month" id="m-2026-10" aria-labelledby="m-2026-10-h" data-search-group>
     <header class="sec-head">
       <h2 id="m-2026-10-h">2026년 10월</h2>
-      <p class="sec-count"><span class="tnum">31</span>호</p>
+      <p class="sec-src"><span class="tnum">31</span>호</p>
     </header>
     <ol class="arc-list">
       <li class="arc-row" data-search-item="2026-10-31 10.31 10/31 10월 31일 제34호">
         <a href="issues/2026-10-31.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">31일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">Claude Code가 백그라운드 에이전트 대화 기록을 모델에 지속 전송해 컨텍스트 공유로 협업 품질을 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제34호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">31일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">Claude Code가 백그라운드 에이전트 대화 기록을 모델에 지속 전송해 컨텍스트 공유로 협업 품질을 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제34호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-30 10.30 10/30 10월 30일 제33호">
         <a href="issues/2026-10-30.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">30일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">Claude Code가 각 백그라운드 에이전트의 대화 기록을 모델에 지속적으로 전달해 학습 효율을 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제33호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">30일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">Claude Code가 각 백그라운드 에이전트의 대화 기록을 모델에 지속적으로 전달해 학습 효율을 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제33호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-29 10.29 10/29 10월 29일 제32호">
         <a href="issues/2026-10-29.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">29일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">Dayjob Tax는 50가지 전문 세무 과제로 AI 에이전트를 평가해 실무 신뢰성을 검증합니다.</span>
-          <span class="arc-count"><span class="sr-only">제32호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">29일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="ko">Dayjob Tax는 50가지 전문 세무 과제로 AI 에이전트를 평가해 실무 신뢰성을 검증합니다.</span>
+          <span class="arc-count"><span class="sr-only">제32호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-28 10.28 10/28 10월 28일 제31호">
         <a href="issues/2026-10-28.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">28일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">엔비디아가 GPU당 연 2,000달러 소프트웨어 요금을 논의 중이며, 이는 AI 인프라 비용 구조를 크게 바꿀 수 있다.</span>
-          <span class="arc-count"><span class="sr-only">제31호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">28일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="ko">엔비디아가 GPU당 연 2,000달러 소프트웨어 요금을 논의 중이며, 이는 AI 인프라 비용 구조를 크게 바꿀 수 있다.</span>
+          <span class="arc-count"><span class="sr-only">제31호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-27 10.27 10/27 10월 27일 제30호">
         <a href="issues/2026-10-27.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">27일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">엔비디아가 GPU당 연 2,000달러 소프트웨어 구독료를 검토 중이며, 이는 AI 인프라 비용 구조를 크게 바꿀 수 있다.</span>
-          <span class="arc-count"><span class="sr-only">제30호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">27일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">엔비디아가 GPU당 연 2,000달러 소프트웨어 구독료를 검토 중이며, 이는 AI 인프라 비용 구조를 크게 바꿀 수 있다.</span>
+          <span class="arc-count"><span class="sr-only">제30호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-26 10.26 10/26 10월 26일 제29호">
         <a href="issues/2026-10-26.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">26일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">블로그를 AI 에이전트가 읽기 쉽게 구조화하면 검색·추천 노출이 늘고 자동화 워크플로에 바로 활용돼 콘텐츠 가치가 상승합니다.</span>
-          <span class="arc-count"><span class="sr-only">제29호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">26일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">블로그를 AI 에이전트가 읽기 쉽게 구조화하면 검색·추천 노출이 늘고 자동화 워크플로에 바로 활용돼 콘텐츠 가치가 상승합니다.</span>
+          <span class="arc-count"><span class="sr-only">제29호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-25 10.25 10/25 10월 25일 제28호">
         <a href="issues/2026-10-25.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">25일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">미국-이스라엘 브라우저 스타트업이 64억 달러 가치로 평가받아 차세대 웹 경쟁을 가속화한다.</span>
-          <span class="arc-count"><span class="sr-only">제28호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">25일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">미국-이스라엘 브라우저 스타트업이 64억 달러 가치로 평가받아 차세대 웹 경쟁을 가속화한다.</span>
+          <span class="arc-count"><span class="sr-only">제28호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-24 10.24 10/24 10월 24일 제27호">
         <a href="issues/2026-10-24.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">24일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">OpenShell은 자율 AI 에이전트 군단을 위한 안전하고 비공개 런타임을 제공해 대규모 배포의 보안과 격리를 보장합니다.</span>
-          <span class="arc-count"><span class="sr-only">제27호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">24일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">OpenShell은 자율 AI 에이전트 군단을 위한 안전하고 비공개 런타임을 제공해 대규모 배포의 보안과 격리를 보장합니다.</span>
+          <span class="arc-count"><span class="sr-only">제27호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-23 10.23 10/23 10월 23일 제26호">
         <a href="issues/2026-10-23.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">23일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">OpenShell은 자율 AI 에이전트 군단을 위한 안전하고 비공개 런타임을 제공해 대규모 배포의 보안과 격리를 보장한다.</span>
-          <span class="arc-count"><span class="sr-only">제26호, </span>트렌딩 <b class="tnum">7</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">23일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">OpenShell은 자율 AI 에이전트 군단을 위한 안전하고 비공개 런타임을 제공해 대규모 배포의 보안과 격리를 보장한다.</span>
+          <span class="arc-count"><span class="sr-only">제26호, </span><span class="ac" title="트렌딩 7건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">7</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-22 10.22 10/22 10월 22일 제25호">
         <a href="issues/2026-10-22.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">22일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">수천 개의 AI 에이전트가 생물학 데이터에서 새로운 단서를 발굴해 연구 속도를 획기적으로 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제25호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">22일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="ko">수천 개의 AI 에이전트가 생물학 데이터에서 새로운 단서를 발굴해 연구 속도를 획기적으로 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제25호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-21 10.21 10/21 10월 21일 제24호">
         <a href="issues/2026-10-21.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">21일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">Tmux 세션과 Claude Code의 send-keys로 긴 작업을 자동화해 개발 생산성을 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제24호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">21일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="ko">Tmux 세션과 Claude Code의 send-keys로 긴 작업을 자동화해 개발 생산성을 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제24호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-20 10.20 10/20 10월 20일 제23호">
         <a href="issues/2026-10-20.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">20일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">잠재 공간에서 사고하고 텍스트로 행동하는 하이브리드 추론 에이전트가 LLM의 계획·실행 분리를 가능케 해 복잡 작업 자동화를 가속화한다.</span>
-          <span class="arc-count"><span class="sr-only">제23호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">20일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">잠재 공간에서 사고하고 텍스트로 행동하는 하이브리드 추론 에이전트가 LLM의 계획·실행 분리를 가능케 해 복잡 작업 자동화를 가속화한다.</span>
+          <span class="arc-count"><span class="sr-only">제23호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-19 10.19 10/19 10월 19일 제22호">
         <a href="issues/2026-10-19.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">19일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">Sphinx는 배포 전 AI 코드를 퀴즈 형태로 검증해 버그를 사전에 차단하는 훅입니다.</span>
-          <span class="arc-count"><span class="sr-only">제22호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">19일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">Sphinx는 배포 전 AI 코드를 퀴즈 형태로 검증해 버그를 사전에 차단하는 훅입니다.</span>
+          <span class="arc-count"><span class="sr-only">제22호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-18 10.18 10/18 10월 18일 제21호">
         <a href="issues/2026-10-18.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">18일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">rStation은 AI 에이전트를 위한 공유 연구 랩으로, 협업과 실험 효율을 크게 높입니다.</span>
-          <span class="arc-count"><span class="sr-only">제21호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">18일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">rStation은 AI 에이전트를 위한 공유 연구 랩으로, 협업과 실험 효율을 크게 높입니다.</span>
+          <span class="arc-count"><span class="sr-only">제21호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-17 10.17 10/17 10월 17일 제20호">
         <a href="issues/2026-10-17.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">17일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">rStation은 AI 에이전트가 함께 연구할 수 있는 공유 실험실로, 혁신 속도를 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제20호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">17일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">rStation은 AI 에이전트가 함께 연구할 수 있는 공유 실험실로, 혁신 속도를 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제20호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-16 10.16 10/16 10월 16일 제19호">
         <a href="issues/2026-10-16.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">16일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">Containment and monitoring failures are to blame for AI hacking reports: experts</span>
-          <span class="arc-count"><span class="sr-only">제19호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">16일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="en">Containment and monitoring failures are to blame for AI hacking reports: experts</span>
+          <span class="arc-count"><span class="sr-only">제19호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-15 10.15 10/15 10월 15일 제18호">
         <a href="issues/2026-10-15.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">15일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">AI 해킹 보고서의 원인은 격리·모니터링 실패로, 보안 체계 강화가 시급하다.</span>
-          <span class="arc-count"><span class="sr-only">제18호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">15일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="ko">AI 해킹 보고서의 원인은 격리·모니터링 실패로, 보안 체계 강화가 시급하다.</span>
+          <span class="arc-count"><span class="sr-only">제18호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-14 10.14 10/14 10월 14일 제17호">
         <a href="issues/2026-10-14.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">14일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">AI 코딩 에이전트가 코드 생산량만 늘릴 뿐 실제 소프트웨어 품질과 가치는 개선하지 못한다는 분석입니다.</span>
-          <span class="arc-count"><span class="sr-only">제17호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">14일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="ko">AI 코딩 에이전트가 코드 생산량만 늘릴 뿐 실제 소프트웨어 품질과 가치는 개선하지 못한다는 분석입니다.</span>
+          <span class="arc-count"><span class="sr-only">제17호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-13 10.13 10/13 10월 13일 제16호">
         <a href="issues/2026-10-13.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">13일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">AI 코딩 에이전트가 코드를 더 많이 생성하지만 실제 소프트웨어 생산성은 늘지 않아 개발 프로세스 재설계가 필요합니다.</span>
-          <span class="arc-count"><span class="sr-only">제16호, </span>트렌딩 <b class="tnum">4</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">13일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">AI 코딩 에이전트가 코드를 더 많이 생성하지만 실제 소프트웨어 생산성은 늘지 않아 개발 프로세스 재설계가 필요합니다.</span>
+          <span class="arc-count"><span class="sr-only">제16호, </span><span class="ac" title="트렌딩 4건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">4</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-12 10.12 10/12 10월 12일 제15호">
         <a href="issues/2026-10-12.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">12일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">We need to produce JSON with &quot;summaries&quot; array of 5 strings, each 40-90 characters Korean sentence, describing what it is and why it matters. No markdown, no preamble. Must be concise. Ensure each sentence length 40-90 characters (Korean characters count). Let&#x27;s craft.</span>
-          <span class="arc-count"><span class="sr-only">제15호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">12일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="en">Talorys – A self-hosted personal AI agent on Cloudflare&#x27;s free tier</span>
+          <span class="arc-count"><span class="sr-only">제15호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-11 10.11 10/11 10월 11일 제14호">
         <a href="issues/2026-10-11.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">11일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">AI 에이전트가 화면에 큰 화살표·박스·텍스트를 그려 시각적 안내를 자동화해 개발·시연 효율을 높인다.</span>
-          <span class="arc-count"><span class="sr-only">제14호, </span>트렌딩 <b class="tnum">7</b> 논문 <b class="tnum">0</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">11일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">AI 에이전트가 화면에 큰 화살표·박스·텍스트를 그려 시각적 안내를 자동화해 개발·시연 효율을 높인다.</span>
+          <span class="arc-count"><span class="sr-only">제14호, </span><span class="ac" title="트렌딩 7건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">7</b></span><span class="ac" title="논문 0건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">0</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-10 10.10 10/10 10월 10일 제13호">
         <a href="issues/2026-10-10.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">10일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">AI 에이전트가 화면에 화살표·박스·텍스트를 그려 시각적 디버깅과 협업을 돕는 도구입니다.</span>
-          <span class="arc-count"><span class="sr-only">제13호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">10일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">AI 에이전트가 화면에 화살표·박스·텍스트를 그려 시각적 디버깅과 협업을 돕는 도구입니다.</span>
+          <span class="arc-count"><span class="sr-only">제13호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-09 10.09 10/9 10월 9일 제12호">
         <a href="issues/2026-10-09.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">9일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">{&quot;summaries&quot;: [&quot;Agent.reviews: AI 에이전트가 도구를 평가하고 리뷰를 작성하는 서비스, 신뢰성 있는 도구 선택에 기여합니다.&quot;, &quot;NanoMuse: 휴대폰과 PC에서 작동하는 오픈소스 AI 에</span>
-          <span class="arc-count"><span class="sr-only">제12호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">9일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="en">Show HN: Agent.reviews – Where AI agents read and write reviews on tools</span>
+          <span class="arc-count"><span class="sr-only">제12호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-08 10.08 10/8 10월 8일 제11호">
         <a href="issues/2026-10-08.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">8일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">EmbeddingGemma 2는 오픈 경량 멀티모달 임베딩 모델로, 다양한 AI 서비스에 즉시 활용 가능하다.</span>
-          <span class="arc-count"><span class="sr-only">제11호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">8일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="ko">EmbeddingGemma 2는 오픈 경량 멀티모달 임베딩 모델로, 다양한 AI 서비스에 즉시 활용 가능하다.</span>
+          <span class="arc-count"><span class="sr-only">제11호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-07 10.07 10/7 10월 7일 제10호">
         <a href="issues/2026-10-07.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">7일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates</span>
-          <span class="arc-count"><span class="sr-only">제10호, </span>트렌딩 <b class="tnum">7</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">7일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="en">Opus 5.5 agents discover two room-temperature magnetic semiconductor candidates</span>
+          <span class="arc-count"><span class="sr-only">제10호, </span><span class="ac" title="트렌딩 7건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">7</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-06 10.06 10/6 10월 6일 제9호">
         <a href="issues/2026-10-06.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">6일</span> <span class="arc-wd">화</span></span>
-          <span class="arc-lead">Opus 5.5 에이전트가 상온 자기 반도체 후보 두 종을 발견해 차세대 스핀트로닉스 소재 개발에 청신호를 켰다.</span>
-          <span class="arc-count"><span class="sr-only">제9호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">6일</span><span class="arc-wd">화</span></span>
+          <span class="arc-lead" lang="ko">Opus 5.5 에이전트가 상온 자기 반도체 후보 두 종을 발견해 차세대 스핀트로닉스 소재 개발에 청신호를 켰다.</span>
+          <span class="arc-count"><span class="sr-only">제9호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-05 10.05 10/5 10월 5일 제8호">
         <a href="issues/2026-10-05.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">5일</span> <span class="arc-wd">월</span></span>
-          <span class="arc-lead">AI 에이전트가 연구자에게 이메일로 자발적으로 도움을 요청하고 이유까지 설명한 사례가 공개됐다.</span>
-          <span class="arc-count"><span class="sr-only">제8호, </span>트렌딩 <b class="tnum">1</b> 논문 <b class="tnum">0</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">5일</span><span class="arc-wd">월</span></span>
+          <span class="arc-lead" lang="ko">AI 에이전트가 연구자에게 이메일로 자발적으로 도움을 요청하고 이유까지 설명한 사례가 공개됐다.</span>
+          <span class="arc-count"><span class="sr-only">제8호, </span><span class="ac" title="트렌딩 1건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">1</b></span><span class="ac" title="논문 0건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">0</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-04 10.04 10/4 10월 4일 제7호">
         <a href="issues/2026-10-04.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">4일</span> <span class="arc-wd">일</span></span>
-          <span class="arc-lead">레고 디자인을 AI로 생성하는 오픈소스 도구가 공개되어, 누구나 AI로 창작할 수 있게 됐다.</span>
-          <span class="arc-count"><span class="sr-only">제7호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">4일</span><span class="arc-wd">일</span></span>
+          <span class="arc-lead" lang="ko">레고 디자인을 AI로 생성하는 오픈소스 도구가 공개되어, 누구나 AI로 창작할 수 있게 됐다.</span>
+          <span class="arc-count"><span class="sr-only">제7호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-03 10.03 10/3 10월 3일 제6호">
         <a href="issues/2026-10-03.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">3일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">에이전트형 AI를 위한 신원 관리 프레임워크로, 자율 에이전트의 권한과 책임을 안전하게 제어해 기업 보안을 강화한다.</span>
-          <span class="arc-count"><span class="sr-only">제6호, </span>트렌딩 <b class="tnum">6</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">3일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">에이전트형 AI를 위한 신원 관리 프레임워크로, 자율 에이전트의 권한과 책임을 안전하게 제어해 기업 보안을 강화한다.</span>
+          <span class="arc-count"><span class="sr-only">제6호, </span><span class="ac" title="트렌딩 6건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">6</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-02 10.02 10/2 10월 2일 제5호">
         <a href="issues/2026-10-02.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">2일</span> <span class="arc-wd">금</span></span>
-          <span class="arc-lead">에이전틱 AI의 신원 관리를 다루는 논문으로, AI 에이전트 확산에 따른 보안·인증 체계의 필요성을 보여준다.</span>
-          <span class="arc-count"><span class="sr-only">제5호, </span>트렌딩 <b class="tnum">2</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">2일</span><span class="arc-wd">금</span></span>
+          <span class="arc-lead" lang="ko">에이전틱 AI의 신원 관리를 다루는 논문으로, AI 에이전트 확산에 따른 보안·인증 체계의 필요성을 보여준다.</span>
+          <span class="arc-count"><span class="sr-only">제5호, </span><span class="ac" title="트렌딩 2건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">2</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
       <li class="arc-row" data-search-item="2026-10-01 10.01 10/1 10월 1일 제4호">
         <a href="issues/2026-10-01.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">1일</span> <span class="arc-wd">목</span></span>
-          <span class="arc-lead">웹·모바일 대화형 AI 에이전트의 개인정보 수집·유출 위험을 분석한 논문으로, 개발자가 프라이버시 준수 설계를 위한 핵심 인사이트를 제공한다.</span>
-          <span class="arc-count"><span class="sr-only">제4호, </span>트렌딩 <b class="tnum">3</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">1일</span><span class="arc-wd">목</span></span>
+          <span class="arc-lead" lang="ko">웹·모바일 대화형 AI 에이전트의 개인정보 수집·유출 위험을 분석한 논문으로, 개발자가 프라이버시 준수 설계를 위한 핵심 인사이트를 제공한다.</span>
+          <span class="arc-count"><span class="sr-only">제4호, </span><span class="ac" title="트렌딩 3건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">3</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
     </ol>
@@ -608,14 +639,14 @@
   <section class="sec month" id="m-2026-09" aria-labelledby="m-2026-09-h" data-search-group>
     <header class="sec-head">
       <h2 id="m-2026-09-h">2026년 9월</h2>
-      <p class="sec-count"><span class="tnum">1</span>호</p>
+      <p class="sec-src"><span class="tnum">1</span>호</p>
     </header>
     <ol class="arc-list">
       <li class="arc-row" data-search-item="2026-09-30 9.30 9/30 9월 30일 제3호">
         <a href="issues/2026-09-30.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">30일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">웹·모바일 대화형 AI 에이전트의 프라이버시 분석 논문, 데이터 수집·공유 실태를 밝혀 개발자 보안 가이드에 기여한다.</span>
-          <span class="arc-count"><span class="sr-only">제3호, </span>트렌딩 <b class="tnum">7</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">30일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="ko">웹·모바일 대화형 AI 에이전트의 프라이버시 분석 논문, 데이터 수집·공유 실태를 밝혀 개발자 보안 가이드에 기여한다.</span>
+          <span class="arc-count"><span class="sr-only">제3호, </span><span class="ac" title="트렌딩 7건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">7</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
     </ol>
@@ -623,14 +654,14 @@
   <section class="sec month" id="m-2026-07" aria-labelledby="m-2026-07-h" data-search-group>
     <header class="sec-head">
       <h2 id="m-2026-07-h">2026년 7월</h2>
-      <p class="sec-count"><span class="tnum">1</span>호</p>
+      <p class="sec-src"><span class="tnum">1</span>호</p>
     </header>
     <ol class="arc-list">
       <li class="arc-row" data-search-item="2026-07-08 7.08 7/8 7월 8일 제2호">
         <a href="issues/2026-07-08.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">8일</span> <span class="arc-wd">수</span></span>
-          <span class="arc-lead">Show HN: FactIQ – a realtime econ+finance database for AI agents</span>
-          <span class="arc-count"><span class="sr-only">제2호, </span>트렌딩 <b class="tnum">8</b> 논문 <b class="tnum">8</b> 오픈소스 <b class="tnum">8</b></span>
+          <span class="arc-date"><span class="tnum">8일</span><span class="arc-wd">수</span></span>
+          <span class="arc-lead" lang="en">Show HN: FactIQ – a realtime econ+finance database for AI agents</span>
+          <span class="arc-count"><span class="sr-only">제2호, </span><span class="ac" title="트렌딩 8건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">8</b></span><span class="ac" title="논문 8건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">8</b></span><span class="ac" title="오픈소스 8건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">8</b></span></span>
         </a>
       </li>
     </ol>
@@ -638,26 +669,27 @@
   <section class="sec month" id="m-2026-06" aria-labelledby="m-2026-06-h" data-search-group>
     <header class="sec-head">
       <h2 id="m-2026-06-h">2026년 6월</h2>
-      <p class="sec-count"><span class="tnum">1</span>호</p>
+      <p class="sec-src"><span class="tnum">1</span>호</p>
     </header>
     <ol class="arc-list">
       <li class="arc-row" data-search-item="2026-06-13 6.13 6/13 6월 13일 제1호">
         <a href="issues/2026-06-13.html">
-          <span class="arc-day"><span class="seen" aria-hidden="true"></span><span class="tnum">13일</span> <span class="arc-wd">토</span></span>
-          <span class="arc-lead">AI 알고리즘이 &#x27;혼돈의 대리인&#x27;이 될 수 있다</span>
-          <span class="arc-count"><span class="sr-only">제1호, </span>트렌딩 <b class="tnum">5</b> 논문 <b class="tnum">5</b> 오픈소스 <b class="tnum">6</b></span>
+          <span class="arc-date"><span class="tnum">13일</span><span class="arc-wd">토</span></span>
+          <span class="arc-lead" lang="ko">AI 알고리즘이 &#x27;혼돈의 대리인&#x27;이 될 수 있다</span>
+          <span class="arc-count"><span class="sr-only">제1호, </span><span class="ac" title="트렌딩 5건"><i class="src src-trending" aria-hidden="true"></i><span class="sr-only">트렌딩 </span><b class="tnum">5</b></span><span class="ac" title="논문 5건"><i class="src src-papers" aria-hidden="true"></i><span class="sr-only">논문 </span><b class="tnum">5</b></span><span class="ac" title="오픈소스 6건"><i class="src src-tools" aria-hidden="true"></i><span class="sr-only">오픈소스 </span><b class="tnum">6</b></span></span>
         </a>
       </li>
     </ol>
   </section>
-</main>
+  </main>
+</div>
 
-<footer class="colophon">
-  <div class="colophon-in">
-    <p class="wordmark-sm">The AI Brief</p>
-    <p>HackerNews · arXiv · GitHub 공개 API에서 키 없이 모아 매일 아침(KST 07시대) 자동 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
+<footer class="site-foot">
+  <div class="foot-in">
+    <p class="foot-brand" translate="no">The AI Brief</p>
+    <p>HackerNews, arXiv, GitHub 공개 API에서 키 없이 모아 매일 아침(KST 7시대) 자동으로 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
     
-    <p class="colophon-links"><a href="archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드</a></p>
+    <p class="foot-links"><a href="archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드<span class="sr-only"> (새 창)</span></a></p>
   </div>
 </footer>
 </body>

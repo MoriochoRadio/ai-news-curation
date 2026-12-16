@@ -5,184 +5,200 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>12월 1일 화요일 · 제65호 — The AI Brief</title>
 <meta name="description" content="2026년 12월 1일 AI 브리프 — 트렌딩 1 · 논문 8 · 오픈소스 8" />
-<meta name="theme-color" content="#f2c12e" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#131316" media="(prefers-color-scheme: dark)" />
 <meta property="og:title" content="12월 1일 화요일 · 제65호 — The AI Brief" />
 <meta property="og:description" content="2026년 12월 1일 AI 브리프 — 트렌딩 1 · 논문 8 · 오픈소스 8" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2c12e'/%3E%3Cpath d='M7 25h18v2H7z' fill='%2317150f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='15' fill='%2317150f'%3EAI%3C/text%3E%3C/svg%3E" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2318181b'/%3E%3Cpath d='M8 10h16M8 16h11M8 22h7' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
 <script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" />
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="../assets/style.css?v=2" />
-<script src="../assets/site.js?v=2" defer></script>
+<link rel="stylesheet" href="../assets/style.css?v=3" />
+<script src="../assets/site.js?v=3" defer></script>
 </head>
-<body>
+<body class="page-issue">
 <a class="skip" href="#contents">본문으로 건너뛰기</a>
 
-<header class="cover">
-  <div class="cover-in">
-  
-  <div class="cover-top">
-    <a class="wordmark" href="../index.html">The AI Brief</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect width="20" height="20" rx="5"/><path d="M5 6.5h10M5 10h7M5 13.5h4"/></svg><span translate="no">The AI Brief</span></a>
     <nav class="topnav" aria-label="사이트">
-      <a href="../index.html">최신 호</a>
+      <a href="../index.html">오늘 호</a>
       <a href="../archive.html">지난 호</a>
     </nav>
-  </div>
-  <div class="cover-body">
-    <div class="cover-date">
-      <h1><span class="cd-md">12월 1일</span> <span class="cd-wd">화요일</span></h1>
-      <p class="cover-vol"><span class="tnum">2026</span>년 · 제<span class="tnum">65</span>호 · 지난 호</p>
-      <p class="cover-tag">매일 아침, AI 업계의 흐름을 한눈에</p>
-    </div>
-    <div class="cover-side">
-      <ol class="cover-lines" aria-label="표지 기사"><li><span class="cl-sec">트렌딩</span><a href="#trending-1">Crowdsourcing AI Agents to Solve P Equals NP</a></li><li><span class="cl-sec">논문</span><a href="#papers-1">Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs</a></li><li><span class="cl-sec">오픈소스</span><a href="#tools-1">sarpstar/cinecode</a></li></ol>
-      <ul class="jumps" aria-label="섹션 바로가기"><li><a href="#trending"><span>트렌딩</span><b class="tnum">1</b></a></li><li><a href="#papers"><span>논문</span><b class="tnum">8</b></a></li><li><a href="#tools"><span>오픈소스</span><b class="tnum">8</b></a></li></ul>
-      <p class="cover-topics">살펴본 주제 · AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
-    </div>
-  </div>
-  
     <div class="tools" role="search">
       <label class="search">
-        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7.5"/><path d="m21 21-4.3-4.3"/></svg>
         <span class="sr-only">검색</span>
-        <input id="siteSearch" type="search" placeholder="이 호에서 찾기 (제목·요약)" autocomplete="off" enterkeyhint="search" />
+        <input id="siteSearch" type="search" placeholder="이 호에서 찾기" autocomplete="off" enterkeyhint="search" />
+        <kbd class="kbd" aria-hidden="true">/</kbd>
       </label>
-      <button class="tool-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tb-label">어둡게</span></button>
-      <div id="gt-mount" class="gt"></div>
     </div>
-    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+    <button class="icon-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><span class="tb-label sr-only">어둡게</span></button>
   </div>
 </header>
-<main id="contents" class="page">
-  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 차례로 돌아갑니다.</p>
+
+<div class="layout">
+  
+  <aside class="rail">
+    <nav class="toc" aria-labelledby="toc-h">
+      <p class="rail-h" id="toc-h">이 호의 차례</p>
+      <ol class="toc-groups">
+        <li class="toc-g">
+          <a class="toc-sec" href="#trending" data-spy="trending"><i class="src src-trending" aria-hidden="true"></i>트렌딩<span class="n tnum">1</span></a>
+          <ol class="toc-items"><li><a href="#trending-1" data-spy="trending-1"><span>Crowdsourcing AI Agents to Solve P Equals NP</span></a></li></ol>
+        </li>
+        <li class="toc-g">
+          <a class="toc-sec" href="#papers" data-spy="papers"><i class="src src-papers" aria-hidden="true"></i>논문<span class="n tnum">8</span></a>
+          <ol class="toc-items"><li><a href="#papers-1" data-spy="papers-1"><span>Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs</span></a></li><li><a href="#papers-2" data-spy="papers-2"><span>SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents</span></a></li><li><a href="#papers-3" data-spy="papers-3"><span>No Reset: Evaluating and Training Persistent Agents on Task Sequences</span></a></li><li><a href="#papers-4" data-spy="papers-4"><span>TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models</span></a></li><li><a href="#papers-5" data-spy="papers-5"><span>Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026</span></a></li><li><a href="#papers-6" data-spy="papers-6"><span>Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions</span></a></li><li><a href="#papers-7" data-spy="papers-7"><span>Access Control for Agentic AI: From Permissions to Effects</span></a></li><li><a href="#papers-8" data-spy="papers-8"><span>One Policy, Four Interception Points: Differential Testing of Agent Governance</span></a></li></ol>
+        </li>
+        <li class="toc-g">
+          <a class="toc-sec" href="#tools" data-spy="tools"><i class="src src-tools" aria-hidden="true"></i>오픈소스<span class="n tnum">8</span></a>
+          <ol class="toc-items"><li><a href="#tools-1" data-spy="tools-1"><span>sarpstar/cinecode</span></a></li><li><a href="#tools-2" data-spy="tools-2"><span>pierridotite/mobile-agent-testers</span></a></li><li><a href="#tools-3" data-spy="tools-3"><span>DIYgod/pinky</span></a></li><li><a href="#tools-4" data-spy="tools-4"><span>failsafe-security/artex</span></a></li><li><a href="#tools-5" data-spy="tools-5"><span>ysunyang4/Nexus</span></a></li><li><a href="#tools-6" data-spy="tools-6"><span>mocasus/unprompted</span></a></li><li><a href="#tools-7" data-spy="tools-7"><span>dualverse-ai/pocketrl</span></a></li><li><a href="#tools-8" data-spy="tools-8"><span>LightDecision/lightdecision-1</span></a></li></ol>
+        </li>
+      </ol>
+    </nav>
+  </aside>
+  <main id="contents" class="main">
+  
+  <header class="issue-head">
+    <h1><span class="tnum">12월 1일</span> 화요일</h1>
+    <p class="issue-meta"><span><span class="tnum">2026</span>년 제<span class="tnum">65</span>호</span><span>모두 <span class="tnum">17</span>건</span></p>
+    <nav class="days" aria-label="날짜별 호">
+      <a class="day-arrow" rel="prev" href="../issues/2026-11-30.html" aria-label="이전 호 11월 30일"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></a>
+      <ol class="day-list"><li><a class="day is-far" href="../issues/2026-11-28.html" aria-label="11월 28일 토요일, 제62호"><span class="day-wd">토</span><span class="day-n tnum">28</span></a></li><li><a class="day" href="../issues/2026-11-29.html" aria-label="11월 29일 일요일, 제63호"><span class="day-wd">일</span><span class="day-n tnum">29</span></a></li><li><a class="day" href="../issues/2026-11-30.html" aria-label="11월 30일 월요일, 제64호"><span class="day-wd">월</span><span class="day-n tnum">30</span></a></li><li><a class="day is-current" href="../issues/2026-12-01.html" aria-current="page" aria-label="12월 1일 화요일, 지금 보는 호"><span class="day-wd">화</span><span class="day-n tnum">1</span></a></li><li><span class="day is-empty" title="이날은 발행하지 않았습니다"><span class="day-wd">수</span><span class="day-n tnum">2</span><span class="sr-only">, 발행 안 함</span></span></li><li><a class="day" href="../issues/2026-12-03.html" aria-label="12월 3일 목요일, 제66호"><span class="day-wd">목</span><span class="day-n tnum">3</span></a></li><li><a class="day is-far" href="../issues/2026-12-04.html" aria-label="12월 4일 금요일, 제67호"><span class="day-wd">금</span><span class="day-n tnum">4</span></a></li></ol>
+      <a class="day-arrow" rel="next" href="../issues/2026-12-03.html" aria-label="다음 호 12월 3일"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
+    </nav>
+    <div class="translate"><span class="translate-label">페이지 번역</span><div id="gt-mount" class="gt"></div></div>
+  </header>
+  <nav class="sec-tabs" aria-label="섹션 바로가기"><a href="#trending" data-spy="trending">트렌딩<span class="n tnum">1</span></a><a href="#papers" data-spy="papers">논문<span class="n tnum">8</span></a><a href="#tools" data-spy="tools">오픈소스<span class="n tnum">8</span></a></nav>
+  <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 목록으로 돌아갑니다.</p>
   
   <section class="sec" id="trending" aria-labelledby="trending-h" data-search-group>
     <header class="sec-head">
-      <h2 id="trending-h">트렌딩</h2>
-      <p class="sec-count"><span class="tnum">1</span>건</p>
-      <p class="sec-sub">출처 HackerNews · 지금 주목받는 AI 이야기</p>
+      <h2 id="trending-h"><i class="src src-trending" aria-hidden="true"></i>트렌딩</h2>
+      <p class="sec-src"><span translate="no">HackerNews</span>에서 <span class="tnum">1</span>건</p>
       <p class="sec-note">모든 글에 한국어 한 줄 요약을 붙였습니다.</p>
     </header>
-    <ol class="entries">
-      <li class="entry" id="trending-1" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://pequalnp.com/pnp" target="_blank" rel="noopener">Crowdsourcing AI Agents to Solve P Equals NP</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 94">94<small aria-hidden="true">점</small></span></div>
-        <p class="e-sum" lang="ko">수많은 AI 에이전트를 모아 P=NP 난제에 도전하며, 해결 시 컴퓨터 과학 전반에 혁신을 가져올 수 있다.</p>
-        <p class="e-meta"><span class="dom">pequalnp.com</span><span class="sep" aria-hidden="true"> · </span>댓글 88<span class="sep" aria-hidden="true"> · </span>11.29 게시</p>
+    <ol class="items">
+      <li class="item" id="trending-1" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://pequalnp.com/pnp" target="_blank" rel="noopener">Crowdsourcing AI Agents to Solve P Equals NP<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-ko" lang="ko">수많은 AI 에이전트를 모아 P=NP 난제에 도전하며, 해결 시 컴퓨터 과학 전반에 혁신을 가져올 수 있다.</p>
+        <p class="item-meta"><span><span class="dom" translate="no">pequalnp.com</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg><span class="tnum">94</span><span class="sr-only">점</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="sr-only">댓글 </span><span class="tnum">88</span></span><span><span class="tnum">11.29</span> 게시</span></p>
       </li>
     </ol>
   </section>
   <section class="sec" id="papers" aria-labelledby="papers-h" data-search-group>
     <header class="sec-head">
-      <h2 id="papers-h">논문</h2>
-      <p class="sec-count"><span class="tnum">8</span>건</p>
-      <p class="sec-sub">출처 arXiv · 새로 나온 연구</p>
+      <h2 id="papers-h"><i class="src src-papers" aria-hidden="true"></i>논문</h2>
+      <p class="sec-src"><span translate="no">arXiv</span>에서 <span class="tnum">8</span>건</p>
       
     </header>
-    <ol class="entries">
-      <li class="entry" id="papers-1" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.41784v1" target="_blank" rel="noopener">Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.30">11.30<small aria-hidden="true"></small></span></div>
-        <p class="e-abs" lang="en">An audit of an AI agent starts from its log, and tamper evidence shows that a log was not altered, not that it is complete. Where no trusted counter numbers every action, the actions missing from every log can still be counted, by capture-recapture over…</p>
-        <p class="e-meta"><span class="authors">Caio Theodoro</span></p>
+    <ol class="items">
+      <li class="item" id="papers-1" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.41784v1" target="_blank" rel="noopener">Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Caio Theodoro</p><p class="item-abs" lang="en">An audit of an AI agent starts from its log, and tamper evidence shows that a log was not altered, not that it is complete. Where no trusted counter numbers every action, the actions missing from every log can still be counted, by capture-recapture over…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">11.30</span></span></p>
       </li>
-      <li class="entry" id="papers-2" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.41440v1" target="_blank" rel="noopener">SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.30">11.30<small aria-hidden="true"></small></span></div>
-        <p class="e-abs" lang="en">AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing their work to a replacement. In these situations, an agent may…</p>
-        <p class="e-meta"><span class="authors">Xiangdong Zhang, Wenhan Li, Kevin Lu</span></p>
+      <li class="item" id="papers-2" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.41440v1" target="_blank" rel="noopener">SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Xiangdong Zhang, Wenhan Li, Kevin Lu</p><p class="item-abs" lang="en">AI agents increasingly make decisions for the people they work for, including decisions that affect the agents themselves, such as reporting their own errors, giving up permissions, or handing their work to a replacement. In these situations, an agent may…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">11.30</span></span></p>
       </li>
-      <li class="entry" id="papers-3" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.41417v1" target="_blank" rel="noopener">No Reset: Evaluating and Training Persistent Agents on Task Sequences</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.30">11.30<small aria-hidden="true"></small></span></div>
-        <p class="e-abs" lang="en">AI agents are typically evaluated one task at a time, yet deployed agents work through task after task in persistent sessions where conversation history, memory, and files carry over. We build sequential versions of GAIA2 and SWE-Bench Pro in which agents…</p>
-        <p class="e-meta"><span class="authors">Romain Froger, Matteo Bettini, Théophile Laurent</span></p>
+      <li class="item" id="papers-3" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.41417v1" target="_blank" rel="noopener">No Reset: Evaluating and Training Persistent Agents on Task Sequences<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Romain Froger, Matteo Bettini, Théophile Laurent</p><p class="item-abs" lang="en">AI agents are typically evaluated one task at a time, yet deployed agents work through task after task in persistent sessions where conversation history, memory, and files carry over. We build sequential versions of GAIA2 and SWE-Bench Pro in which agents…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">11.30</span></span></p>
       </li>
-      <li class="entry" id="papers-4" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.41328v1" target="_blank" rel="noopener">TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.30">11.30<small aria-hidden="true"></small></span></div>
-        <p class="e-abs" lang="en">AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure…</p>
-        <p class="e-meta"><span class="authors">Alejandro H. Artiles, Amit Sinha, Martin Weiss</span></p>
+      <li class="item" id="papers-4" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.41328v1" target="_blank" rel="noopener">TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Alejandro H. Artiles, Amit Sinha, Martin Weiss</p><p class="item-abs" lang="en">AI agents act in the real world, where decisions require balancing long-term planning against short-term execution, reasoning under uncertainty, and adapting to a changing environment and other agents. Competitive games offer a non-saturating way to measure…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">11.30</span></span></p>
       </li>
-      <li class="entry" id="papers-5" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.41223v1" target="_blank" rel="noopener">Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.30">11.30<small aria-hidden="true"></small></span></div>
-        <p class="e-abs" lang="en">AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent…</p>
-        <p class="e-meta"><span class="authors">Yannis Tzitzikas, Nikos Ntarmos, Nick Bassiliades</span></p>
+      <li class="item" id="papers-5" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.41223v1" target="_blank" rel="noopener">Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Yannis Tzitzikas, Nikos Ntarmos, Nick Bassiliades</p><p class="item-abs" lang="en">AI agents are evolving from conversational assistants into autonomous systems that reason, plan and act on behalf of people and organisations. Their weak points are increasingly found not in the language model itself but around it: in what the agent…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">11.30</span></span></p>
       </li>
-      <li class="entry" id="papers-6" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.41168v1" target="_blank" rel="noopener">Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.30">11.30<small aria-hidden="true"></small></span></div>
-        <p class="e-abs" lang="en">Broadband, wide-azimuth, high-density acquisition provides broader frequency and azimuthal coverage and denser spatial sampling of the seismic wavefield. The challenge for artificial intelligence (AI) is to exploit these observations while preserving the…</p>
-        <p class="e-meta"><span class="authors">Zhitong Cheng, Qi Liu, Wei Gao</span></p>
+      <li class="item" id="papers-6" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.41168v1" target="_blank" rel="noopener">Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Zhitong Cheng, Qi Liu, Wei Gao</p><p class="item-abs" lang="en">Broadband, wide-azimuth, high-density acquisition provides broader frequency and azimuthal coverage and denser spatial sampling of the seismic wavefield. The challenge for artificial intelligence (AI) is to exploit these observations while preserving the…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">11.30</span></span></p>
       </li>
-      <li class="entry" id="papers-7" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.40914v1" target="_blank" rel="noopener">Access Control for Agentic AI: From Permissions to Effects</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.30">11.30<small aria-hidden="true"></small></span></div>
-        <p class="e-abs" lang="en">AI agents do not merely request access; they choose what to request. An agent&#x27;s plan, not its user, determines the accesses, disclosures, and external effects for which authority is needed, and that plan is revised as the task unfolds. Sixty years of…</p>
-        <p class="e-meta"><span class="authors">Feng Wei, Guojun Xiong</span></p>
+      <li class="item" id="papers-7" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.40914v1" target="_blank" rel="noopener">Access Control for Agentic AI: From Permissions to Effects<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Feng Wei, Guojun Xiong</p><p class="item-abs" lang="en">AI agents do not merely request access; they choose what to request. An agent&#x27;s plan, not its user, determines the accesses, disclosures, and external effects for which authority is needed, and that plan is revised as the task unfolds. Sixty years of…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">11.30</span></span></p>
       </li>
-      <li class="entry" id="papers-8" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.40820v1" target="_blank" rel="noopener">One Policy, Four Interception Points: Differential Testing of Agent Governance</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.30">11.30<small aria-hidden="true"></small></span></div>
-        <p class="e-abs" lang="en">Governance layers for AI agents decide, before an agent&#x27;s action runs, whether it may run, and record why. They can sit at four interception points: inside the agent&#x27;s process (through a software development kit, SDK), in front of a Model Context Protocol…</p>
-        <p class="e-meta"><span class="authors">Animesh Shaw</span></p>
+      <li class="item" id="papers-8" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.40820v1" target="_blank" rel="noopener">One Policy, Four Interception Points: Differential Testing of Agent Governance<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Animesh Shaw</p><p class="item-abs" lang="en">Governance layers for AI agents decide, before an agent&#x27;s action runs, whether it may run, and record why. They can sit at four interception points: inside the agent&#x27;s process (through a software development kit, SDK), in front of a Model Context Protocol…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">11.30</span></span></p>
       </li>
     </ol>
   </section>
   <section class="sec" id="tools" aria-labelledby="tools-h" data-search-group>
     <header class="sec-head">
-      <h2 id="tools-h">오픈소스</h2>
-      <p class="sec-count"><span class="tnum">8</span>건</p>
-      <p class="sec-sub">출처 GitHub · 움직이는 프로젝트</p>
+      <h2 id="tools-h"><i class="src src-tools" aria-hidden="true"></i>오픈소스</h2>
+      <p class="sec-src"><span translate="no">GitHub</span>에서 <span class="tnum">8</span>건</p>
       
     </header>
-    <ol class="entries">
-      <li class="entry" id="tools-1" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://github.com/sarpstar/cinecode" target="_blank" rel="noopener"><span class="owner">sarpstar/</span>cinecode</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 3.3k">3.3k<small aria-hidden="true">스타</small></span></div>
-        <p class="e-sum">Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.</p>
-        <p class="e-meta">Python</p>
+    <ol class="items">
+      <li class="item" id="tools-1" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/sarpstar/cinecode" target="_blank" rel="noopener"><span translate="no"><span class="owner">sarpstar/</span>cinecode</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Films made with code. Short films, long YouTube videos, ads, explainers and music videos: an AI coding agent writes the script, builds every frame in code, designs the sound and hands you an MP4.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">3.3k</span></span></p>
       </li>
-      <li class="entry" id="tools-2" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://github.com/pierridotite/mobile-agent-testers" target="_blank" rel="noopener"><span class="owner">pierridotite/</span>mobile-agent-testers</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 3k">3k<small aria-hidden="true">스타</small></span></div>
-        <p class="e-sum">20 AI testers on 20 different phones, in parallel, on GitHub&#x27;s free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs</p>
-        <p class="e-meta">Python</p>
+      <li class="item" id="tools-2" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/pierridotite/mobile-agent-testers" target="_blank" rel="noopener"><span translate="no"><span class="owner">pierridotite/</span>mobile-agent-testers</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">20 AI testers on 20 different phones, in parallel, on GitHub&#x27;s free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">3k</span></span></p>
       </li>
-      <li class="entry" id="tools-3" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://github.com/DIYgod/pinky" target="_blank" rel="noopener"><span class="owner">DIYgod/</span>pinky</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 2.9k">2.9k<small aria-hidden="true">스타</small></span></div>
-        <p class="e-sum">Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.</p>
-        <p class="e-meta">Go</p>
+      <li class="item" id="tools-3" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/DIYgod/pinky" target="_blank" rel="noopener"><span translate="no"><span class="owner">DIYgod/</span>pinky</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Let AI use your iPhone or Android phone, with you in the loop: any MCP agent from macOS, Windows or Linux, or Pinky itself, right on the phone.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#00ADD8" aria-hidden="true"></i><span translate="no">Go</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">2.9k</span></span></p>
       </li>
-      <li class="entry" id="tools-4" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://github.com/failsafe-security/artex" target="_blank" rel="noopener"><span class="owner">failsafe-security/</span>artex</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 1k">1k<small aria-hidden="true">스타</small></span></div>
-        <p class="e-sum">Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater &amp; browser tools.</p>
-        <p class="e-meta">Go</p>
+      <li class="item" id="tools-4" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/failsafe-security/artex" target="_blank" rel="noopener"><span translate="no"><span class="owner">failsafe-security/</span>artex</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Autonomous multi-agent AI pentester that proves real exploits — the leading audited, source-built English edition of ARTEX with OAST, Repeater &amp; browser tools.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#00ADD8" aria-hidden="true"></i><span translate="no">Go</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">1k</span></span></p>
       </li>
-      <li class="entry" id="tools-5" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://github.com/ysunyang4/Nexus" target="_blank" rel="noopener"><span class="owner">ysunyang4/</span>Nexus</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 525">525<small aria-hidden="true">스타</small></span></div>
-        <p class="e-sum">A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.</p>
-        <p class="e-meta">TypeScript</p>
+      <li class="item" id="tools-5" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/ysunyang4/Nexus" target="_blank" rel="noopener"><span translate="no"><span class="owner">ysunyang4/</span>Nexus</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">A local runtime for AI agents — persistent execution with checkpoints and rollback for web AI, local LLMs, and MCP clients. Tasks, memory, and checkpoints are stored on your own machine.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#3178c6" aria-hidden="true"></i><span translate="no">TypeScript</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">525</span></span></p>
       </li>
-      <li class="entry" id="tools-6" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://github.com/mocasus/unprompted" target="_blank" rel="noopener"><span class="owner">mocasus/</span>unprompted</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 473">473<small aria-hidden="true">스타</small></span></div>
-        <p class="e-sum">Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents</p>
-        <p class="e-meta">JavaScript</p>
+      <li class="item" id="tools-6" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/mocasus/unprompted" target="_blank" rel="noopener"><span translate="no"><span class="owner">mocasus/</span>unprompted</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#f1e05a" aria-hidden="true"></i><span translate="no">JavaScript</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">473</span></span></p>
       </li>
-      <li class="entry" id="tools-7" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://github.com/dualverse-ai/pocketrl" target="_blank" rel="noopener"><span class="owner">dualverse-ai/</span>pocketrl</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 62">62<small aria-hidden="true">스타</small></span></div>
-        <p class="e-sum">Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.</p>
-        <p class="e-meta">Python</p>
+      <li class="item" id="tools-7" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/dualverse-ai/pocketrl" target="_blank" rel="noopener"><span translate="no"><span class="owner">dualverse-ai/</span>pocketrl</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">62</span></span></p>
       </li>
-      <li class="entry" id="tools-8" data-search-item>
-        <div class="e-head"><a class="e-title" href="https://github.com/LightDecision/lightdecision-1" target="_blank" rel="noopener"><span class="owner">LightDecision/</span>lightdecision-1</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 28">28<small aria-hidden="true">스타</small></span></div>
-        <p class="e-sum">An Open-Vocabulary Probabilistic Multimodal Decision Model</p>
-        <p class="e-meta">Python</p>
+      <li class="item" id="tools-8" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/LightDecision/lightdecision-1" target="_blank" rel="noopener"><span translate="no"><span class="owner">LightDecision/</span>lightdecision-1</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">An Open-Vocabulary Probabilistic Multimodal Decision Model</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">28</span></span></p>
       </li>
     </ol>
   </section>
-  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-11-30.html"><span class="pg-k">이전 호</span><span class="pg-d">2026년 11월 30일 · 제64호</span></a><a class="pg pg-next" rel="next" href="../issues/2026-12-03.html"><span class="pg-k">다음 호</span><span class="pg-d">2026년 12월 3일 · 제66호</span></a></nav>
-</main>
+  <p class="topics">이 호가 살펴본 주제: AI 에이전트, LLM 추론, 멀티모달 모델, 오픈소스 AI, AI 도구의 Rust, AI 안전성</p>
+  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-11-30.html"><span class="pg-k">이전 호</span><span class="pg-d">11월 30일 월요일 <span class="pg-n">제64호</span></span></a><a class="pg pg-next" rel="next" href="../issues/2026-12-03.html"><span class="pg-k">다음 호</span><span class="pg-d">12월 3일 목요일 <span class="pg-n">제66호</span></span></a></nav>
+  
+  </main>
+</div>
 
-<footer class="colophon">
-  <div class="colophon-in">
-    <p class="wordmark-sm">The AI Brief</p>
-    <p>HackerNews · arXiv · GitHub 공개 API에서 키 없이 모아 매일 아침(KST 07시대) 자동 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
+<footer class="site-foot">
+  <div class="foot-in">
+    <p class="foot-brand" translate="no">The AI Brief</p>
+    <p>HackerNews, arXiv, GitHub 공개 API에서 키 없이 모아 매일 아침(KST 7시대) 자동으로 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
     
-    <p class="colophon-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드</a></p>
+    <p class="foot-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드<span class="sr-only"> (새 창)</span></a></p>
   </div>
 </footer>
 </body>
