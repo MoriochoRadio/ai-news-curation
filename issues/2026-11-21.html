@@ -3,253 +3,212 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>The AI Brief — 2026년 11월 21일</title>
-<link rel="stylesheet" href="../assets/style.css" />
-
-<style>
-.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
-  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
-  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
-.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
-  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
-.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
-  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
-.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
-body.has-tb{padding-top:52px;}
-mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
-#goog-gt-tt,#goog-te-banner{display:none!important;}
-.goog-te-gadget{font-size:0!important;}
-.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
-  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
-</style>
-
+<title>11월 21일 토요일 · 제55호 — The AI Brief</title>
+<meta name="description" content="2026년 11월 21일 AI 브리프 — 트렌딩 6 · 논문 8 · 오픈소스 8" />
+<meta name="theme-color" content="#f2c12e" />
+<meta property="og:title" content="11월 21일 토요일 · 제55호 — The AI Brief" />
+<meta property="og:description" content="2026년 11월 21일 AI 브리프 — 트렌딩 6 · 논문 8 · 오픈소스 8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2c12e'/%3E%3Cpath d='M7 25h18v2H7z' fill='%2317150f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='15' fill='%2317150f'%3EAI%3C/text%3E%3C/svg%3E" />
+<script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../assets/style.css?v=2" />
+<script src="../assets/site.js?v=2" defer></script>
 </head>
 <body>
+<a class="skip" href="#contents">본문으로 건너뛰기</a>
 
-<div class="tb-fixed">
-  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
-  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
-  <div id="gt-mount"></div>
-</div>
-
-<div class="wrap">
-  <header class="masthead">
-    <div class="brand">The AI Brief</div>
-    <div class="issue-date">2026년 11월 21일</div>
-    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
-    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
-  </header>
-
+<header class="cover">
+  <div class="cover-in">
   
-    <section class="block tldr">
-      <header class="block-head">
-        <h2>한눈에 요약</h2>
-        <span class="block-sub">TL;DR</span>
-      </header>
-      <div class="block-body">
-        <p class="tldr-count">트렌딩 <b>6</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
-        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
-        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> Restricting AI agents in mobile operating systems platforms from capturing data</li><li><span class="tldr-tag">논문 픽</span> PlayCraft: Designing Engaging Games from Agent Play Experience</li><li><span class="tldr-tag">프로젝트 픽</span> 01NGVI-QINGYI/ARIA-X</li></ul>
-      </div>
-    </section>
+  <div class="cover-top">
+    <a class="wordmark" href="../index.html">The AI Brief</a>
+    <nav class="topnav" aria-label="사이트">
+      <a href="../index.html">최신 호</a>
+      <a href="../archive.html">지난 호</a>
+    </nav>
+  </div>
+  <div class="cover-body">
+    <div class="cover-date">
+      <h1><span class="cd-md">11월 21일</span> <span class="cd-wd">토요일</span></h1>
+      <p class="cover-vol"><span class="tnum">2026</span>년 · 제<span class="tnum">55</span>호 · 지난 호</p>
+      <p class="cover-tag">매일 아침, AI 업계의 흐름을 한눈에</p>
+    </div>
+    <div class="cover-side">
+      <ol class="cover-lines" aria-label="표지 기사"><li><span class="cl-sec">트렌딩</span><a href="#trending-1">Restricting AI agents in mobile operating systems platforms from capturing data</a></li><li><span class="cl-sec">논문</span><a href="#papers-1">PlayCraft: Designing Engaging Games from Agent Play Experience</a></li><li><span class="cl-sec">오픈소스</span><a href="#tools-1">01NGVI-QINGYI/ARIA-X</a></li></ol>
+      <ul class="jumps" aria-label="섹션 바로가기"><li><a href="#trending"><span>트렌딩</span><b class="tnum">6</b></a></li><li><a href="#papers"><span>논문</span><b class="tnum">8</b></a></li><li><a href="#tools"><span>오픈소스</span><b class="tnum">8</b></a></li></ul>
+      <p class="cover-topics">살펴본 주제 · AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+    </div>
+  </div>
   
-    <section class="block" data-section="trending">
-      <header class="block-head">
-        <h2>트렌딩</h2>
-        <span class="block-sub">지금 주목받는 AI 이야기</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://signal.org/blog/protecting-your-privacy/" target="_blank" rel="noopener">Restricting AI agents in mobile operating systems platforms from capturing data</a>
-      <p class="item-desc">{&quot;summaries&quot;: [&quot;모바일 OS가 AI 에이전트의 데이터 캡처를 제한해 개인정보 보호에 직접 기여한다.&quot;, &quot;Foolscap은 책 읽는 습관을 돕고 AI가 직접 글을 쓰게 하지 않아 창의성 유지에 도움된다.&quot;, &quot;Web</p>
-      <div class="card-foot"><span class="meta-line">▲ 523 · 💬 309</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://foolscap.works/" target="_blank" rel="noopener">Show HN: Foolscap – a writing app that reads your book and never writes for you</a>
-      
-      <div class="card-foot"><span class="meta-line">▲ 118 · 💬 92</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://tabbyml.github.io/weight-space-playground/" target="_blank" rel="noopener">Show HN: Watch weight-space programming in action with WebGPU</a>
-      
-      <div class="card-foot"><span class="meta-line">▲ 40 · 💬 6</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://austinpatrick.substack.com/p/when-should-ai-labs-alert-police" target="_blank" rel="noopener">An FBI agent called a Claude user about his chats</a>
-      
-      <div class="card-foot"><span class="meta-line">▲ 32 · 💬 31</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://getagentmall.com" target="_blank" rel="noopener">Show HN: AgentMall – Let your AI agent buy groceries</a>
-      
-      <div class="card-foot"><span class="meta-line">▲ 20 · 💬 9</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing" target="_blank" rel="noopener">Apple is building an AI agent</a>
-      
-      <div class="card-foot"><span class="meta-line">▲ 19 · 💬 11</span><span class="src">HackerNews</span></div>
-    </article></div></div>
-    </section>
+    <div class="tools" role="search">
+      <label class="search">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="sr-only">검색</span>
+        <input id="siteSearch" type="search" placeholder="이 호에서 찾기 (제목·요약)" autocomplete="off" enterkeyhint="search" />
+      </label>
+      <button class="tool-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tb-label">어둡게</span></button>
+      <div id="gt-mount" class="gt"></div>
+    </div>
+    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+  </div>
+</header>
+<main id="contents" class="page">
+  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 차례로 돌아갑니다.</p>
   
-    <section class="block" data-section="papers">
-      <header class="block-head">
-        <h2>논문</h2>
-        <span class="block-sub">새로 나온 연구</span>
-      </header>
-      <div class="block-body"><div class="rows">
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2611.26624v1" target="_blank" rel="noopener">PlayCraft: Designing Engaging Games from Agent Play Experience</a>
-        <p class="item-desc">Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning. We propose PlayCraft, an automated framework that uses a vision-based agent to play ga</p>
-        <div class="card-foot"><span class="byline">Weihao Cheng</span><span class="date">2026-11-19</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2611.26503v1" target="_blank" rel="noopener">JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own</a>
-        <p class="item-desc">Power electronics is central to the energy transition, but developing new hardware still relies on human-led design, fabrication, testing, and iteration. We present JARVIS, an embodied AI agent that autonomously closes this loop for circuit boards. JARVIS maintains machine-specif</p>
-        <div class="card-foot"><span class="byline">Shibo Zhou, Tianqi Hong, Zheng Yan</span><span class="date">2026-11-19</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2611.26335v1" target="_blank" rel="noopener">ClosureBench: A Benchmark for Reasoning under Closure Assumptions</a>
-        <p class="item-desc">AI agents built on large language models (LLMs) often answer questions from incomplete records. Missing information might be interpreted as unknown or false, depending on the completeness of the source. Current evaluations fail to distinguish these two aspects, as they are usuall</p>
-        <div class="card-foot"><span class="byline">Francesco Belardinelli, Flavio Corradini, Matteo Leonesi</span><span class="date">2026-11-19</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2611.26296v1" target="_blank" rel="noopener">SKILL.PNG: Learning Agent Skills in Pixel Space</a>
-        <p class="item-desc">AI agents are commonly specialized for new tasks and domains using skills, i.e. natural language instructions placed in their context. However, the discrete nature of textual skills prevents continuous optimization. Gradient-based approaches such as finetuning, on the other hand,</p>
-        <div class="card-foot"><span class="byline">Maximilian Seeth, Chengzhi Martin Hu, Marie Kempkes</span><span class="date">2026-11-19</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2611.26248v1" target="_blank" rel="noopener">TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs</a>
-        <p class="item-desc">AI agents are increasingly expected to act as AI scientists, which requires three increasingly open abilities: carrying out a given computational workflow correctly, choosing the next measurements from a given design space, and designing their own experiments. Existing benchmarks</p>
-        <div class="card-foot"><span class="byline">Yang Wan, Linchao Zhu</span><span class="date">2026-11-19</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2611.26003v1" target="_blank" rel="noopener">AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations</a>
-        <p class="item-desc">Simulation-driven design of real engineering components has to meet three conditions at once. It runs on few solves, since a nonlinear finite-element simulation of a 3D part takes hours; its design space has many values, the hundreds to thousands of values of the part&#x27;s CAD model</p>
-        <div class="card-foot"><span class="byline">Alexandra Starostina, Alexander Hermann, Mahish Guru</span><span class="date">2026-11-19</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2611.25985v1" target="_blank" rel="noopener">Law at the Speed of AI: Critical Legal Infrastructure for the Machine Age: Autonomy Under Law Architecture (AULA)</a>
-        <p class="item-desc">The global deployment of autonomous AI agents within and across organisations exceeds the governance infrastructure available to constrain it. Agent communication and authentication protocols, principally the Model Context Protocol and the Agent2Agent Protocol, are maturing quick</p>
-        <div class="card-foot"><span class="byline">Natasha E Blycha, James Myint, Chen Feng</span><span class="date">2026-11-19</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2611.25599v1" target="_blank" rel="noopener">Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents</a>
-        <p class="item-desc">Autonomous AI agents are increasingly deployed for long-running tasks that execute arbitrary shell commands or programs. However, these actions can result in unauthorized network requests or persistent, malicious changes to the user&#x27;s file system, processes, or privileges. Existi</p>
-        <div class="card-foot"><span class="byline">Meghana Aparna Sistla, Alaia Solko-Breslin, Somesh Jha</span><span class="date">2026-11-19</span><span class="src">ArXiv</span></div>
-      </div>
-    </article></div></div>
-    </section>
-  
-    <section class="block" data-section="tools">
-      <header class="block-head">
-        <h2>오픈소스</h2>
-        <span class="block-sub">움직이는 프로젝트</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://github.com/01NGVI-QINGYI/ARIA-X" target="_blank" rel="noopener">01NGVI-QINGYI/ARIA-X</a>
-      <p class="item-desc">Local-first state-space reasoning engine for security research. Fuses ARTEX, Cairn &amp; PentAGI. Python, zero dependencies.</p>
-      <div class="card-foot"><span class="badges">★ 69 · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/ironsparrows/swift-language-models" target="_blank" rel="noopener">ironsparrows/swift-language-models</a>
-      <p class="item-desc">A unified Swift API for Apple’s Foundation Models-style experience across cloud and local LLM providers. Bring OpenRouter, Ollama, Claude, GPT, Gemini and more into a consistent LanguageModelSession interface, with tool calling, guided generation, streaming, reasoning and typed model catalogs. Multi-provider support, with more integrations coming.</p>
-      <div class="card-foot"><span class="badges">★ 24 · Swift</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/swagshaw/verispoof" target="_blank" rel="noopener">swagshaw/verispoof</a>
-      <p class="item-desc">VeriSpoof: one audio LLM for speech deepfake detection, source verification and grounded reasoning</p>
-      <div class="card-foot"><span class="badges">★ 17 · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/humanoiseLABS/plus62" target="_blank" rel="noopener">humanoiseLABS/plus62</a>
-      <p class="item-desc">+62 Mode &amp; Anti-Yapping Layer for Coding Agents. Langsung to-the-point ke baris bug, zero basa-basi korporat, dan anti-reasoning dump. (Claude Code, Antigravity, OpenCode, Qoder, Codex, Hermes, Cursor)</p>
-      <div class="card-foot"><span class="badges">★ 17 · TypeScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/LENS-Lab-AI/Awesome-Frontier-Model-Robotics" target="_blank" rel="noopener">LENS-Lab-AI/Awesome-Frontier-Model-Robotics</a>
-      <p class="item-desc">Curated evaluations of frontier language and multimodal models in robotics: control, reasoning, coding agents, safety, and benchmarks.</p>
-      <div class="card-foot"><span class="badges">★ 17</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/fujc683/qwen4-max-api" target="_blank" rel="noopener">fujc683/qwen4-max-api</a>
-      <p class="item-desc">Qwen4 Max API: chat completions, streaming defaults and reasoning tokens.</p>
-      <div class="card-foot"><span class="badges">★ 14</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/haris525/local-multimodal-rag" target="_blank" rel="noopener">haris525/local-multimodal-rag</a>
-      <p class="item-desc">Cited answers from your own documents (PDF, Excel, CSV, text, images) with local models on one GPU</p>
-      <div class="card-foot"><span class="badges">★ 14 · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/InternLM/Sage-SciPerception" target="_blank" rel="noopener">InternLM/Sage-SciPerception</a>
-      <p class="item-desc">Scientific perception for language models: connect crystals, spectra, biological sequences and biosignals through trained projectors.</p>
-      <div class="card-foot"><span class="badges">★ 14 · JavaScript</span><span class="src">GitHub</span></div>
-    </article></div></div>
-    </section>
+  <section class="sec" id="trending" aria-labelledby="trending-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="trending-h">트렌딩</h2>
+      <p class="sec-count"><span class="tnum">6</span>건</p>
+      <p class="sec-sub">출처 HackerNews · 지금 주목받는 AI 이야기</p>
+      <p class="sec-note">앞의 1건에 한국어 한 줄 요약을 붙였습니다.</p>
+    </header>
+    <ol class="entries">
+      <li class="entry" id="trending-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://signal.org/blog/protecting-your-privacy/" target="_blank" rel="noopener">Restricting AI agents in mobile operating systems platforms from capturing data</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 523">523<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">{&quot;summaries&quot;: [&quot;모바일 OS가 AI 에이전트의 데이터 캡처를 제한해 개인정보 보호에 직접 기여한다.&quot;, &quot;Foolscap은 책 읽는 습관을 돕고 AI가 직접 글을 쓰게 하지 않아 창의성 유지에 도움된다.&quot;, &quot;Web</p>
+        <p class="e-meta"><span class="dom">signal.org</span><span class="sep" aria-hidden="true"> · </span>댓글 309<span class="sep" aria-hidden="true"> · </span>11.20 게시</p>
+      </li>
+      <li class="entry" id="trending-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://foolscap.works/" target="_blank" rel="noopener">Show HN: Foolscap – a writing app that reads your book and never writes for you</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 118">118<small aria-hidden="true">점</small></span></div>
+        
+        <p class="e-meta"><span class="dom">foolscap.works</span><span class="sep" aria-hidden="true"> · </span>댓글 92<span class="sep" aria-hidden="true"> · </span>11.19 게시</p>
+      </li>
+      <li class="entry" id="trending-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://tabbyml.github.io/weight-space-playground/" target="_blank" rel="noopener">Show HN: Watch weight-space programming in action with WebGPU</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 40">40<small aria-hidden="true">점</small></span></div>
+        
+        <p class="e-meta"><span class="dom">tabbyml.github.io</span><span class="sep" aria-hidden="true"> · </span>댓글 6<span class="sep" aria-hidden="true"> · </span>11.19 게시</p>
+      </li>
+      <li class="entry" id="trending-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://austinpatrick.substack.com/p/when-should-ai-labs-alert-police" target="_blank" rel="noopener">An FBI agent called a Claude user about his chats</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 32">32<small aria-hidden="true">점</small></span></div>
+        
+        <p class="e-meta"><span class="dom">austinpatrick.substack.com</span><span class="sep" aria-hidden="true"> · </span>댓글 31<span class="sep" aria-hidden="true"> · </span>11.19 게시</p>
+      </li>
+      <li class="entry" id="trending-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://getagentmall.com" target="_blank" rel="noopener">Show HN: AgentMall – Let your AI agent buy groceries</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 20">20<small aria-hidden="true">점</small></span></div>
+        
+        <p class="e-meta"><span class="dom">getagentmall.com</span><span class="sep" aria-hidden="true"> · </span>댓글 9<span class="sep" aria-hidden="true"> · </span>11.19 게시</p>
+      </li>
+      <li class="entry" id="trending-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://www.theverge.com/tech/1038227/apple-ai-agent-engineer-job-listing" target="_blank" rel="noopener">Apple is building an AI agent</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 19">19<small aria-hidden="true">점</small></span></div>
+        
+        <p class="e-meta"><span class="dom">theverge.com</span><span class="sep" aria-hidden="true"> · </span>댓글 11<span class="sep" aria-hidden="true"> · </span>11.20 게시</p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="papers" aria-labelledby="papers-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="papers-h">논문</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 arXiv · 새로 나온 연구</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="papers-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.26624v1" target="_blank" rel="noopener">PlayCraft: Designing Engaging Games from Agent Play Experience</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.19">11.19<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Recent AI agents can generate playable games, but these games are not necessarily engaging. Mastery is a key source of engagement, yet designing for it requires extensive human play and tuning. We propose PlayCraft, an automated framework that uses a…</p>
+        <p class="e-meta"><span class="authors">Weihao Cheng</span></p>
+      </li>
+      <li class="entry" id="papers-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.26503v1" target="_blank" rel="noopener">JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.19">11.19<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Power electronics is central to the energy transition, but developing new hardware still relies on human-led design, fabrication, testing, and iteration. We present JARVIS, an embodied AI agent that autonomously closes this loop for circuit boards. JARVIS…</p>
+        <p class="e-meta"><span class="authors">Shibo Zhou, Tianqi Hong, Zheng Yan</span></p>
+      </li>
+      <li class="entry" id="papers-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.26335v1" target="_blank" rel="noopener">ClosureBench: A Benchmark for Reasoning under Closure Assumptions</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.19">11.19<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents built on large language models (LLMs) often answer questions from incomplete records. Missing information might be interpreted as unknown or false, depending on the completeness of the source. Current evaluations fail to distinguish these two…</p>
+        <p class="e-meta"><span class="authors">Francesco Belardinelli, Flavio Corradini, Matteo Leonesi</span></p>
+      </li>
+      <li class="entry" id="papers-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.26296v1" target="_blank" rel="noopener">SKILL.PNG: Learning Agent Skills in Pixel Space</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.19">11.19<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents are commonly specialized for new tasks and domains using skills, i.e. natural language instructions placed in their context. However, the discrete nature of textual skills prevents continuous optimization. Gradient-based approaches such as…</p>
+        <p class="e-meta"><span class="authors">Maximilian Seeth, Chengzhi Martin Hu, Marie Kempkes</span></p>
+      </li>
+      <li class="entry" id="papers-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.26248v1" target="_blank" rel="noopener">TwinLab-Bench: Evaluating AI Scientists in Agentic Twins of Real Labs</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.19">11.19<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents are increasingly expected to act as AI scientists, which requires three increasingly open abilities: carrying out a given computational workflow correctly, choosing the next measurements from a given design space, and designing their own…</p>
+        <p class="e-meta"><span class="authors">Yang Wan, Linchao Zhu</span></p>
+      </li>
+      <li class="entry" id="papers-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.26003v1" target="_blank" rel="noopener">AI agents can redesign engineering parts with more than a thousand CAD parameters and nonlinear simulations</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.19">11.19<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Simulation-driven design of real engineering components has to meet three conditions at once. It runs on few solves, since a nonlinear finite-element simulation of a 3D part takes hours; its design space has many values, the hundreds to thousands of values of…</p>
+        <p class="e-meta"><span class="authors">Alexandra Starostina, Alexander Hermann, Mahish Guru</span></p>
+      </li>
+      <li class="entry" id="papers-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.25985v1" target="_blank" rel="noopener">Law at the Speed of AI: Critical Legal Infrastructure for the Machine Age: Autonomy Under Law Architecture (AULA)</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.19">11.19<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">The global deployment of autonomous AI agents within and across organisations exceeds the governance infrastructure available to constrain it. Agent communication and authentication protocols, principally the Model Context Protocol and the Agent2Agent…</p>
+        <p class="e-meta"><span class="authors">Natasha E Blycha, James Myint, Chen Feng</span></p>
+      </li>
+      <li class="entry" id="papers-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2611.25599v1" target="_blank" rel="noopener">Tether: Verified Stateful Policy Engine for System-Level Monitoring of Agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 11.19">11.19<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Autonomous AI agents are increasingly deployed for long-running tasks that execute arbitrary shell commands or programs. However, these actions can result in unauthorized network requests or persistent, malicious changes to the user&#x27;s file system, processes…</p>
+        <p class="e-meta"><span class="authors">Meghana Aparna Sistla, Alaia Solko-Breslin, Somesh Jha</span></p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="tools" aria-labelledby="tools-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="tools-h">오픈소스</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 GitHub · 움직이는 프로젝트</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="tools-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/01NGVI-QINGYI/ARIA-X" target="_blank" rel="noopener"><span class="owner">01NGVI-QINGYI/</span>ARIA-X</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 69">69<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Local-first state-space reasoning engine for security research. Fuses ARTEX, Cairn &amp; PentAGI. Python, zero dependencies.</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/ironsparrows/swift-language-models" target="_blank" rel="noopener"><span class="owner">ironsparrows/</span>swift-language-models</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 24">24<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">A unified Swift API for Apple’s Foundation Models-style experience across cloud and local LLM providers. Bring OpenRouter, Ollama, Claude, GPT, Gemini and more into a consistent LanguageModelSession interface, with tool calling, guided generation, streaming, reasoning and typed model catalogs.…</p>
+        <p class="e-meta">Swift</p>
+      </li>
+      <li class="entry" id="tools-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/swagshaw/verispoof" target="_blank" rel="noopener"><span class="owner">swagshaw/</span>verispoof</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 17">17<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">VeriSpoof: one audio LLM for speech deepfake detection, source verification and grounded reasoning</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/humanoiseLABS/plus62" target="_blank" rel="noopener"><span class="owner">humanoiseLABS/</span>plus62</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 17">17<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">+62 Mode &amp; Anti-Yapping Layer for Coding Agents. Langsung to-the-point ke baris bug, zero basa-basi korporat, dan anti-reasoning dump. (Claude Code, Antigravity, OpenCode, Qoder, Codex, Hermes, Cursor)</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+      <li class="entry" id="tools-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/LENS-Lab-AI/Awesome-Frontier-Model-Robotics" target="_blank" rel="noopener"><span class="owner">LENS-Lab-AI/</span>Awesome-Frontier-Model-Robotics</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 17">17<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Curated evaluations of frontier language and multimodal models in robotics: control, reasoning, coding agents, safety, and benchmarks.</p>
+        
+      </li>
+      <li class="entry" id="tools-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/fujc683/qwen4-max-api" target="_blank" rel="noopener"><span class="owner">fujc683/</span>qwen4-max-api</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 14">14<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Qwen4 Max API: chat completions, streaming defaults and reasoning tokens.</p>
+        
+      </li>
+      <li class="entry" id="tools-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/haris525/local-multimodal-rag" target="_blank" rel="noopener"><span class="owner">haris525/</span>local-multimodal-rag</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 14">14<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Cited answers from your own documents (PDF, Excel, CSV, text, images) with local models on one GPU</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/InternLM/Sage-SciPerception" target="_blank" rel="noopener"><span class="owner">InternLM/</span>Sage-SciPerception</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 14">14<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Scientific perception for language models: connect crystals, spectra, biological sequences and biosignals through trained projectors.</p>
+        <p class="e-meta">JavaScript</p>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-11-20.html"><span class="pg-k">이전 호</span><span class="pg-d">2026년 11월 20일 · 제54호</span></a><a class="pg pg-next" rel="next" href="../issues/2026-11-22.html"><span class="pg-k">다음 호</span><span class="pg-d">2026년 11월 22일 · 제56호</span></a></nav>
+</main>
 
-  <footer class="site-foot">
-    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
-    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
-  </footer>
-</div>
-
-<script>
-(function(){
-  var b=document.body; b.classList.add('has-tb');
-  // 다크모드
-  var dt=document.getElementById('darkToggle');
-  var saved=localStorage.getItem('aibrief-theme');
-  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-  dt.addEventListener('click',function(){
-    var dark=dt.textContent.indexOf('라이트')===-1;
-    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
-  });
-  // 검색 (호 내 하이라이팅 + 필터)
-  var s=document.getElementById('siteSearch');
-  s.addEventListener('input',function(){
-    var q=s.value.trim().toLowerCase();
-    var cards=document.querySelectorAll('.card,.row');
-    cards.forEach(function(c){
-      var t=c.textContent.toLowerCase();
-      var hit=!q||t.indexOf(q)>-1;
-      c.style.display=hit?'':'none';
-      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
-      if(q&&hit){var tt=c.innerHTML;
-        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
-    });
-    document.querySelectorAll('.block').forEach(function(bl){
-      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
-      bl.style.display=(q&&!any)?'none':'';
-    });
-  });
-  // Google 번역 위젯 (키 불필요)
-  var g=document.createElement('script');
-  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
-  window.__aibT=function(){
-    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
-    var sel=document.querySelector('#gt-mount .goog-te-combo');
-    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
-  };
-  document.body.appendChild(g);
-})();
-</script>
-
+<footer class="colophon">
+  <div class="colophon-in">
+    <p class="wordmark-sm">The AI Brief</p>
+    <p>HackerNews · arXiv · GitHub 공개 API에서 키 없이 모아 매일 아침(KST 07시대) 자동 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
+    
+    <p class="colophon-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드</a></p>
+  </div>
+</footer>
 </body>
 </html>

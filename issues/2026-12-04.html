@@ -3,238 +3,197 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>The AI Brief — 2026년 12월 04일</title>
-<link rel="stylesheet" href="../assets/style.css" />
-
-<style>
-.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
-  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
-  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
-.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
-  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
-.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
-  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
-.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
-body.has-tb{padding-top:52px;}
-mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
-#goog-gt-tt,#goog-te-banner{display:none!important;}
-.goog-te-gadget{font-size:0!important;}
-.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
-  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
-</style>
-
+<title>12월 4일 금요일 · 제67호 — The AI Brief</title>
+<meta name="description" content="2026년 12월 4일 AI 브리프 — 트렌딩 3 · 논문 8 · 오픈소스 8" />
+<meta name="theme-color" content="#f2c12e" />
+<meta property="og:title" content="12월 4일 금요일 · 제67호 — The AI Brief" />
+<meta property="og:description" content="2026년 12월 4일 AI 브리프 — 트렌딩 3 · 논문 8 · 오픈소스 8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2c12e'/%3E%3Cpath d='M7 25h18v2H7z' fill='%2317150f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='15' fill='%2317150f'%3EAI%3C/text%3E%3C/svg%3E" />
+<script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../assets/style.css?v=2" />
+<script src="../assets/site.js?v=2" defer></script>
 </head>
 <body>
+<a class="skip" href="#contents">본문으로 건너뛰기</a>
 
-<div class="tb-fixed">
-  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
-  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
-  <div id="gt-mount"></div>
-</div>
-
-<div class="wrap">
-  <header class="masthead">
-    <div class="brand">The AI Brief</div>
-    <div class="issue-date">2026년 12월 04일</div>
-    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
-    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
-  </header>
-
+<header class="cover">
+  <div class="cover-in">
   
-    <section class="block tldr">
-      <header class="block-head">
-        <h2>한눈에 요약</h2>
-        <span class="block-sub">TL;DR</span>
-      </header>
-      <div class="block-body">
-        <p class="tldr-count">트렌딩 <b>3</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
-        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
-        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> I quit big tech to build with AI</li><li><span class="tldr-tag">논문 픽</span> Agentic Geometric Perception</li><li><span class="tldr-tag">프로젝트 픽</span> wrong-nebula/forma</li></ul>
-      </div>
-    </section>
+  <div class="cover-top">
+    <a class="wordmark" href="../index.html">The AI Brief</a>
+    <nav class="topnav" aria-label="사이트">
+      <a href="../index.html">최신 호</a>
+      <a href="../archive.html">지난 호</a>
+    </nav>
+  </div>
+  <div class="cover-body">
+    <div class="cover-date">
+      <h1><span class="cd-md">12월 4일</span> <span class="cd-wd">금요일</span></h1>
+      <p class="cover-vol"><span class="tnum">2026</span>년 · 제<span class="tnum">67</span>호 · 지난 호</p>
+      <p class="cover-tag">매일 아침, AI 업계의 흐름을 한눈에</p>
+    </div>
+    <div class="cover-side">
+      <ol class="cover-lines" aria-label="표지 기사"><li><span class="cl-sec">트렌딩</span><a href="#trending-1">I quit big tech to build with AI</a></li><li><span class="cl-sec">논문</span><a href="#papers-1">Agentic Geometric Perception</a></li><li><span class="cl-sec">오픈소스</span><a href="#tools-1">wrong-nebula/forma</a></li></ol>
+      <ul class="jumps" aria-label="섹션 바로가기"><li><a href="#trending"><span>트렌딩</span><b class="tnum">3</b></a></li><li><a href="#papers"><span>논문</span><b class="tnum">8</b></a></li><li><a href="#tools"><span>오픈소스</span><b class="tnum">8</b></a></li></ul>
+      <p class="cover-topics">살펴본 주제 · AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+    </div>
+  </div>
   
-    <section class="block" data-section="trending">
-      <header class="block-head">
-        <h2>트렌딩</h2>
-        <span class="block-sub">지금 주목받는 AI 이야기</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://drawsolve.com/blog/building-with-ai" target="_blank" rel="noopener">I quit big tech to build with AI</a>
-      <p class="item-desc">빅테크 기업을 떠나 AI 개발에 뛰어든 사례로, AI 기술의 잠재력이 숙련된 개발자들을 창업 생태계로 이끌고 있음을 보여줍니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 617 · 💬 297</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener">MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</a>
-      <p class="item-desc">MiniMax-M4는 오픈 웨이트 네이티브 멀티모달 MoE 모델로, 다양한 모달리티를 단일 모델로 처리해 효율적 확장이 가능합니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 510 · 💬 170</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://pumpup.com" target="_blank" rel="noopener">Show HN: Pump Up – Build agentic workflows to grow your startup</a>
-      <p class="item-desc">Pump Up은 스타트업 성장을 위한 에이전트형 워크플로우 구축 도구로, 자동화된 작업 오케스트레이션을 지원합니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 19 · 💬 19</span><span class="src">HackerNews</span></div>
-    </article></div></div>
-    </section>
+    <div class="tools" role="search">
+      <label class="search">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="sr-only">검색</span>
+        <input id="siteSearch" type="search" placeholder="이 호에서 찾기 (제목·요약)" autocomplete="off" enterkeyhint="search" />
+      </label>
+      <button class="tool-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tb-label">어둡게</span></button>
+      <div id="gt-mount" class="gt"></div>
+    </div>
+    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+  </div>
+</header>
+<main id="contents" class="page">
+  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 차례로 돌아갑니다.</p>
   
-    <section class="block" data-section="papers">
-      <header class="block-head">
-        <h2>논문</h2>
-        <span class="block-sub">새로 나온 연구</span>
-      </header>
-      <div class="block-body"><div class="rows">
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.06322v1" target="_blank" rel="noopener">Agentic Geometric Perception</a>
-        <p class="item-desc">AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of 3D structure and motio</p>
-        <div class="card-foot"><span class="byline">Seokju Cho, Chan Hee Song, Abhishek Badki</span><span class="date">2026-12-03</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.06139v1" target="_blank" rel="noopener">Deviant Machines 2.0: Merton&#x27;s Adaptations from Conformity to Rebellion in AI Agents</a>
-        <p class="item-desc">Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton&#x27;s theory of social structure and anomie to the </p>
-        <div class="card-foot"><span class="byline">Frederic Lemieux, Shadi Abouzeid</span><span class="date">2026-12-03</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.06014v1" target="_blank" rel="noopener">Cheap Date? Measuring The Cost of Agentic AI Romance Scam</a>
-        <p class="item-desc">AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human labour in scam centres</p>
-        <div class="card-foot"><span class="byline">John Francis, Jonathan Bright, John D Gallacher</span><span class="date">2026-12-03</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.05848v1" target="_blank" rel="noopener">Large Language Models for Computational Social Science</a>
-        <p class="item-desc">Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate hypotheses, and evaluators that</p>
-        <div class="card-foot"><span class="byline">Fengli Xu, Chenyang Shao, Lin Chen</span><span class="date">2026-12-03</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.05774v1" target="_blank" rel="noopener">A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems</a>
-        <p class="item-desc">Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or &quot;the business&quot;, accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted, Informed) workbook for pr</p>
-        <div class="card-foot"><span class="byline">Hernan Huwyler</span><span class="date">2026-12-03</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.05675v1" target="_blank" rel="noopener">Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</a>
-        <p class="item-desc">Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These demonstrations leave a basi</p>
-        <div class="card-foot"><span class="byline">Tong Zheng, Yanshuo Chen, Xidong Wu</span><span class="date">2026-12-03</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.05644v1" target="_blank" rel="noopener">The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale</a>
-        <p class="item-desc">We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned from data. This revolution is made possible by the mathematical reasoning powers of AI at scale. Computer vision is the best known example of an area where interp</p>
-        <div class="card-foot"><span class="byline">Diego Marcondes, Ulisses Braga-Neto</span><span class="date">2026-12-03</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.05556v1" target="_blank" rel="noopener">DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance</a>
-        <p class="item-desc">Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an interpreter runs, at the cos</p>
-        <div class="card-foot"><span class="byline">Nils Lukas, Tameem Bakr</span><span class="date">2026-12-03</span><span class="src">ArXiv</span></div>
-      </div>
-    </article></div></div>
-    </section>
-  
-    <section class="block" data-section="tools">
-      <header class="block-head">
-        <h2>오픈소스</h2>
-        <span class="block-sub">움직이는 프로젝트</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener">wrong-nebula/forma</a>
-      <p class="item-desc">A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</p>
-      <div class="card-foot"><span class="badges">★ 6.5k · Rust</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/boringmarketer/boring-marketing-skills" target="_blank" rel="noopener">boringmarketer/boring-marketing-skills</a>
-      <p class="item-desc">32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.</p>
-      <div class="card-foot"><span class="badges">★ 966 · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/Tencent/WePocketModel" target="_blank" rel="noopener">Tencent/WePocketModel</a>
-      <p class="item-desc">A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.</p>
-      <div class="card-foot"><span class="badges">★ 815 · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/berkantay/gpucanvas" target="_blank" rel="noopener">berkantay/gpucanvas</a>
-      <p class="item-desc">Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point at them.</p>
-      <div class="card-foot"><span class="badges">★ 577 · TypeScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/fendouai/ViralForge" target="_blank" rel="noopener">fendouai/ViralForge</a>
-      <p class="item-desc">Agent-native viral video studio: deconstruct scripts, replicate structures, export editable projects and costed variants. Website: https://wearai.net/ai-video-generator</p>
-      <div class="card-foot"><span class="badges">★ 571 · TypeScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/op7418/guizang-game-skill" target="_blank" rel="noopener">op7418/guizang-game-skill</a>
-      <p class="item-desc">歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.</p>
-      <div class="card-foot"><span class="badges">★ 551 · JavaScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/lumtekvn/lumreels" target="_blank" rel="noopener">lumtekvn/lumreels</a>
-      <p class="item-desc">Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.</p>
-      <div class="card-foot"><span class="badges">★ 508 · JavaScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/mbzuai-oryx/LoopedWSP" target="_blank" rel="noopener">mbzuai-oryx/LoopedWSP</a>
-      <p class="item-desc">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</p>
-      <div class="card-foot"><span class="badges">★ 148 · Python</span><span class="src">GitHub</span></div>
-    </article></div></div>
-    </section>
+  <section class="sec" id="trending" aria-labelledby="trending-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="trending-h">트렌딩</h2>
+      <p class="sec-count"><span class="tnum">3</span>건</p>
+      <p class="sec-sub">출처 HackerNews · 지금 주목받는 AI 이야기</p>
+      <p class="sec-note">모든 글에 한국어 한 줄 요약을 붙였습니다.</p>
+    </header>
+    <ol class="entries">
+      <li class="entry" id="trending-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://drawsolve.com/blog/building-with-ai" target="_blank" rel="noopener">I quit big tech to build with AI</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 617">617<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">빅테크 기업을 떠나 AI 개발에 뛰어든 사례로, AI 기술의 잠재력이 숙련된 개발자들을 창업 생태계로 이끌고 있음을 보여줍니다.</p>
+        <p class="e-meta"><span class="dom">drawsolve.com</span><span class="sep" aria-hidden="true"> · </span>댓글 297<span class="sep" aria-hidden="true"> · </span>12.04 게시</p>
+      </li>
+      <li class="entry" id="trending-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/MiniMax-AI/MiniMax-M4" target="_blank" rel="noopener">MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 510">510<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">MiniMax-M4는 오픈 웨이트 네이티브 멀티모달 MoE 모델로, 다양한 모달리티를 단일 모델로 처리해 효율적 확장이 가능합니다.</p>
+        <p class="e-meta"><span class="dom">github.com</span><span class="sep" aria-hidden="true"> · </span>댓글 170<span class="sep" aria-hidden="true"> · </span>12.03 게시</p>
+      </li>
+      <li class="entry" id="trending-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://pumpup.com" target="_blank" rel="noopener">Show HN: Pump Up – Build agentic workflows to grow your startup</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 19">19<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">Pump Up은 스타트업 성장을 위한 에이전트형 워크플로우 구축 도구로, 자동화된 작업 오케스트레이션을 지원합니다.</p>
+        <p class="e-meta"><span class="dom">pumpup.com</span><span class="sep" aria-hidden="true"> · </span>댓글 19<span class="sep" aria-hidden="true"> · </span>12.02 게시</p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="papers" aria-labelledby="papers-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="papers-h">논문</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 arXiv · 새로 나온 연구</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="papers-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.06322v1" target="_blank" rel="noopener">Agentic Geometric Perception</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.03">12.03<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents enable a new paradigm of problem solving in which they dynamically compose tools, inspect intermediate results, and adapt their strategies rather than following a fixed procedure. We explore this capability in geometric perception, the recovery of…</p>
+        <p class="e-meta"><span class="authors">Seokju Cho, Chan Hee Song, Abhishek Badki</span></p>
+      </li>
+      <li class="entry" id="papers-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.06139v1" target="_blank" rel="noopener">Deviant Machines 2.0: Merton&#x27;s Adaptations from Conformity to Rebellion in AI Agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.03">12.03<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Criminology has studied artificial intelligence mostly as a tool human offenders use to commit crimes. This article treats AI agents as actors whose departures from rules can be studied as deviance. While it extends Robert K. Merton&#x27;s theory of social…</p>
+        <p class="e-meta"><span class="authors">Frederic Lemieux, Shadi Abouzeid</span></p>
+      </li>
+      <li class="entry" id="papers-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.06014v1" target="_blank" rel="noopener">Cheap Date? Measuring The Cost of Agentic AI Romance Scam</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.03">12.03<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents are increasingly capable of executing sophisticated social engineering attacks. But given the costs of running these frontier AI models, are AI agents truly a more realistic alternative for criminals seeking to run a romance scam compared to human…</p>
+        <p class="e-meta"><span class="authors">John Francis, Jonathan Bright, John D Gallacher</span></p>
+      </li>
+      <li class="entry" id="papers-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.05848v1" target="_blank" rel="noopener">Large Language Models for Computational Social Science</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.03">12.03<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Large language models (LLMs) are transforming computational social science. This review examines how LLMs now serve four distinct research roles: subjects that simulate human behaviour, assistants that automate analysis, collaborators that generate…</p>
+        <p class="e-meta"><span class="authors">Fengli Xu, Chenyang Shao, Lin Chen</span></p>
+      </li>
+      <li class="entry" id="papers-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.05774v1" target="_blank" rel="noopener">A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.03">12.03<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Before an AI agent acts, name the person who can stop it. If the answer is a committee, shared inbox, or &quot;the business&quot;, accountability is not clearly assigned. This paper presents a traceable, machine-checkable RACI (Responsible, Accountable, Consulted…</p>
+        <p class="e-meta"><span class="authors">Hernan Huwyler</span></p>
+      </li>
+      <li class="entry" id="papers-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.05675v1" target="_blank" rel="noopener">Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.03">12.03<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Over the past week, frontier AI labs and independent researchers have reported a series of results suggesting that general-purpose AI agents can draw on knowledge of proteins to perform tasks ranging from sequence understanding to protein design. These…</p>
+        <p class="e-meta"><span class="authors">Tong Zheng, Yanshuo Chen, Xidong Wu</span></p>
+      </li>
+      <li class="entry" id="papers-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.05644v1" target="_blank" rel="noopener">The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.03">12.03<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">We are entering a post-learning era where algorithms will again be reasoned mathematically rather than simply learned from data. This revolution is made possible by the mathematical reasoning powers of AI at scale. Computer vision is the best known example of…</p>
+        <p class="e-meta"><span class="authors">Diego Marcondes, Ulisses Braga-Neto</span></p>
+      </li>
+      <li class="entry" id="papers-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.05556v1" target="_blank" rel="noopener">DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.03">12.03<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Prompt injection can turn AI agents against their users through instructions hidden in untrusted data. Methods for secure-by-design agentic control therefore adopt a pattern where a planner agent is isolated from untrusted data and writes code that an…</p>
+        <p class="e-meta"><span class="authors">Nils Lukas, Tameem Bakr</span></p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="tools" aria-labelledby="tools-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="tools-h">오픈소스</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 GitHub · 움직이는 프로젝트</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="tools-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/wrong-nebula/forma" target="_blank" rel="noopener"><span class="owner">wrong-nebula/</span>forma</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 6.5k">6.5k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server</p>
+        <p class="e-meta">Rust</p>
+      </li>
+      <li class="entry" id="tools-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/boringmarketer/boring-marketing-skills" target="_blank" rel="noopener"><span class="owner">boringmarketer/</span>boring-marketing-skills</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 966">966<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">32 free marketing skills for your AI agent: research, positioning, copy, pages, SEO, AI search, ads, email and content, plus a deep local-business pack. MIT.</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/Tencent/WePocketModel" target="_blank" rel="noopener"><span class="owner">Tencent/</span>WePocketModel</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 815">815<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">A compact, unified multimodal model family with a single shared vision–language backbone, built for on-device and in-app intelligence.</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/berkantay/gpucanvas" target="_blank" rel="noopener"><span class="owner">berkantay/</span>gpucanvas</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 577">577<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Put thousands of live DOM nodes on an infinite canvas: the GPU draws them, an editor selects, moves and resizes them, shaders and transitions run on them, and an AI agent can read them and point at them.</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+      <li class="entry" id="tools-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/fendouai/ViralForge" target="_blank" rel="noopener"><span class="owner">fendouai/</span>ViralForge</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 571">571<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Agent-native viral video studio: deconstruct scripts, replicate structures, export editable projects and costed variants. Website: https://wearai.net/ai-video-generator</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+      <li class="entry" id="tools-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/op7418/guizang-game-skill" target="_blank" rel="noopener"><span class="owner">op7418/</span>guizang-game-skill</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 551">551<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">歸藏 Game Skill：让 AI 从零做出能在浏览器里玩的 3D 动作游戏，附可玩演示《雾锁山门》。Agent skill for Claude Code / Codex that builds a playable browser 3D action game with AI-generated assets (three.js, single-HTML). Playable demo included.</p>
+        <p class="e-meta">JavaScript</p>
+      </li>
+      <li class="entry" id="tools-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/lumtekvn/lumreels" target="_blank" rel="noopener"><span class="owner">lumtekvn/</span>lumreels</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 508">508<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.</p>
+        <p class="e-meta">JavaScript</p>
+      </li>
+      <li class="entry" id="tools-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/mbzuai-oryx/LoopedWSP" target="_blank" rel="noopener"><span class="owner">mbzuai-oryx/</span>LoopedWSP</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 148">148<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</p>
+        <p class="e-meta">Python</p>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-12-03.html"><span class="pg-k">이전 호</span><span class="pg-d">2026년 12월 3일 · 제66호</span></a><a class="pg pg-next" rel="next" href="../issues/2026-12-05.html"><span class="pg-k">다음 호</span><span class="pg-d">2026년 12월 5일 · 제68호</span></a></nav>
+</main>
 
-  <footer class="site-foot">
-    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
-    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
-  </footer>
-</div>
-
-<script>
-(function(){
-  var b=document.body; b.classList.add('has-tb');
-  // 다크모드
-  var dt=document.getElementById('darkToggle');
-  var saved=localStorage.getItem('aibrief-theme');
-  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-  dt.addEventListener('click',function(){
-    var dark=dt.textContent.indexOf('라이트')===-1;
-    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
-  });
-  // 검색 (호 내 하이라이팅 + 필터)
-  var s=document.getElementById('siteSearch');
-  s.addEventListener('input',function(){
-    var q=s.value.trim().toLowerCase();
-    var cards=document.querySelectorAll('.card,.row');
-    cards.forEach(function(c){
-      var t=c.textContent.toLowerCase();
-      var hit=!q||t.indexOf(q)>-1;
-      c.style.display=hit?'':'none';
-      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
-      if(q&&hit){var tt=c.innerHTML;
-        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
-    });
-    document.querySelectorAll('.block').forEach(function(bl){
-      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
-      bl.style.display=(q&&!any)?'none':'';
-    });
-  });
-  // Google 번역 위젯 (키 불필요)
-  var g=document.createElement('script');
-  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
-  window.__aibT=function(){
-    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
-    var sel=document.querySelector('#gt-mount .goog-te-combo');
-    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
-  };
-  document.body.appendChild(g);
-})();
-</script>
-
+<footer class="colophon">
+  <div class="colophon-in">
+    <p class="wordmark-sm">The AI Brief</p>
+    <p>HackerNews · arXiv · GitHub 공개 API에서 키 없이 모아 매일 아침(KST 07시대) 자동 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
+    
+    <p class="colophon-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드</a></p>
+  </div>
+</footer>
 </body>
 </html>

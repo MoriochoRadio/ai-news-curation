@@ -3,243 +3,202 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>The AI Brief — 2026년 10월 17일</title>
-<link rel="stylesheet" href="../assets/style.css" />
-
-<style>
-.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
-  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
-  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
-.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
-  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
-.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
-  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
-.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
-body.has-tb{padding-top:52px;}
-mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
-#goog-gt-tt,#goog-te-banner{display:none!important;}
-.goog-te-gadget{font-size:0!important;}
-.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
-  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
-</style>
-
+<title>10월 17일 토요일 · 제20호 — The AI Brief</title>
+<meta name="description" content="2026년 10월 17일 AI 브리프 — 트렌딩 4 · 논문 8 · 오픈소스 8" />
+<meta name="theme-color" content="#f2c12e" />
+<meta property="og:title" content="10월 17일 토요일 · 제20호 — The AI Brief" />
+<meta property="og:description" content="2026년 10월 17일 AI 브리프 — 트렌딩 4 · 논문 8 · 오픈소스 8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2c12e'/%3E%3Cpath d='M7 25h18v2H7z' fill='%2317150f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='15' fill='%2317150f'%3EAI%3C/text%3E%3C/svg%3E" />
+<script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../assets/style.css?v=2" />
+<script src="../assets/site.js?v=2" defer></script>
 </head>
 <body>
+<a class="skip" href="#contents">본문으로 건너뛰기</a>
 
-<div class="tb-fixed">
-  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
-  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
-  <div id="gt-mount"></div>
-</div>
-
-<div class="wrap">
-  <header class="masthead">
-    <div class="brand">The AI Brief</div>
-    <div class="issue-date">2026년 10월 17일</div>
-    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
-    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
-  </header>
-
+<header class="cover">
+  <div class="cover-in">
   
-    <section class="block tldr">
-      <header class="block-head">
-        <h2>한눈에 요약</h2>
-        <span class="block-sub">TL;DR</span>
-      </header>
-      <div class="block-body">
-        <p class="tldr-count">트렌딩 <b>4</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
-        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
-        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> Show HN: rStation – A shared research lab for your AI agents</li><li><span class="tldr-tag">논문 픽</span> A team of Gemini 4 Argon agents beats Minecraft</li><li><span class="tldr-tag">프로젝트 픽</span> zai-org/ZCode</li></ul>
-      </div>
-    </section>
+  <div class="cover-top">
+    <a class="wordmark" href="../index.html">The AI Brief</a>
+    <nav class="topnav" aria-label="사이트">
+      <a href="../index.html">최신 호</a>
+      <a href="../archive.html">지난 호</a>
+    </nav>
+  </div>
+  <div class="cover-body">
+    <div class="cover-date">
+      <h1><span class="cd-md">10월 17일</span> <span class="cd-wd">토요일</span></h1>
+      <p class="cover-vol"><span class="tnum">2026</span>년 · 제<span class="tnum">20</span>호 · 지난 호</p>
+      <p class="cover-tag">매일 아침, AI 업계의 흐름을 한눈에</p>
+    </div>
+    <div class="cover-side">
+      <ol class="cover-lines" aria-label="표지 기사"><li><span class="cl-sec">트렌딩</span><a href="#trending-1">Show HN: rStation – A shared research lab for your AI agents</a></li><li><span class="cl-sec">논문</span><a href="#papers-1">A team of Gemini 4 Argon agents beats Minecraft</a></li><li><span class="cl-sec">오픈소스</span><a href="#tools-1">zai-org/ZCode</a></li></ol>
+      <ul class="jumps" aria-label="섹션 바로가기"><li><a href="#trending"><span>트렌딩</span><b class="tnum">4</b></a></li><li><a href="#papers"><span>논문</span><b class="tnum">8</b></a></li><li><a href="#tools"><span>오픈소스</span><b class="tnum">8</b></a></li></ul>
+      <p class="cover-topics">살펴본 주제 · AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+    </div>
+  </div>
   
-    <section class="block" data-section="trending">
-      <header class="block-head">
-        <h2>트렌딩</h2>
-        <span class="block-sub">지금 주목받는 AI 이야기</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://rstation.ai/" target="_blank" rel="noopener">Show HN: rStation – A shared research lab for your AI agents</a>
-      <p class="item-desc">rStation은 AI 에이전트가 함께 연구할 수 있는 공유 실험실로, 혁신 속도를 높인다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 50 · 💬 19</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/awslabs/aidlc-workflows" target="_blank" rel="noopener">Aidlc: Adaptive workflow steering rules for AI coding agents</a>
-      <p class="item-desc">Aidlc는 AI 코딩 에이전트의 워크플로를 상황에 맞게 조정하는 규칙 집합으로, 코드 품질을 일정하게 유지한다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 27 · 💬 22</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://www.theguardian.com/technology/2026/oct/13/ai-companies-rushed-workers-fallout" target="_blank" rel="noopener">Companies rushed in on AI. Now some are pulling back</a>
-      <p class="item-desc">많은 기업이 AI에 앞다투어 투자했으나, 최근 일부는 성과 불확실성 때문에 투자를 축소하고 있다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 26 · 💬 3</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://stoke.money" target="_blank" rel="noopener">Show HN: Stoke Money – Personal finance app built around a cash flow forecast</a>
-      <p class="item-desc">Stoke Money는 현금 흐름 예측을 핵심으로 하는 개인 재무 앱으로, 사용자가 지출 계획을 세우기 쉽게 돕는다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 21 · 💬 17</span><span class="src">HackerNews</span></div>
-    </article></div></div>
-    </section>
+    <div class="tools" role="search">
+      <label class="search">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="sr-only">검색</span>
+        <input id="siteSearch" type="search" placeholder="이 호에서 찾기 (제목·요약)" autocomplete="off" enterkeyhint="search" />
+      </label>
+      <button class="tool-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tb-label">어둡게</span></button>
+      <div id="gt-mount" class="gt"></div>
+    </div>
+    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+  </div>
+</header>
+<main id="contents" class="page">
+  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 차례로 돌아갑니다.</p>
   
-    <section class="block" data-section="papers">
-      <header class="block-head">
-        <h2>논문</h2>
-        <span class="block-sub">새로 나온 연구</span>
-      </header>
-      <div class="block-body"><div class="rows">
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.22319v1" target="_blank" rel="noopener">A team of Gemini 4 Argon agents beats Minecraft</a>
-        <p class="item-desc">We placed four Gemini 4 Argon agents in a sandboxed Minecraft survival world and gave them one goal: defeat the Ender Dragon. Each agent controlled a player via an open-source library called Mineflayer and coordinated with its teammates through in-game chat and shared memory. No </p>
-        <div class="card-foot"><span class="byline">Maxence Faldor, Satinder Singh, Roberta Raileanu</span><span class="date">2026-10-15</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.22243v1" target="_blank" rel="noopener">Shortcut Sensitivity in Agent-Safety Evaluations</a>
-        <p class="item-desc">AI agents take actions through tools. Some actions are sensitive, so guards that supervise them must themselves be evaluated reliably. Yet the data used to evaluate a guard can include cues that make labels predictable without measuring the intended safety construct, and those cu</p>
-        <div class="card-foot"><span class="byline">Hasan Demirkiran, Jens Ernstberger</span><span class="date">2026-10-15</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.22061v1" target="_blank" rel="noopener">FAOPs: Normal Forms and an Algebra for AI Agent Workflows</a>
-        <p class="item-desc">Organizations increasingly encode operational procedures as multi-step agent skills, here called Agent Operating Procedures (AOPs), that must be traceable, auditable, reproducible, access-controlled, and bounded in time and cost, requirements that regulated sectors make mandatory</p>
-        <div class="card-foot"><span class="byline">Ali Mohammadi Shanghooshabad</span><span class="date">2026-10-15</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.21767v1" target="_blank" rel="noopener">From Research Goals to Scientific Closure: Evaluating Agents Through Evidence-Supported Physics Research</a>
-        <p class="item-desc">Can AI agents organize scientific investigations that lead to well-supported conclusions? To evaluate this capability, we introduce PhysClosureBench, a benchmark of 50 expert-verified, goal-specified research tasks spanning strong-field, attosecond, and neighboring physics areas.</p>
-        <div class="card-foot"><span class="byline">Yijia Mao, Song Dai, Tao Chen</span><span class="date">2026-10-15</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.21538v1" target="_blank" rel="noopener">Agent Status Protocol (ASP): A Lightweight Specification for State Reporting in Multi-Agent Systems</a>
-        <p class="item-desc">The Agent Status Protocol (ASP) defines a lightweight way for heterogeneous AI agents to report their operational state to a status server, and for observers such as dashboards to receive that state as soon as it changes. Agents push small JSON events over HTTP POST; the server e</p>
-        <div class="card-foot"><span class="byline">Diego Gosmar, Deborah A. Dahl, Emmett Coin</span><span class="date">2026-10-15</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.21109v1" target="_blank" rel="noopener">Kolab: Benchmarking Human-Agent Collaboration in Long-Horizon Workflows</a>
-        <p class="item-desc">When humans collaborate with AI agents on long-horizon tasks, what happens to the agents&#x27; contributions? For solving long-horizon tasks, humans place greater importance on ongoing interaction with AI agents (e.g., revising plans) than on an agent&#x27;s ability to complete the task in</p>
-        <div class="card-foot"><span class="byline">Shirley Anugrah Hayati, Patricia Anugrah Setiani, Ruizi Wang</span><span class="date">2026-10-15</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.21074v1" target="_blank" rel="noopener">OmicsBench: a long-horizon multi-turn benchmark of AI agents on research-study-scale bioinformatics</a>
-        <p class="item-desc">Computational biologists increasingly delegate substantial analyses to AI agents in long-horizon, multi-turn sessions, yet most benchmarks of agents&#x27; bioinformatics capabilities pose a single short task with a single-shot prompt. We present OmicsBench, a long-horizon, multi-turn </p>
-        <div class="card-foot"><span class="byline">Gideon Shaked, Siddharth Nagisetty</span><span class="date">2026-10-15</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.21063v1" target="_blank" rel="noopener">Approve What, Exactly? Effect Binding and Trusted Rendering for Agent Step-Up Authorization</a>
-        <p class="item-desc">AI agents now pause for approval before they send money, delete files or email outsiders, and that approval is usually treated as a second factor. We argue it is one only when compromising the agent cannot produce it and when it names exactly what it approves, and we test both co</p>
-        <div class="card-foot"><span class="byline">Sai Varun Kodathala, Prashanth Pollishetty, Jaylen Cargill</span><span class="date">2026-10-15</span><span class="src">ArXiv</span></div>
-      </div>
-    </article></div></div>
-    </section>
-  
-    <section class="block" data-section="tools">
-      <header class="block-head">
-        <h2>오픈소스</h2>
-        <span class="block-sub">움직이는 프로젝트</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://github.com/zai-org/ZCode" target="_blank" rel="noopener">zai-org/ZCode</a>
-      <p class="item-desc">Z.ai&#x27;s coding agent harness. Powerful, intelligent, extensible.</p>
-      <div class="card-foot"><span class="badges">★ 7.9k · TypeScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/Louis-CFM/coucou" target="_blank" rel="noopener">Louis-CFM/coucou</a>
-      <p class="item-desc">A tiny friend in your Mac&#x27;s notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen.</p>
-      <div class="card-foot"><span class="badges">★ 5.4k · Swift</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/kaankiziltug/logo-design-skill" target="_blank" rel="noopener">kaankiziltug/logo-design-skill</a>
-      <p class="item-desc">A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.</p>
-      <div class="card-foot"><span class="badges">★ 3.5k · HTML</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener">QingYunA/answer-me-with-html</a>
-      <p class="item-desc">Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。</p>
-      <div class="card-foot"><span class="badges">★ 3.5k · JavaScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/feder-cr/invisible_playwright_mcp" target="_blank" rel="noopener">feder-cr/invisible_playwright_mcp</a>
-      <p class="item-desc">Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer use.</p>
-      <div class="card-foot"><span class="badges">★ 2.8k · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/nanaism/yomiyasu" target="_blank" rel="noopener">nanaism/yomiyasu</a>
-      <p class="item-desc">AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese</p>
-      <div class="card-foot"><span class="badges">★ 2.1k · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/oil-oil/oil-ui" target="_blank" rel="noopener">oil-oil/oil-ui</a>
-      <p class="item-desc">UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。</p>
-      <div class="card-foot"><span class="badges">★ 1.6k · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/freestylefly/WeChatBridge" target="_blank" rel="noopener">freestylefly/WeChatBridge</a>
-      <p class="item-desc">微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具</p>
-      <div class="card-foot"><span class="badges">★ 1.5k · Swift</span><span class="src">GitHub</span></div>
-    </article></div></div>
-    </section>
+  <section class="sec" id="trending" aria-labelledby="trending-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="trending-h">트렌딩</h2>
+      <p class="sec-count"><span class="tnum">4</span>건</p>
+      <p class="sec-sub">출처 HackerNews · 지금 주목받는 AI 이야기</p>
+      <p class="sec-note">모든 글에 한국어 한 줄 요약을 붙였습니다.</p>
+    </header>
+    <ol class="entries">
+      <li class="entry" id="trending-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://rstation.ai/" target="_blank" rel="noopener">Show HN: rStation – A shared research lab for your AI agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 50">50<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">rStation은 AI 에이전트가 함께 연구할 수 있는 공유 실험실로, 혁신 속도를 높인다.</p>
+        <p class="e-meta"><span class="dom">rstation.ai</span><span class="sep" aria-hidden="true"> · </span>댓글 19<span class="sep" aria-hidden="true"> · </span>10.16 게시</p>
+      </li>
+      <li class="entry" id="trending-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/awslabs/aidlc-workflows" target="_blank" rel="noopener">Aidlc: Adaptive workflow steering rules for AI coding agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 27">27<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">Aidlc는 AI 코딩 에이전트의 워크플로를 상황에 맞게 조정하는 규칙 집합으로, 코드 품질을 일정하게 유지한다.</p>
+        <p class="e-meta"><span class="dom">github.com</span><span class="sep" aria-hidden="true"> · </span>댓글 22<span class="sep" aria-hidden="true"> · </span>10.15 게시</p>
+      </li>
+      <li class="entry" id="trending-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://www.theguardian.com/technology/2026/oct/13/ai-companies-rushed-workers-fallout" target="_blank" rel="noopener">Companies rushed in on AI. Now some are pulling back</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 26">26<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">많은 기업이 AI에 앞다투어 투자했으나, 최근 일부는 성과 불확실성 때문에 투자를 축소하고 있다.</p>
+        <p class="e-meta"><span class="dom">theguardian.com</span><span class="sep" aria-hidden="true"> · </span>댓글 3<span class="sep" aria-hidden="true"> · </span>10.15 게시</p>
+      </li>
+      <li class="entry" id="trending-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://stoke.money" target="_blank" rel="noopener">Show HN: Stoke Money – Personal finance app built around a cash flow forecast</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 21">21<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">Stoke Money는 현금 흐름 예측을 핵심으로 하는 개인 재무 앱으로, 사용자가 지출 계획을 세우기 쉽게 돕는다.</p>
+        <p class="e-meta"><span class="dom">stoke.money</span><span class="sep" aria-hidden="true"> · </span>댓글 17<span class="sep" aria-hidden="true"> · </span>10.16 게시</p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="papers" aria-labelledby="papers-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="papers-h">논문</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 arXiv · 새로 나온 연구</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="papers-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.22319v1" target="_blank" rel="noopener">A team of Gemini 4 Argon agents beats Minecraft</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.15">10.15<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">We placed four Gemini 4 Argon agents in a sandboxed Minecraft survival world and gave them one goal: defeat the Ender Dragon. Each agent controlled a player via an open-source library called Mineflayer and coordinated with its teammates through in-game chat…</p>
+        <p class="e-meta"><span class="authors">Maxence Faldor, Satinder Singh, Roberta Raileanu</span></p>
+      </li>
+      <li class="entry" id="papers-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.22243v1" target="_blank" rel="noopener">Shortcut Sensitivity in Agent-Safety Evaluations</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.15">10.15<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents take actions through tools. Some actions are sensitive, so guards that supervise them must themselves be evaluated reliably. Yet the data used to evaluate a guard can include cues that make labels predictable without measuring the intended safety…</p>
+        <p class="e-meta"><span class="authors">Hasan Demirkiran, Jens Ernstberger</span></p>
+      </li>
+      <li class="entry" id="papers-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.22061v1" target="_blank" rel="noopener">FAOPs: Normal Forms and an Algebra for AI Agent Workflows</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.15">10.15<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Organizations increasingly encode operational procedures as multi-step agent skills, here called Agent Operating Procedures (AOPs), that must be traceable, auditable, reproducible, access-controlled, and bounded in time and cost, requirements that regulated…</p>
+        <p class="e-meta"><span class="authors">Ali Mohammadi Shanghooshabad</span></p>
+      </li>
+      <li class="entry" id="papers-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.21767v1" target="_blank" rel="noopener">From Research Goals to Scientific Closure: Evaluating Agents Through Evidence-Supported Physics Research</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.15">10.15<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Can AI agents organize scientific investigations that lead to well-supported conclusions? To evaluate this capability, we introduce PhysClosureBench, a benchmark of 50 expert-verified, goal-specified research tasks spanning strong-field, attosecond, and…</p>
+        <p class="e-meta"><span class="authors">Yijia Mao, Song Dai, Tao Chen</span></p>
+      </li>
+      <li class="entry" id="papers-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.21538v1" target="_blank" rel="noopener">Agent Status Protocol (ASP): A Lightweight Specification for State Reporting in Multi-Agent Systems</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.15">10.15<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">The Agent Status Protocol (ASP) defines a lightweight way for heterogeneous AI agents to report their operational state to a status server, and for observers such as dashboards to receive that state as soon as it changes. Agents push small JSON events over…</p>
+        <p class="e-meta"><span class="authors">Diego Gosmar, Deborah A. Dahl, Emmett Coin</span></p>
+      </li>
+      <li class="entry" id="papers-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.21109v1" target="_blank" rel="noopener">Kolab: Benchmarking Human-Agent Collaboration in Long-Horizon Workflows</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.15">10.15<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">When humans collaborate with AI agents on long-horizon tasks, what happens to the agents&#x27; contributions? For solving long-horizon tasks, humans place greater importance on ongoing interaction with AI agents (e.g., revising plans) than on an agent&#x27;s ability to…</p>
+        <p class="e-meta"><span class="authors">Shirley Anugrah Hayati, Patricia Anugrah Setiani, Ruizi Wang</span></p>
+      </li>
+      <li class="entry" id="papers-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.21074v1" target="_blank" rel="noopener">OmicsBench: a long-horizon multi-turn benchmark of AI agents on research-study-scale bioinformatics</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.15">10.15<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Computational biologists increasingly delegate substantial analyses to AI agents in long-horizon, multi-turn sessions, yet most benchmarks of agents&#x27; bioinformatics capabilities pose a single short task with a single-shot prompt. We present OmicsBench, a…</p>
+        <p class="e-meta"><span class="authors">Gideon Shaked, Siddharth Nagisetty</span></p>
+      </li>
+      <li class="entry" id="papers-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.21063v1" target="_blank" rel="noopener">Approve What, Exactly? Effect Binding and Trusted Rendering for Agent Step-Up Authorization</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.15">10.15<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents now pause for approval before they send money, delete files or email outsiders, and that approval is usually treated as a second factor. We argue it is one only when compromising the agent cannot produce it and when it names exactly what it…</p>
+        <p class="e-meta"><span class="authors">Sai Varun Kodathala, Prashanth Pollishetty, Jaylen Cargill</span></p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="tools" aria-labelledby="tools-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="tools-h">오픈소스</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 GitHub · 움직이는 프로젝트</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="tools-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/zai-org/ZCode" target="_blank" rel="noopener"><span class="owner">zai-org/</span>ZCode</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 7.9k">7.9k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Z.ai&#x27;s coding agent harness. Powerful, intelligent, extensible.</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+      <li class="entry" id="tools-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/Louis-CFM/coucou" target="_blank" rel="noopener"><span class="owner">Louis-CFM/</span>coucou</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 5.4k">5.4k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">A tiny friend in your Mac&#x27;s notch and on your iPhone that keeps an eye on your AI coding agents: Claude Code, Codex, Cursor, Gemini CLI, Antigravity and more. Approve from the notch or your Lock Screen.</p>
+        <p class="e-meta">Swift</p>
+      </li>
+      <li class="entry" id="tools-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/kaankiziltug/logo-design-skill" target="_blank" rel="noopener"><span class="owner">kaankiziltug/</span>logo-design-skill</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 3.5k">3.5k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">A comprehensive logo-design skill for Claude, Gemini CLI, Codex and other AI agents: principles, process, SVG craft, testing tools and a 1,400+ logo reference library.</p>
+        <p class="e-meta">HTML</p>
+      </li>
+      <li class="entry" id="tools-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener"><span class="owner">QingYunA/</span>answer-me-with-html</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 3.5k">3.5k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。</p>
+        <p class="e-meta">JavaScript</p>
+      </li>
+      <li class="entry" id="tools-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/feder-cr/invisible_playwright_mcp" target="_blank" rel="noopener"><span class="owner">feder-cr/</span>invisible_playwright_mcp</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 2.8k">2.8k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Playwright MCP server undetected by anti-bots and captchas: AI agent browses the web on anti-detect stealth Firefox, Python, undetected browser automation, scraping, computer use.</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/nanaism/yomiyasu" target="_blank" rel="noopener"><span class="owner">nanaism/</span>yomiyasu</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 2.1k">2.1k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/oil-oil/oil-ui" target="_blank" rel="noopener"><span class="owner">oil-oil/</span>oil-ui</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 1.6k">1.6k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/freestylefly/WeChatBridge" target="_blank" rel="noopener"><span class="owner">freestylefly/</span>WeChatBridge</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 1.5k">1.5k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">微信聊天记录一键转发到 AI Agent 与 Obsidian 的原生 macOS 工具</p>
+        <p class="e-meta">Swift</p>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-10-16.html"><span class="pg-k">이전 호</span><span class="pg-d">2026년 10월 16일 · 제19호</span></a><a class="pg pg-next" rel="next" href="../issues/2026-10-18.html"><span class="pg-k">다음 호</span><span class="pg-d">2026년 10월 18일 · 제21호</span></a></nav>
+</main>
 
-  <footer class="site-foot">
-    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
-    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
-  </footer>
-</div>
-
-<script>
-(function(){
-  var b=document.body; b.classList.add('has-tb');
-  // 다크모드
-  var dt=document.getElementById('darkToggle');
-  var saved=localStorage.getItem('aibrief-theme');
-  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-  dt.addEventListener('click',function(){
-    var dark=dt.textContent.indexOf('라이트')===-1;
-    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
-  });
-  // 검색 (호 내 하이라이팅 + 필터)
-  var s=document.getElementById('siteSearch');
-  s.addEventListener('input',function(){
-    var q=s.value.trim().toLowerCase();
-    var cards=document.querySelectorAll('.card,.row');
-    cards.forEach(function(c){
-      var t=c.textContent.toLowerCase();
-      var hit=!q||t.indexOf(q)>-1;
-      c.style.display=hit?'':'none';
-      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
-      if(q&&hit){var tt=c.innerHTML;
-        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
-    });
-    document.querySelectorAll('.block').forEach(function(bl){
-      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
-      bl.style.display=(q&&!any)?'none':'';
-    });
-  });
-  // Google 번역 위젯 (키 불필요)
-  var g=document.createElement('script');
-  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
-  window.__aibT=function(){
-    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
-    var sel=document.querySelector('#gt-mount .goog-te-combo');
-    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
-  };
-  document.body.appendChild(g);
-})();
-</script>
-
+<footer class="colophon">
+  <div class="colophon-in">
+    <p class="wordmark-sm">The AI Brief</p>
+    <p>HackerNews · arXiv · GitHub 공개 API에서 키 없이 모아 매일 아침(KST 07시대) 자동 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
+    
+    <p class="colophon-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드</a></p>
+  </div>
+</footer>
 </body>
 </html>

@@ -3,243 +3,202 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>The AI Brief — 2026년 12월 11일</title>
-<link rel="stylesheet" href="../assets/style.css" />
-
-<style>
-.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
-  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
-  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
-.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
-  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
-.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
-  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
-.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
-body.has-tb{padding-top:52px;}
-mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
-#goog-gt-tt,#goog-te-banner{display:none!important;}
-.goog-te-gadget{font-size:0!important;}
-.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
-  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
-</style>
-
+<title>12월 11일 금요일 · 제74호 — The AI Brief</title>
+<meta name="description" content="2026년 12월 11일 AI 브리프 — 트렌딩 4 · 논문 8 · 오픈소스 8" />
+<meta name="theme-color" content="#f2c12e" />
+<meta property="og:title" content="12월 11일 금요일 · 제74호 — The AI Brief" />
+<meta property="og:description" content="2026년 12월 11일 AI 브리프 — 트렌딩 4 · 논문 8 · 오픈소스 8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2c12e'/%3E%3Cpath d='M7 25h18v2H7z' fill='%2317150f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='15' fill='%2317150f'%3EAI%3C/text%3E%3C/svg%3E" />
+<script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../assets/style.css?v=2" />
+<script src="../assets/site.js?v=2" defer></script>
 </head>
 <body>
+<a class="skip" href="#contents">본문으로 건너뛰기</a>
 
-<div class="tb-fixed">
-  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
-  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
-  <div id="gt-mount"></div>
-</div>
-
-<div class="wrap">
-  <header class="masthead">
-    <div class="brand">The AI Brief</div>
-    <div class="issue-date">2026년 12월 11일</div>
-    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
-    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
-  </header>
-
+<header class="cover">
+  <div class="cover-in">
   
-    <section class="block tldr">
-      <header class="block-head">
-        <h2>한눈에 요약</h2>
-        <span class="block-sub">TL;DR</span>
-      </header>
-      <div class="block-body">
-        <p class="tldr-count">트렌딩 <b>4</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
-        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
-        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> Google AI Ultra plan in eligible coding agents</li><li><span class="tldr-tag">논문 픽</span> Intervened partial replay for multi-turn agent trajectory repair</li><li><span class="tldr-tag">프로젝트 픽</span> ThreatDefence/agentic-attack-detections</li></ul>
-      </div>
-    </section>
+  <div class="cover-top">
+    <a class="wordmark" href="../index.html">The AI Brief</a>
+    <nav class="topnav" aria-label="사이트">
+      <a href="../index.html">최신 호</a>
+      <a href="../archive.html">지난 호</a>
+    </nav>
+  </div>
+  <div class="cover-body">
+    <div class="cover-date">
+      <h1><span class="cd-md">12월 11일</span> <span class="cd-wd">금요일</span></h1>
+      <p class="cover-vol"><span class="tnum">2026</span>년 · 제<span class="tnum">74</span>호 · 지난 호</p>
+      <p class="cover-tag">매일 아침, AI 업계의 흐름을 한눈에</p>
+    </div>
+    <div class="cover-side">
+      <ol class="cover-lines" aria-label="표지 기사"><li><span class="cl-sec">트렌딩</span><a href="#trending-1">Google AI Ultra plan in eligible coding agents</a></li><li><span class="cl-sec">논문</span><a href="#papers-1">Intervened partial replay for multi-turn agent trajectory repair</a></li><li><span class="cl-sec">오픈소스</span><a href="#tools-1">ThreatDefence/agentic-attack-detections</a></li></ol>
+      <ul class="jumps" aria-label="섹션 바로가기"><li><a href="#trending"><span>트렌딩</span><b class="tnum">4</b></a></li><li><a href="#papers"><span>논문</span><b class="tnum">8</b></a></li><li><a href="#tools"><span>오픈소스</span><b class="tnum">8</b></a></li></ul>
+      <p class="cover-topics">살펴본 주제 · AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+    </div>
+  </div>
   
-    <section class="block" data-section="trending">
-      <header class="block-head">
-        <h2>트렌딩</h2>
-        <span class="block-sub">지금 주목받는 AI 이야기</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Google AI Ultra plan in eligible coding agents</a>
-      <p class="item-desc">구글 AI 울트라 플랜이 적격 코딩 에이전트에 적용되어 고성능 모델을 바로 활용할 수 있게 되었습니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 94 · 💬 104</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener">Show HN: Cekura – Benchmarking emotional intelligence in voice AI</a>
-      <p class="item-desc">Cekura가 음성 AI의 감성 지능을 벤치마크해 공감 능력 평가를 표준화합니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 75 · 💬 41</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/yourappspace/yourappspace-mcp" target="_blank" rel="noopener">Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL</a>
-      <p class="item-desc">Entity MCP가 AI 에이전트용 스키마·UI·RLS/FLS를 제공해 로우 SQL 없이 안전한 데이터 접근을 가능하게 합니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 15 · 💬 1</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://commonplace-technologies.github.io/kernel/testbed/" target="_blank" rel="noopener">Show HN: A modeling kernel for architecture based on paper surfaces, built solo</a>
-      <p class="item-desc">종이 표면 기반 아키텍처 모델링 커널이 1인 개발로 제공되어 빠른 설계 프로토타이핑을 지원합니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 15 · 💬 7</span><span class="src">HackerNews</span></div>
-    </article></div></div>
-    </section>
+    <div class="tools" role="search">
+      <label class="search">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="sr-only">검색</span>
+        <input id="siteSearch" type="search" placeholder="이 호에서 찾기 (제목·요약)" autocomplete="off" enterkeyhint="search" />
+      </label>
+      <button class="tool-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tb-label">어둡게</span></button>
+      <div id="gt-mount" class="gt"></div>
+    </div>
+    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+  </div>
+</header>
+<main id="contents" class="page">
+  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 차례로 돌아갑니다.</p>
   
-    <section class="block" data-section="papers">
-      <header class="block-head">
-        <h2>논문</h2>
-        <span class="block-sub">새로 나온 연구</span>
-      </header>
-      <div class="block-body"><div class="rows">
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.17271v1" target="_blank" rel="noopener">Intervened partial replay for multi-turn agent trajectory repair</a>
-        <p class="item-desc">The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions o</p>
-        <div class="card-foot"><span class="byline">Hanav Modasiya, R. Patrick Xian, Ahmed Alaa</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.17087v1" target="_blank" rel="noopener">Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents</a>
-        <p class="item-desc">The execution of a complex agentic task can be viewed as a tree of nested calls to agents and tools. Safety policies for such executions may impose constraints on the relative positions of calls in the tree and the data communicated between them. An agent may successfully complet</p>
-        <div class="card-foot"><span class="byline">Karuna Grewal, P. Brighten Godfrey, Justin Hsu</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.17044v1" target="_blank" rel="noopener">An Autonomous AI Agent for Validating External Attack-Surface Exploitability</a>
-        <p class="item-desc">Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front of it. We present an </p>
-        <div class="card-foot"><span class="byline">Ralph Elsaghbini, Omran Berjawi, Walid Fahs</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.16993v1" target="_blank" rel="noopener">From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM</a>
-        <p class="item-desc">AI4Code models have made &quot;vibe-coding&quot; routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each subcomponent&#x27;s proper</p>
-        <div class="card-foot"><span class="byline">Jun Yang, Wei Zhang, Kexin Pei</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.16892v1" target="_blank" rel="noopener">MemCtrl: Do users have control over their agent&#x27;s memory?</a>
-        <p class="item-desc">As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent&#x27;s memory? Prior work largely f</p>
-        <div class="card-foot"><span class="byline">Yao Tong, Jie Zhang, Avital Shafran</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.16603v1" target="_blank" rel="noopener">PicoVMs: Agent Environments as Deterministic State Machines</a>
-        <p class="item-desc">AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past states hard to reprod</p>
-        <div class="card-foot"><span class="byline">Shawn Wanxiang Zhong, Junxuan Liao, Xiangpeng Hao</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.16477v1" target="_blank" rel="noopener">When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents</a>
-        <p class="item-desc">Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash, time out, emit malformed or schema-incomplete output, regi</p>
-        <div class="card-foot"><span class="byline">Xinhua Xiao</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2612.16375v1" target="_blank" rel="noopener">CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?</a>
-        <p class="item-desc">Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or refuse to change one patient&#x27;s appointment at another caller&#x27;s </p>
-        <div class="card-foot"><span class="byline">Shailesh K. R., Mohammed Jamil Nasir</span><span class="date">2026-12-10</span><span class="src">ArXiv</span></div>
-      </div>
-    </article></div></div>
-    </section>
-  
-    <section class="block" data-section="tools">
-      <header class="block-head">
-        <h2>오픈소스</h2>
-        <span class="block-sub">움직이는 프로젝트</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://github.com/ThreatDefence/agentic-attack-detections" target="_blank" rel="noopener">ThreatDefence/agentic-attack-detections</a>
-      <p class="item-desc">Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS.</p>
-      <div class="card-foot"><span class="badges">★ 1.9k · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/erkamyaman/safe-anything" target="_blank" rel="noopener">erkamyaman/safe-anything</a>
-      <p class="item-desc">Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.</p>
-      <div class="card-foot"><span class="badges">★ 1.1k · Rust</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/w01fb0ss/PiBot" target="_blank" rel="noopener">w01fb0ss/PiBot</a>
-      <p class="item-desc">Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code &amp; Codex as Bots, computer use, browser, MCP. Open source, no telemetry.</p>
-      <div class="card-foot"><span class="badges">★ 954 · TypeScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/infinitary-labs/infinitary-apps" target="_blank" rel="noopener">infinitary-labs/infinitary-apps</a>
-      <p class="item-desc">Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.</p>
-      <div class="card-foot"><span class="badges">★ 920 · TypeScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/maobao-ai/banana3-25d-parallax" target="_blank" rel="noopener">maobao-ai/banana3-25d-parallax</a>
-      <p class="item-desc">Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</p>
-      <div class="card-foot"><span class="badges">★ 747 · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/Developing-Gamer/agent-sim" target="_blank" rel="noopener">Developing-Gamer/agent-sim</a>
-      <p class="item-desc">MacOS &amp; iOS simulators for AI agents, on Linux VMs (No GPU).</p>
-      <div class="card-foot"><span class="badges">★ 722 · Rust</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/meka-im/google-trends-for-agent" target="_blank" rel="noopener">meka-im/google-trends-for-agent</a>
-      <p class="item-desc">Open-source (MIT) pytrends alternative for AI agents, CLI &amp; MCP — calibrated daily search volume via 59 Google Ads anchors</p>
-      <div class="card-foot"><span class="badges">★ 510 · TypeScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/agnogad/ohmyrust" target="_blank" rel="noopener">agnogad/ohmyrust</a>
-      <p class="item-desc">AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.</p>
-      <div class="card-foot"><span class="badges">★ 470 · Rust</span><span class="src">GitHub</span></div>
-    </article></div></div>
-    </section>
+  <section class="sec" id="trending" aria-labelledby="trending-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="trending-h">트렌딩</h2>
+      <p class="sec-count"><span class="tnum">4</span>건</p>
+      <p class="sec-sub">출처 HackerNews · 지금 주목받는 AI 이야기</p>
+      <p class="sec-note">모든 글에 한국어 한 줄 요약을 붙였습니다.</p>
+    </header>
+    <ol class="entries">
+      <li class="entry" id="trending-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/" target="_blank" rel="noopener">Google AI Ultra plan in eligible coding agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 94">94<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">구글 AI 울트라 플랜이 적격 코딩 에이전트에 적용되어 고성능 모델을 바로 활용할 수 있게 되었습니다.</p>
+        <p class="e-meta"><span class="dom">blog.google</span><span class="sep" aria-hidden="true"> · </span>댓글 104<span class="sep" aria-hidden="true"> · </span>12.09 게시</p>
+      </li>
+      <li class="entry" id="trending-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://news.ycombinator.com/item?id=50840628" target="_blank" rel="noopener">Show HN: Cekura – Benchmarking emotional intelligence in voice AI</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 75">75<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">Cekura가 음성 AI의 감성 지능을 벤치마크해 공감 능력 평가를 표준화합니다.</p>
+        <p class="e-meta"><span class="dom">news.ycombinator.com</span><span class="sep" aria-hidden="true"> · </span>댓글 41<span class="sep" aria-hidden="true"> · </span>12.10 게시</p>
+      </li>
+      <li class="entry" id="trending-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/yourappspace/yourappspace-mcp" target="_blank" rel="noopener">Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 15">15<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">Entity MCP가 AI 에이전트용 스키마·UI·RLS/FLS를 제공해 로우 SQL 없이 안전한 데이터 접근을 가능하게 합니다.</p>
+        <p class="e-meta"><span class="dom">github.com</span><span class="sep" aria-hidden="true"> · </span>댓글 1<span class="sep" aria-hidden="true"> · </span>12.09 게시</p>
+      </li>
+      <li class="entry" id="trending-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://commonplace-technologies.github.io/kernel/testbed/" target="_blank" rel="noopener">Show HN: A modeling kernel for architecture based on paper surfaces, built solo</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 15">15<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">종이 표면 기반 아키텍처 모델링 커널이 1인 개발로 제공되어 빠른 설계 프로토타이핑을 지원합니다.</p>
+        <p class="e-meta"><span class="dom">commonplace-technologies.github.io</span><span class="sep" aria-hidden="true"> · </span>댓글 7<span class="sep" aria-hidden="true"> · </span>12.09 게시</p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="papers" aria-labelledby="papers-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="papers-h">논문</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 arXiv · 새로 나온 연구</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="papers-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.17271v1" target="_blank" rel="noopener">Intervened partial replay for multi-turn agent trajectory repair</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.10">12.10<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in…</p>
+        <p class="e-meta"><span class="authors">Hanav Modasiya, R. Patrick Xian, Ahmed Alaa</span></p>
+      </li>
+      <li class="entry" id="papers-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.17087v1" target="_blank" rel="noopener">Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.10">12.10<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">The execution of a complex agentic task can be viewed as a tree of nested calls to agents and tools. Safety policies for such executions may impose constraints on the relative positions of calls in the tree and the data communicated between them. An agent may…</p>
+        <p class="e-meta"><span class="authors">Karuna Grewal, P. Brighten Godfrey, Justin Hsu</span></p>
+      </li>
+      <li class="entry" id="papers-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.17044v1" target="_blank" rel="noopener">An Autonomous AI Agent for Validating External Attack-Surface Exploitability</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.10">12.10<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Knowing which of an organisations exposed services an unauthenticated attacker could actually turn into a foothold is a defensive question that vulnerability scanners answer poorly: a version within a CVEs range is often not exploitable on the build in front…</p>
+        <p class="e-meta"><span class="authors">Ralph Elsaghbini, Omran Berjawi, Walid Fahs</span></p>
+      </li>
+      <li class="entry" id="papers-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.16993v1" target="_blank" rel="noopener">From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.10">12.10<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI4Code models have made &quot;vibe-coding&quot; routine, yet the correctness of AI-generated code still rests on testing, not verification. As agents grow able to draft proofs cheaply, a division of labor emerges: a domain expert architects the system and states each…</p>
+        <p class="e-meta"><span class="authors">Jun Yang, Wei Zhang, Kexin Pei</span></p>
+      </li>
+      <li class="entry" id="papers-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.16892v1" target="_blank" rel="noopener">MemCtrl: Do users have control over their agent&#x27;s memory?</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.10">12.10<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">As everyday tasks are increasingly delegated to AI agents, large amounts of personal information are disclosed and stored in memory to personalize future assistance. This raises a fundamental question: do users actually have control over their agent&#x27;s memory?…</p>
+        <p class="e-meta"><span class="authors">Yao Tong, Jie Zhang, Avital Shafran</span></p>
+      </li>
+      <li class="entry" id="papers-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.16603v1" target="_blank" rel="noopener">PicoVMs: Agent Environments as Deterministic State Machines</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.10">12.10<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents increasingly run untrusted commands in isolated, ephemeral Linux environments. These environments need to be lightweight, branchable, and reproducible. In existing stacks, heavy, scattered state makes branching costly, and nondeterminism makes past…</p>
+        <p class="e-meta"><span class="authors">Shawn Wanxiang Zhong, Junxuan Liao, Xiangpeng Hao</span></p>
+      </li>
+      <li class="entry" id="papers-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.16477v1" target="_blank" rel="noopener">When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.10">12.10<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Production AI agent harnesses interpose a pre-tool gate (an external hook or in-process plugin) before executing each tool call. Security work treats this gate as a binary classifier, yet a gate is software: it can crash, time out, emit malformed or…</p>
+        <p class="e-meta"><span class="authors">Xinhua Xiao</span></p>
+      </li>
+      <li class="entry" id="papers-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2612.16375v1" target="_blank" rel="noopener">CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 12.10">12.10<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or refuse to change one patient&#x27;s appointment…</p>
+        <p class="e-meta"><span class="authors">Shailesh K. R., Mohammed Jamil Nasir</span></p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="tools" aria-labelledby="tools-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="tools-h">오픈소스</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 GitHub · 움직이는 프로젝트</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="tools-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/ThreatDefence/agentic-attack-detections" target="_blank" rel="noopener"><span class="owner">ThreatDefence/</span>agentic-attack-detections</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 1.9k">1.9k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys…</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/erkamyaman/safe-anything" target="_blank" rel="noopener"><span class="owner">erkamyaman/</span>safe-anything</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 1.1k">1.1k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust.</p>
+        <p class="e-meta">Rust</p>
+      </li>
+      <li class="entry" id="tools-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/w01fb0ss/PiBot" target="_blank" rel="noopener"><span class="owner">w01fb0ss/</span>PiBot</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 954">954<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Tell Pi what you need: a local-first AI agent team works on your own computer (macOS, Windows, Linux) and asks before anything risky, even from your phone. Group chats, Claude Code &amp; Codex as Bots, computer use, browser, MCP. Open source, no telemetry.</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+      <li class="entry" id="tools-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/infinitary-labs/infinitary-apps" target="_blank" rel="noopener"><span class="owner">infinitary-labs/</span>infinitary-apps</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 920">920<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Your own AI studio with a crew of AI agents. Open-source desktop app with an iPhone and iPad companion.</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+      <li class="entry" id="tools-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/maobao-ai/banana3-25d-parallax" target="_blank" rel="noopener"><span class="owner">maobao-ai/</span>banana3-25d-parallax</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 747">747<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/Developing-Gamer/agent-sim" target="_blank" rel="noopener"><span class="owner">Developing-Gamer/</span>agent-sim</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 722">722<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">MacOS &amp; iOS simulators for AI agents, on Linux VMs (No GPU).</p>
+        <p class="e-meta">Rust</p>
+      </li>
+      <li class="entry" id="tools-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/meka-im/google-trends-for-agent" target="_blank" rel="noopener"><span class="owner">meka-im/</span>google-trends-for-agent</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 510">510<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Open-source (MIT) pytrends alternative for AI agents, CLI &amp; MCP — calibrated daily search volume via 59 Google Ads anchors</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+      <li class="entry" id="tools-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/agnogad/ohmyrust" target="_blank" rel="noopener"><span class="owner">agnogad/</span>ohmyrust</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 470">470<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.</p>
+        <p class="e-meta">Rust</p>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-12-10.html"><span class="pg-k">이전 호</span><span class="pg-d">2026년 12월 10일 · 제73호</span></a><a class="pg pg-next" rel="next" href="../issues/2026-12-12.html"><span class="pg-k">다음 호</span><span class="pg-d">2026년 12월 12일 · 제75호</span></a></nav>
+</main>
 
-  <footer class="site-foot">
-    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
-    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
-  </footer>
-</div>
-
-<script>
-(function(){
-  var b=document.body; b.classList.add('has-tb');
-  // 다크모드
-  var dt=document.getElementById('darkToggle');
-  var saved=localStorage.getItem('aibrief-theme');
-  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-  dt.addEventListener('click',function(){
-    var dark=dt.textContent.indexOf('라이트')===-1;
-    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
-  });
-  // 검색 (호 내 하이라이팅 + 필터)
-  var s=document.getElementById('siteSearch');
-  s.addEventListener('input',function(){
-    var q=s.value.trim().toLowerCase();
-    var cards=document.querySelectorAll('.card,.row');
-    cards.forEach(function(c){
-      var t=c.textContent.toLowerCase();
-      var hit=!q||t.indexOf(q)>-1;
-      c.style.display=hit?'':'none';
-      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
-      if(q&&hit){var tt=c.innerHTML;
-        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
-    });
-    document.querySelectorAll('.block').forEach(function(bl){
-      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
-      bl.style.display=(q&&!any)?'none':'';
-    });
-  });
-  // Google 번역 위젯 (키 불필요)
-  var g=document.createElement('script');
-  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
-  window.__aibT=function(){
-    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
-    var sel=document.querySelector('#gt-mount .goog-te-combo');
-    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
-  };
-  document.body.appendChild(g);
-})();
-</script>
-
+<footer class="colophon">
+  <div class="colophon-in">
+    <p class="wordmark-sm">The AI Brief</p>
+    <p>HackerNews · arXiv · GitHub 공개 API에서 키 없이 모아 매일 아침(KST 07시대) 자동 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
+    
+    <p class="colophon-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드</a></p>
+  </div>
+</footer>
 </body>
 </html>

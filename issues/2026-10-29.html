@@ -3,233 +3,192 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>The AI Brief — 2026년 10월 29일</title>
-<link rel="stylesheet" href="../assets/style.css" />
-
-<style>
-.tb-fixed{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;gap:8px;align-items:center;
-  padding:8px 14px;background:var(--paper,#fffdf8);border-bottom:1px solid var(--line,#e3ddd0);
-  box-shadow:0 1px 6px rgba(0,0,0,.05);font-family:var(--sans);}
-.tb-fixed input{flex:1;max-width:340px;padding:7px 12px;border:1px solid var(--line,#e3ddd0);
-  border-radius:20px;font-size:13px;background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);outline:none;}
-.tb-fixed .tb-btn{border:1px solid var(--line,#e3ddd0);background:transparent;color:var(--ink,#1c1a17);
-  border-radius:20px;padding:6px 12px;font-size:13px;cursor:pointer;line-height:1;}
-.tb-fixed .tb-btn:hover{border-color:var(--accent,#b4451f);color:var(--accent,#b4451f);}
-body.has-tb{padding-top:52px;}
-mark.hl{background:var(--accent-soft,#f3e7df);color:var(--accent,#b4451f);border-radius:3px;padding:0 2px;}
-#goog-gt-tt,#goog-te-banner{display:none!important;}
-.goog-te-gadget{font-size:0!important;}
-.goog-te-gadget .goog-te-combo{font-size:12px!important;padding:5px 6px;border-radius:14px;
-  border:1px solid var(--line,#e3ddd0);background:var(--bg,#f4f1ea);color:var(--ink,#1c1a17);}
-</style>
-
+<title>10월 29일 목요일 · 제32호 — The AI Brief</title>
+<meta name="description" content="2026년 10월 29일 AI 브리프 — 트렌딩 2 · 논문 8 · 오픈소스 8" />
+<meta name="theme-color" content="#f2c12e" />
+<meta property="og:title" content="10월 29일 목요일 · 제32호 — The AI Brief" />
+<meta property="og:description" content="2026년 10월 29일 AI 브리프 — 트렌딩 2 · 논문 8 · 오픈소스 8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23f2c12e'/%3E%3Cpath d='M7 25h18v2H7z' fill='%2317150f'/%3E%3Ctext x='16' y='21' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='15' fill='%2317150f'%3EAI%3C/text%3E%3C/svg%3E" />
+<script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400..800&display=swap" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../assets/style.css?v=2" />
+<script src="../assets/site.js?v=2" defer></script>
 </head>
 <body>
+<a class="skip" href="#contents">본문으로 건너뛰기</a>
 
-<div class="tb-fixed">
-  <input id="siteSearch" type="search" placeholder="호 내 검색 (제목·설명)…" aria-label="검색" />
-  <button class="tb-btn" id="darkToggle" type="button">🌙 다크</button>
-  <div id="gt-mount"></div>
-</div>
-
-<div class="wrap">
-  <header class="masthead">
-    <div class="brand">The AI Brief</div>
-    <div class="issue-date">2026년 10월 29일</div>
-    <p class="tagline">매일 아침, AI 업계의 흐름을 한눈에</p>
-    <p class="topics">오늘의 주제 — AI agents · LLM reasoning · multimodal models · open source AI · Rust in AI tooling · AI safety</p>
-  </header>
-
+<header class="cover">
+  <div class="cover-in">
   
-    <section class="block tldr">
-      <header class="block-head">
-        <h2>한눈에 요약</h2>
-        <span class="block-sub">TL;DR</span>
-      </header>
-      <div class="block-body">
-        <p class="tldr-count">트렌딩 <b>2</b> · 논문 <b>8</b> · 프로젝트 <b>8</b> 건 수집</p>
-        <p class="tldr-topics">오늘 살펴본 주제 — AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
-        <ul class="tldr-picks"><li><span class="tldr-tag">오늘의 관심</span> Dayjob: Tax – evaluating AI agents on 50 professional tax assignments</li><li><span class="tldr-tag">논문 픽</span> TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information</li><li><span class="tldr-tag">프로젝트 픽</span> QingYunA/answer-me-with-html</li></ul>
-      </div>
-    </section>
+  <div class="cover-top">
+    <a class="wordmark" href="../index.html">The AI Brief</a>
+    <nav class="topnav" aria-label="사이트">
+      <a href="../index.html">최신 호</a>
+      <a href="../archive.html">지난 호</a>
+    </nav>
+  </div>
+  <div class="cover-body">
+    <div class="cover-date">
+      <h1><span class="cd-md">10월 29일</span> <span class="cd-wd">목요일</span></h1>
+      <p class="cover-vol"><span class="tnum">2026</span>년 · 제<span class="tnum">32</span>호 · 지난 호</p>
+      <p class="cover-tag">매일 아침, AI 업계의 흐름을 한눈에</p>
+    </div>
+    <div class="cover-side">
+      <ol class="cover-lines" aria-label="표지 기사"><li><span class="cl-sec">트렌딩</span><a href="#trending-1">Dayjob: Tax – evaluating AI agents on 50 professional tax assignments</a></li><li><span class="cl-sec">논문</span><a href="#papers-1">TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information</a></li><li><span class="cl-sec">오픈소스</span><a href="#tools-1">QingYunA/answer-me-with-html</a></li></ol>
+      <ul class="jumps" aria-label="섹션 바로가기"><li><a href="#trending"><span>트렌딩</span><b class="tnum">2</b></a></li><li><a href="#papers"><span>논문</span><b class="tnum">8</b></a></li><li><a href="#tools"><span>오픈소스</span><b class="tnum">8</b></a></li></ul>
+      <p class="cover-topics">살펴본 주제 · AI 에이전트 · LLM 추론 · 멀티모달 모델 · 오픈소스 AI · AI 도구의 Rust · AI 안전성</p>
+    </div>
+  </div>
   
-    <section class="block" data-section="trending">
-      <header class="block-head">
-        <h2>트렌딩</h2>
-        <span class="block-sub">지금 주목받는 AI 이야기</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://surgehq.ai/blog/dayjob-tax" target="_blank" rel="noopener">Dayjob: Tax – evaluating AI agents on 50 professional tax assignments</a>
-      <p class="item-desc">Dayjob Tax는 50가지 전문 세무 과제로 AI 에이전트를 평가해 실무 신뢰성을 검증합니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 203 · 💬 127</span><span class="src">HackerNews</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://www.formal.ai/blog/cloud-agents-oidc-infrastructure/" target="_blank" rel="noopener">We let our cloud agents query prod (with OIDC, not secrets)</a>
-      <p class="item-desc">클라우드 에이전트가 OIDC 인증으로 프로덕션 DB를 직접 조회해 비밀키 없이 안전하게 운영합니다.</p>
-      <div class="card-foot"><span class="meta-line">▲ 19 · 💬 15</span><span class="src">HackerNews</span></div>
-    </article></div></div>
-    </section>
+    <div class="tools" role="search">
+      <label class="search">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+        <span class="sr-only">검색</span>
+        <input id="siteSearch" type="search" placeholder="이 호에서 찾기 (제목·요약)" autocomplete="off" enterkeyhint="search" />
+      </label>
+      <button class="tool-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg><span class="tb-label">어둡게</span></button>
+      <div id="gt-mount" class="gt"></div>
+    </div>
+    <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+  </div>
+</header>
+<main id="contents" class="page">
+  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 차례로 돌아갑니다.</p>
   
-    <section class="block" data-section="papers">
-      <header class="block-head">
-        <h2>논문</h2>
-        <span class="block-sub">새로 나온 연구</span>
-      </header>
-      <div class="block-body"><div class="rows">
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.37571v1" target="_blank" rel="noopener">TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information</a>
-        <p class="item-desc">Many real-world decisions require teams to integrate information distributed across participants. Yet AI agents are still primarily trained and benchmarked in isolation. We introduce TeamGym, an environment for evaluating and training language model-based agents on team decision-</p>
-        <div class="card-foot"><span class="byline">Chanwoo Park, Jaywoong Jeong, Zachary Wojtowicz</span><span class="date">2026-10-27</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.37567v1" target="_blank" rel="noopener">Gym-Anything-RT: Scaling Real-Time Environments for Vision-Language Agents</a>
-        <p class="item-desc">AI agents have made substantial progress in domains where they have a non-trivial amount of time to deliberate between actions, such as mathematics, software engineering, and performing tasks on desktop applications. It is less clear how such models fare in settings that demand r</p>
-        <div class="card-foot"><span class="byline">Pranjal Aggarwal, Sean Welleck</span><span class="date">2026-10-27</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.37081v1" target="_blank" rel="noopener">OpenGray: a benchmark for evaluating the decisions of radiotherapy planning agents</a>
-        <p class="item-desc">Background and purpose: Radiotherapy planning agents based on large language models (LLMs) decide when to submit a plan or request review but are evaluated mainly by dose. This study developed OpenGray, a benchmark of planning tasks with known correct decisions. Materials and met</p>
-        <div class="card-foot"><span class="byline">Humza Nusrat, Kundan Thind</span><span class="date">2026-10-27</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.36989v1" target="_blank" rel="noopener">A Serious-Game Testbed for Self-Governing Human-Machine Institutions</a>
-        <p class="item-desc">AI agents no longer act alone: they cooperate, coordinate and compete within and between groups, increasingly alongside humans who are in, on or out of ``the loop&#x27;&#x27;. Whether such mixed groups can govern themselves is an open question about machine behaviour and human-computer int</p>
-        <div class="card-foot"><span class="byline">Callum Berger, Jeremy Pitt, Stefan Sarkadi</span><span class="date">2026-10-27</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.36544v1" target="_blank" rel="noopener">Monitor Accuracy Isn&#x27;t the Answer: A Decision-Value Framework for Evaluating AI Agent Restart Monitors</a>
-        <p class="item-desc">Classification accuracy and true-positive and false-positive rates alone do not determine whether restarting an AI agent improves success. Using an exact alarm-to-action identity for an independent clean restart with zero monitoring overhead, we show analytically that a monitor w</p>
-        <div class="card-foot"><span class="byline">Siddharth Jain, Venkat N. Vedam</span><span class="date">2026-10-27</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.36484v1" target="_blank" rel="noopener">CogArena: Benchmarking Multimodal Agents on Interactive Behavioral Experiments</a>
-        <p class="item-desc">Claims about the cognitive capabilities of large language models are typically tested by translating behavioral paradigms into text prompts, bypassing the visual interfaces and time pressure through which human participants actually engage with experiments. At the same time, AI a</p>
-        <div class="card-foot"><span class="byline">Kianté Fernandez, Caitlin Chen, Jialu Zhou</span><span class="date">2026-10-27</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.35835v2" target="_blank" rel="noopener">I-HITL: Inalienable Human-in-the-Loop</a>
-        <p class="item-desc">Human oversight is a pillar of AI safety. It is often exercised by a human in the loop (HITL) who approves critical actions taken by an AI agent. AI agents&#x27; increasing ability to bypass guardrails, though, raises the question of how to enforce HITL robustly. We introduce the conc</p>
-        <div class="card-foot"><span class="byline">Samuel Breckenridge, Dani Vilardell, Wenhao Wang</span><span class="date">2026-10-26</span><span class="src">ArXiv</span></div>
-      </div>
-    </article>
-    <article class="row">
-      <div class="row-main">
-        <a class="row-title" href="https://arxiv.org/pdf/2610.35579v1" target="_blank" rel="noopener">Infinity Machine: a self-improving AI agent for research</a>
-        <p class="item-desc">We present the Infinity Machine, a self-improving AI agent that we use for research on problems whose answers aprogram or data can check. Each candidate solution is produced by a full tool-using agent that works for up to an hour in a fresh sandbox; proposers see only a public sc</p>
-        <div class="card-foot"><span class="byline">Harish Santhanalakshmi Ganesan</span><span class="date">2026-10-26</span><span class="src">ArXiv</span></div>
-      </div>
-    </article></div></div>
-    </section>
-  
-    <section class="block" data-section="tools">
-      <header class="block-head">
-        <h2>오픈소스</h2>
-        <span class="block-sub">움직이는 프로젝트</span>
-      </header>
-      <div class="block-body"><div class="grid">
-    <article class="card">
-      <a class="card-title" href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener">QingYunA/answer-me-with-html</a>
-      <p class="item-desc">Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。</p>
-      <div class="card-foot"><span class="badges">★ 4.6k · JavaScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/openfilm/openfilm" target="_blank" rel="noopener">openfilm/openfilm</a>
-      <p class="item-desc">The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes.</p>
-      <div class="card-foot"><span class="badges">★ 3.4k · TypeScript</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/Leonxlnx/earshot" target="_blank" rel="noopener">Leonxlnx/earshot</a>
-      <p class="item-desc">Ears for coding agents: let AI hear, review and make sound. CPU-only, open source.</p>
-      <div class="card-foot"><span class="badges">★ 3.2k · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/nanaism/yomiyasu" target="_blank" rel="noopener">nanaism/yomiyasu</a>
-      <p class="item-desc">AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese</p>
-      <div class="card-foot"><span class="badges">★ 2.7k · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/oil-oil/oil-ui" target="_blank" rel="noopener">oil-oil/oil-ui</a>
-      <p class="item-desc">UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。</p>
-      <div class="card-foot"><span class="badges">★ 2.5k · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/trhhubsd/ARTEX" target="_blank" rel="noopener">trhhubsd/ARTEX</a>
-      <p class="item-desc">ARTEX · AI autonomous penetration testing system (multi-agent LLM, Go + Next.js) · AI 自主渗透测试系统 · 百度 agent+ 攻防挑战赛冠军</p>
-      <div class="card-foot"><span class="badges">★ 2.1k · Go</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/cranebeaker/coop-anything" target="_blank" rel="noopener">cranebeaker/coop-anything</a>
-      <p class="item-desc">Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.</p>
-      <div class="card-foot"><span class="badges">★ 1.5k · Python</span><span class="src">GitHub</span></div>
-    </article>
-    <article class="card">
-      <a class="card-title" href="https://github.com/rociiu/talorys" target="_blank" rel="noopener">rociiu/talorys</a>
-      <p class="item-desc">Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry.</p>
-      <div class="card-foot"><span class="badges">★ 1.4k · TypeScript</span><span class="src">GitHub</span></div>
-    </article></div></div>
-    </section>
+  <section class="sec" id="trending" aria-labelledby="trending-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="trending-h">트렌딩</h2>
+      <p class="sec-count"><span class="tnum">2</span>건</p>
+      <p class="sec-sub">출처 HackerNews · 지금 주목받는 AI 이야기</p>
+      <p class="sec-note">모든 글에 한국어 한 줄 요약을 붙였습니다.</p>
+    </header>
+    <ol class="entries">
+      <li class="entry" id="trending-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://surgehq.ai/blog/dayjob-tax" target="_blank" rel="noopener">Dayjob: Tax – evaluating AI agents on 50 professional tax assignments</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 203">203<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">Dayjob Tax는 50가지 전문 세무 과제로 AI 에이전트를 평가해 실무 신뢰성을 검증합니다.</p>
+        <p class="e-meta"><span class="dom">surgehq.ai</span><span class="sep" aria-hidden="true"> · </span>댓글 127<span class="sep" aria-hidden="true"> · </span>10.28 게시</p>
+      </li>
+      <li class="entry" id="trending-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://www.formal.ai/blog/cloud-agents-oidc-infrastructure/" target="_blank" rel="noopener">We let our cloud agents query prod (with OIDC, not secrets)</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="HackerNews 점수 19">19<small aria-hidden="true">점</small></span></div>
+        <p class="e-sum" lang="ko">클라우드 에이전트가 OIDC 인증으로 프로덕션 DB를 직접 조회해 비밀키 없이 안전하게 운영합니다.</p>
+        <p class="e-meta"><span class="dom">formal.ai</span><span class="sep" aria-hidden="true"> · </span>댓글 15<span class="sep" aria-hidden="true"> · </span>10.27 게시</p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="papers" aria-labelledby="papers-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="papers-h">논문</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 arXiv · 새로 나온 연구</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="papers-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.37571v1" target="_blank" rel="noopener">TeamGym: A Gym for Team Decision-Making by AI Agents with Distributed Information</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.27">10.27<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Many real-world decisions require teams to integrate information distributed across participants. Yet AI agents are still primarily trained and benchmarked in isolation. We introduce TeamGym, an environment for evaluating and training language model-based…</p>
+        <p class="e-meta"><span class="authors">Chanwoo Park, Jaywoong Jeong, Zachary Wojtowicz</span></p>
+      </li>
+      <li class="entry" id="papers-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.37567v1" target="_blank" rel="noopener">Gym-Anything-RT: Scaling Real-Time Environments for Vision-Language Agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.27">10.27<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents have made substantial progress in domains where they have a non-trivial amount of time to deliberate between actions, such as mathematics, software engineering, and performing tasks on desktop applications. It is less clear how such models fare in…</p>
+        <p class="e-meta"><span class="authors">Pranjal Aggarwal, Sean Welleck</span></p>
+      </li>
+      <li class="entry" id="papers-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.37081v1" target="_blank" rel="noopener">OpenGray: a benchmark for evaluating the decisions of radiotherapy planning agents</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.27">10.27<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Background and purpose: Radiotherapy planning agents based on large language models (LLMs) decide when to submit a plan or request review but are evaluated mainly by dose. This study developed OpenGray, a benchmark of planning tasks with known correct…</p>
+        <p class="e-meta"><span class="authors">Humza Nusrat, Kundan Thind</span></p>
+      </li>
+      <li class="entry" id="papers-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.36989v1" target="_blank" rel="noopener">A Serious-Game Testbed for Self-Governing Human-Machine Institutions</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.27">10.27<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">AI agents no longer act alone: they cooperate, coordinate and compete within and between groups, increasingly alongside humans who are in, on or out of ``the loop&#x27;&#x27;. Whether such mixed groups can govern themselves is an open question about machine behaviour…</p>
+        <p class="e-meta"><span class="authors">Callum Berger, Jeremy Pitt, Stefan Sarkadi</span></p>
+      </li>
+      <li class="entry" id="papers-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.36544v1" target="_blank" rel="noopener">Monitor Accuracy Isn&#x27;t the Answer: A Decision-Value Framework for Evaluating AI Agent Restart Monitors</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.27">10.27<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Classification accuracy and true-positive and false-positive rates alone do not determine whether restarting an AI agent improves success. Using an exact alarm-to-action identity for an independent clean restart with zero monitoring overhead, we show…</p>
+        <p class="e-meta"><span class="authors">Siddharth Jain, Venkat N. Vedam</span></p>
+      </li>
+      <li class="entry" id="papers-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.36484v1" target="_blank" rel="noopener">CogArena: Benchmarking Multimodal Agents on Interactive Behavioral Experiments</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.27">10.27<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Claims about the cognitive capabilities of large language models are typically tested by translating behavioral paradigms into text prompts, bypassing the visual interfaces and time pressure through which human participants actually engage with experiments.…</p>
+        <p class="e-meta"><span class="authors">Kianté Fernandez, Caitlin Chen, Jialu Zhou</span></p>
+      </li>
+      <li class="entry" id="papers-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.35835v2" target="_blank" rel="noopener">I-HITL: Inalienable Human-in-the-Loop</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.26">10.26<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">Human oversight is a pillar of AI safety. It is often exercised by a human in the loop (HITL) who approves critical actions taken by an AI agent. AI agents&#x27; increasing ability to bypass guardrails, though, raises the question of how to enforce HITL robustly.…</p>
+        <p class="e-meta"><span class="authors">Samuel Breckenridge, Dani Vilardell, Wenhao Wang</span></p>
+      </li>
+      <li class="entry" id="papers-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://arxiv.org/pdf/2610.35579v1" target="_blank" rel="noopener">Infinity Machine: a self-improving AI agent for research</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="arXiv 제출일 10.26">10.26<small aria-hidden="true"></small></span></div>
+        <p class="e-abs" lang="en">We present the Infinity Machine, a self-improving AI agent that we use for research on problems whose answers aprogram or data can check. Each candidate solution is produced by a full tool-using agent that works for up to an hour in a fresh sandbox; proposers…</p>
+        <p class="e-meta"><span class="authors">Harish Santhanalakshmi Ganesan</span></p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="tools" aria-labelledby="tools-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="tools-h">오픈소스</h2>
+      <p class="sec-count"><span class="tnum">8</span>건</p>
+      <p class="sec-sub">출처 GitHub · 움직이는 프로젝트</p>
+      
+    </header>
+    <ol class="entries">
+      <li class="entry" id="tools-1" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/QingYunA/answer-me-with-html" target="_blank" rel="noopener"><span class="owner">QingYunA/</span>answer-me-with-html</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 4.6k">4.6k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Answer me with HTML — an agent skill that answers hard questions with a one-page HTML you can actually read. 让 AI Agent 用一页 HTML 回答复杂问题。</p>
+        <p class="e-meta">JavaScript</p>
+      </li>
+      <li class="entry" id="tools-2" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/openfilm/openfilm" target="_blank" rel="noopener"><span class="owner">openfilm/</span>openfilm</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 3.4k">3.4k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">The open source AI video agent: turns any coding agent into a video agent, with an editor to change anything it makes.</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+      <li class="entry" id="tools-3" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/Leonxlnx/earshot" target="_blank" rel="noopener"><span class="owner">Leonxlnx/</span>earshot</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 3.2k">3.2k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Ears for coding agents: let AI hear, review and make sound. CPU-only, open source.</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-4" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/nanaism/yomiyasu" target="_blank" rel="noopener"><span class="owner">nanaism/</span>yomiyasu</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 2.7k">2.7k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">AI生成の日本語を自然な日本語へ推敲するAgent Skill / Agent Skill for Refining AI-Generated Japanese into Natural Japanese</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-5" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/oil-oil/oil-ui" target="_blank" rel="noopener"><span class="owner">oil-oil/</span>oil-ui</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 2.5k">2.5k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-6" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/trhhubsd/ARTEX" target="_blank" rel="noopener"><span class="owner">trhhubsd/</span>ARTEX</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 2.1k">2.1k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">ARTEX · AI autonomous penetration testing system (multi-agent LLM, Go + Next.js) · AI 自主渗透测试系统 · 百度 agent+ 攻防挑战赛冠军</p>
+        <p class="e-meta">Go</p>
+      </li>
+      <li class="entry" id="tools-7" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/cranebeaker/coop-anything" target="_blank" rel="noopener"><span class="owner">cranebeaker/</span>coop-anything</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 1.5k">1.5k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Co-op Anything: point your AI agent at any single-player game and play it with friends (online and/or splitscreen!). MCP server and playbook to let you reverse engineer, fix, test, ship and share what it learns.</p>
+        <p class="e-meta">Python</p>
+      </li>
+      <li class="entry" id="tools-8" data-search-item>
+        <div class="e-head"><a class="e-title" href="https://github.com/rociiu/talorys" target="_blank" rel="noopener"><span class="owner">rociiu/</span>talorys</a><span class="leader" aria-hidden="true"></span><span class="e-num" aria-label="GitHub 스타 1.4k">1.4k<small aria-hidden="true">스타</small></span></div>
+        <p class="e-sum">Your personal AI agent in your own Cloudflare account. Chat, memory, tasks, notes and scheduled reminders, deployed with one command: npx create-talorys@latest. Free-tier friendly, single-user, no telemetry.</p>
+        <p class="e-meta">TypeScript</p>
+      </li>
+    </ol>
+  </section>
+  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-10-28.html"><span class="pg-k">이전 호</span><span class="pg-d">2026년 10월 28일 · 제31호</span></a><a class="pg pg-next" rel="next" href="../issues/2026-10-30.html"><span class="pg-k">다음 호</span><span class="pg-d">2026년 10월 30일 · 제33호</span></a></nav>
+</main>
 
-  <footer class="site-foot">
-    <a href="../index.html">← 최신 호로</a> · <a href="../archive.html">전체 아카이브</a>
-    <p>자동 수집 · HackerNews · ArXiv · GitHub</p>
-  </footer>
-</div>
-
-<script>
-(function(){
-  var b=document.body; b.classList.add('has-tb');
-  // 다크모드
-  var dt=document.getElementById('darkToggle');
-  var saved=localStorage.getItem('aibrief-theme');
-  if(saved==='dark'){document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-  dt.addEventListener('click',function(){
-    var dark=dt.textContent.indexOf('라이트')===-1;
-    if(dark){localStorage.setItem('aibrief-theme','dark');document.documentElement.setAttribute('data-theme','dark');dt.textContent='☀️ 라이트';}
-    else{localStorage.setItem('aibrief-theme','light');document.documentElement.removeAttribute('data-theme');dt.textContent='🌙 다크';}
-  });
-  // 검색 (호 내 하이라이팅 + 필터)
-  var s=document.getElementById('siteSearch');
-  s.addEventListener('input',function(){
-    var q=s.value.trim().toLowerCase();
-    var cards=document.querySelectorAll('.card,.row');
-    cards.forEach(function(c){
-      var t=c.textContent.toLowerCase();
-      var hit=!q||t.indexOf(q)>-1;
-      c.style.display=hit?'':'none';
-      c.querySelectorAll('mark.hl').forEach(function(m){c.replaceChild(document.createTextNode(m.textContent),m);c.normalize();});
-      if(q&&hit){var tt=c.innerHTML;
-        try{c.innerHTML=tt.replace(new RegExp('('+q.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+')','ig'),'<mark class="hl">$1</mark>');}catch(e){}}
-    });
-    document.querySelectorAll('.block').forEach(function(bl){
-      var any=[].slice.call(bl.querySelectorAll('.card,.row')).some(function(c){return c.style.display!=='none';});
-      bl.style.display=(q&&!any)?'none':'';
-    });
-  });
-  // Google 번역 위젯 (키 불필요)
-  var g=document.createElement('script');
-  g.src='https://translate.google.com/translate_a/element.js?cb=__aibT';
-  window.__aibT=function(){
-    new google.translate.TranslateElement({pageLanguage:'en',includedLanguages:'ko,en',layout:google.translate.TranslateElement.InlineLayout.SIMPLE,autoDisplay:false},'gt-mount');
-    var sel=document.querySelector('#gt-mount .goog-te-combo');
-    if(sel){var o=document.createElement('option');o.value='ko';o.text='한국어';sel.add(o,sel.options[0]);}
-  };
-  document.body.appendChild(g);
-})();
-</script>
-
+<footer class="colophon">
+  <div class="colophon-in">
+    <p class="wordmark-sm">The AI Brief</p>
+    <p>HackerNews · arXiv · GitHub 공개 API에서 키 없이 모아 매일 아침(KST 07시대) 자동 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
+    
+    <p class="colophon-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드</a></p>
+  </div>
+</footer>
 </body>
 </html>
