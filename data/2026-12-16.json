@@ -1,6 +1,6 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T15:51:37+09:00",
+  "generated_at": "2026-12-16T18:51:51+09:00",
   "topics": [
     "AI agents",
     "LLM reasoning",
@@ -36,8 +36,8 @@
       "title": "Ask HN: How do I stop getting dumber",
       "url": "https://news.ycombinator.com/item?id=50906074",
       "source": "HackerNews",
-      "points": 601,
-      "comments": 430,
+      "points": 612,
+      "comments": 441,
       "author": "akapadia4",
       "date": "2026-12-15",
       "desc": "",
@@ -47,8 +47,8 @@
       "title": "Brazil's Nubank will provide an MCP server for AI agents",
       "url": "https://nu-mcp.nubank.com.br/?lang=en",
       "source": "HackerNews",
-      "points": 127,
-      "comments": 61,
+      "points": 128,
+      "comments": 64,
       "author": "vilasa",
       "date": "2026-12-15",
       "desc": "",
@@ -58,8 +58,8 @@
       "title": "Show HN: Dedalus Machines – Putting the E back in EC2",
       "url": "https://news.ycombinator.com/item?id=50905886",
       "source": "HackerNews",
-      "points": 117,
-      "comments": 54,
+      "points": 122,
+      "comments": 55,
       "author": "windsor",
       "date": "2026-12-15",
       "desc": "",
@@ -80,7 +80,7 @@
       "title": "Launch HN: AgentJam (YC W25) – Allow your agent to speak to any agent on the web",
       "url": "https://news.ycombinator.com/item?id=50891739",
       "source": "HackerNews",
-      "points": 82,
+      "points": 83,
       "comments": 45,
       "author": "4architmehta",
       "date": "2026-12-14",
@@ -159,7 +159,7 @@
       "title": "wrong-nebula/sculta",
       "url": "https://github.com/wrong-nebula/sculta",
       "source": "GitHub",
-      "stars": 28814,
+      "stars": 29118,
       "language": "Rust",
       "desc": "A 1.2 MB pure-Rust 3D modeling engine for AI agents, an independent alternative to headless Blender: B-rep modeling, CLI, and MCP server"
     },
@@ -167,7 +167,7 @@
       "title": "clipy-recorder/clipy",
       "url": "https://github.com/clipy-recorder/clipy",
       "source": "GitHub",
-      "stars": 3985,
+      "stars": 3988,
       "language": "Rust",
       "desc": "Open-source, AI-native screen recorder. Record your screen and talk; AI agents like Claude Code, Codex and Cursor get the transcript, key moments and screenshots."
     },
@@ -175,7 +175,7 @@
       "title": "sai2fast/zword",
       "url": "https://github.com/sai2fast/zword",
       "source": "GitHub",
-      "stars": 3108,
+      "stars": 3114,
       "language": "Rust",
       "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
     },
@@ -183,7 +183,7 @@
       "title": "PopostAI/popost",
       "url": "https://github.com/PopostAI/popost",
       "source": "GitHub",
-      "stars": 1602,
+      "stars": 1816,
       "language": "HTML",
       "desc": "Remake viral videos and image posts with AI agents. Turn links from 10+ platforms, including TikTok, Instagram, and YouTube, into editable projects. 200+ templates and support for 20+ agents including Codex and Claude Code. Free to run locally."
     },
@@ -191,7 +191,7 @@
       "title": "future-agi/omega",
       "url": "https://github.com/future-agi/omega",
       "source": "GitHub",
-      "stars": 986,
+      "stars": 1062,
       "language": "TypeScript",
       "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
     },
@@ -199,7 +199,7 @@
       "title": "andrewngcanton-gif/MCP-SuperAssistant-G",
       "url": "https://github.com/andrewngcanton-gif/MCP-SuperAssistant-G",
       "source": "GitHub",
-      "stars": 908,
+      "stars": 911,
       "language": "TypeScript",
       "desc": "Turn Gemini Web & Google AI Studio into a local coding agent via MCP — read/edit local projects, run commands, and loop tool calls automatically. Enhanced MCP SuperAssistant fork with WebCodex & RTK support."
     },
@@ -215,7 +215,7 @@
       "title": "fahniazz/claude-shorts-skills",
       "url": "https://github.com/fahniazz/claude-shorts-skills",
       "source": "GitHub",
-      "stars": 791,
+      "stars": 795,
       "language": "TypeScript",
       "desc": "Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator."
     }
