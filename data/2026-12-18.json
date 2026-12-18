@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T10:30:24+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 3,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 3
+    }
+  ],
+  "trending": [
+    {
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "source": "HackerNews",
+      "points": 29,
+      "comments": 12,
+      "author": "sidharthkmenon",
+      "date": "2026-12-17",
+      "desc": "",
+      "summary_ko": "YC W26의 Whiteboard는 1만 줄 PR을 자동 리뷰해 개발 생산성을 높인다."
+    },
+    {
+      "title": "Evaluating AI agents on open-ended computer architecture design",
+      "url": "https://arxiv.org/abs/2612.21142",
+      "source": "HackerNews",
+      "points": 25,
+      "comments": 3,
+      "author": "wangbr145",
+      "date": "2026-12-16",
+      "desc": "",
+      "summary_ko": "AI 에이전트를 개방형 컴퓨터 아키텍처 설계 과제로 평가해 설계 자동화 가능성을 검증한다."
+    },
+    {
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://www.impulselabs.ai/",
+      "source": "HackerNews",
+      "points": 22,
+      "comments": 3,
+      "author": "ecballer17",
+      "date": "2026-12-17",
+      "desc": "",
+      "summary_ko": "MLE‑bench 1위 ML 엔지니어 에이전트로 모델 개발 전 과정을 자동화한다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Unit Tests for Circuit Boards: Closing the Feedback Loop for AI Hardware Design",
+      "url": "https://arxiv.org/pdf/2612.27211v1",
+      "source": "ArXiv",
+      "authors": "Ruirong Huang, Zhe Ou, Jienan Chen",
+      "date": "2026-12-16",
+      "desc": "AI agents can design circuit boards, but they have no unit tests to check their own edits. Design-rule checks cover only the fabricator's geometry rules, not the limits in each part's datasheet, so violations of those limits surface weeks later on a built board. We present PCBUni"
+    },
+    {
+      "title": "Object-side Representation Engineering: Social Representations and their Function in Large Language Models",
+      "url": "https://arxiv.org/pdf/2612.27167v1",
+      "source": "ArXiv",
+      "authors": "Jiaxing Wu, Wenqi Zhang, Yucheng Wang",
+      "date": "2026-12-16",
+      "desc": "Large language models increasingly interact with humans and other AI agents, raising concerns for multi-agent safety. Yet little is known about how they internally represent their social counterparts and how such representations shape their behavior. We study social representatio"
+    },
+    {
+      "title": "CyberMaze: Automatically Crafting Multi-Host CTF Scenarios for AI Agents",
+      "url": "https://arxiv.org/pdf/2612.27096v1",
+      "source": "ArXiv",
+      "authors": "Giovanni Dettori, Matteo Boffa, Danilo Giordano",
+      "date": "2026-12-16",
+      "desc": "Single-target benchmarks offer limited insight into how LLM-based penetration testing agents combine exploration and exploitation across hosts. We present CyberMaze, a framework that automatically converts existing vulnerable environments into reusable capture-the-flag (CTF) chal"
+    },
+    {
+      "title": "Nobody Reads the Code Anymore. Time for Software Engineering!",
+      "url": "https://arxiv.org/pdf/2612.26924v1",
+      "source": "ArXiv",
+      "authors": "Giuseppe Destefanis, Daniel Graziotin",
+      "date": "2026-12-16",
+      "desc": "Nobody reads the code anymore, or soon nobody will. AI agents write it, other agents review it, and in a growing number of teams it ships without a person reading the diff. Researchers and practitioners respond by adapting code review, governance, and quality control so that a pe"
+    },
+    {
+      "title": "ACES: Specializing Query Engines with AI Agents under Assumption Contracts",
+      "url": "https://arxiv.org/pdf/2612.26905v1",
+      "source": "ArXiv",
+      "authors": "Chenyang Zhang, Baotong Lu, Ruize Tang",
+      "date": "2026-12-16",
+      "desc": "LLM coding agents have made it practical to generate fast workload-specialized query engines without high-cost manual engineering. Yet existing approaches leave assumptions implicit and blindly trust the agent to decide them, leading to over-specialization that risks correctness "
+    },
+    {
+      "title": "Control Protocols for Mitigating Covert Malicious Fine-tuning Attacks from Internally Deployed Agents",
+      "url": "https://arxiv.org/pdf/2612.26858v1",
+      "source": "ArXiv",
+      "authors": "Titus Buckworth, Yulia Volkova, Raja Mehta Moreno",
+      "date": "2026-12-16",
+      "desc": "Frontier AI agents are being internally deployed at AI companies to automate AI R&amp;D. Malicious developers, or misaligned agents, could sabotage internal AI R&amp;D to achieve their own ends. We study covert malicious fine-tuning (CMFT) attacks, such as inserting backdoors or "
+    },
+    {
+      "title": "Towards a medical world model: architecture, roadmap and endgame",
+      "url": "https://arxiv.org/pdf/2612.26808v1",
+      "source": "ArXiv",
+      "authors": "Xiaofan Zhang, Hongsheng Li, Qi Dou",
+      "date": "2026-12-16",
+      "desc": "Artificial intelligence (AI) systems can now interpret medical images, take a patient history through dialogue and, increasingly, act as agents. To learn from the consequences of their actions, these agents need an environment that can simulate those consequences. Patient care of"
+    },
+    {
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "url": "https://arxiv.org/pdf/2612.26529v1",
+      "source": "ArXiv",
+      "authors": "Vadim Liventsev, Arseny Kravchenko, Joey Orlando",
+      "date": "2026-12-16",
+      "desc": "Well over a hundred benchmarks now claim to evaluate safety, security, or guardrails for AI agents, yet system rankings across them show essentially no agreement (Kendall's $W=0.10$, $p=0.94$) and nearly every new defense paper still invents its own suite. We argue that these sym"
+    }
+  ],
+  "tools": [
+    {
+      "title": "gameautoresearch/gameautoresearch.github.io",
+      "url": "https://github.com/gameautoresearch/gameautoresearch.github.io",
+      "source": "GitHub",
+      "stars": 512,
+      "language": "Python",
+      "desc": "Game Autoresearch Bench measures how well AI agents train game-playing policies under a compute budget."
+    },
+    {
+      "title": "Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit",
+      "source": "GitHub",
+      "stars": 490,
+      "language": "Python",
+      "desc": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only."
+    },
+    {
+      "title": "mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase",
+      "source": "GitHub",
+      "stars": 480,
+      "language": "TypeScript",
+      "desc": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context."
+    },
+    {
+      "title": "PostHog/tastelab",
+      "url": "https://github.com/PostHog/tastelab",
+      "source": "GitHub",
+      "stars": 467,
+      "language": "Rust",
+      "desc": "Interactive design, motion, and UI copy calibration server for humans and AI coding agents"
+    },
+    {
+      "title": "om-ai-lab/VLX-Decide",
+      "url": "https://github.com/om-ai-lab/VLX-Decide",
+      "source": "GitHub",
+      "stars": 310,
+      "language": "Python",
+      "desc": "A robust decision model for multimodal agents with MoR"
+    },
+    {
+      "title": "dualverse-ai/pocketrl",
+      "url": "https://github.com/dualverse-ai/pocketrl",
+      "source": "GitHub",
+      "stars": 142,
+      "language": "Python",
+      "desc": "Train LLMs with RLVR cheaply: 7B RL on one RTX 5090, 27B on four."
+    },
+    {
+      "title": "uclanlp/Awesome-Visual-Tool-Use-Agent",
+      "url": "https://github.com/uclanlp/Awesome-Visual-Tool-Use-Agent",
+      "source": "GitHub",
+      "stars": 51,
+      "language": "Python",
+      "desc": "Paper list of visual tool-use agents: multimodal models that act on images, videos, screens, and the web through tools"
+    },
+    {
+      "title": "uanu2002/TT-RSI",
+      "url": "https://github.com/uanu2002/TT-RSI",
+      "source": "GitHub",
+      "stars": 45,
+      "language": "Python",
+      "desc": "Official repo for \"Beyond Self-Consistency: Recursive Self-Improvement at Test Time\" (TT-RSI)"
+    }
+  ]
+}
