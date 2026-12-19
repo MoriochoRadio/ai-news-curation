@@ -1,0 +1,200 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T10:22:31+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 2,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 2
+    }
+  ],
+  "trending": [
+    {
+      "title": "Show HN: Whiteboard (YC W26) – code review for the 10k-line PR",
+      "url": "https://whiteboard.build/",
+      "source": "HackerNews",
+      "points": 61,
+      "comments": 30,
+      "author": "sidharthkmenon",
+      "date": "2026-12-17",
+      "desc": "",
+      "summary_ko": "YC W26의 Whiteboard은 1만 줄 규모 PR을 효율적으로 리뷰해 대규모 코드 변경의 품질과 속도를 높인다."
+    },
+    {
+      "title": "Show HN: We built an ML engineer agent that topped OpenAI's MLE-bench",
+      "url": "https://www.impulselabs.ai/",
+      "source": "HackerNews",
+      "points": 31,
+      "comments": 3,
+      "author": "ecballer17",
+      "date": "2026-12-17",
+      "desc": "",
+      "summary_ko": "자체 개발한 ML 엔지니어 에이전트가 OpenAI MLE‑bench에서 1위를 차지해 머신러닝 파이프라인 자동화의 새 기준을 제시한다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "https://arxiv.org/pdf/2612.29424v1",
+      "source": "ArXiv",
+      "authors": "Qingle Liu, Chunyu Liu, Wenyi Li",
+      "date": "2026-12-17",
+      "desc": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies"
+    },
+    {
+      "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+      "url": "https://arxiv.org/pdf/2612.29306v1",
+      "source": "ArXiv",
+      "authors": "Alan Zhu, Joseph E. Gonzalez",
+      "date": "2026-12-17",
+      "desc": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. W"
+    },
+    {
+      "title": "Coordinating AI Agent Emergency Shutdowns",
+      "url": "https://arxiv.org/pdf/2612.29291v1",
+      "source": "ArXiv",
+      "authors": "Leon Staufer, Sam Boger, Oskar Galeev",
+      "date": "2026-12-17",
+      "desc": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have "
+    },
+    {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/pdf/2612.28743v1",
+      "source": "ArXiv",
+      "authors": "Jörg Frochte",
+      "date": "2026-12-17",
+      "desc": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judg"
+    },
+    {
+      "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+      "url": "https://arxiv.org/pdf/2612.28362v1",
+      "source": "ArXiv",
+      "authors": "Oğuzhan Ersoy",
+      "date": "2026-12-17",
+      "desc": "AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered via prompts or external"
+    },
+    {
+      "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+      "url": "https://arxiv.org/pdf/2612.28265v1",
+      "source": "ArXiv",
+      "authors": "Jingchen Nie, Ningyue Wang, Rongjin Zheng",
+      "date": "2026-12-17",
+      "desc": "How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to reproduce, while simulation requires accurate predictions of object responses to new actions. Our key insight is that object dyna"
+    },
+    {
+      "title": "Religion-like dynamics can emerge in toy models of AI agent collectives",
+      "url": "https://arxiv.org/pdf/2612.28195v1",
+      "source": "ArXiv",
+      "authors": "Joshua Z. Stadlan",
+      "date": "2026-12-17",
+      "desc": "Religion has shaped how humans organize, value, fight, self-regulate, and govern. Might some features of religion emerge in collectives of AI agents? We look to the behavioral and social sciences of religion and decision-making to motivate three illustrative models of AI agents o"
+    },
+    {
+      "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+      "url": "https://arxiv.org/pdf/2612.28098v1",
+      "source": "ArXiv",
+      "authors": "Pranav Guruprasad, Arushi Jain, Sean Rivera",
+      "date": "2026-12-17",
+      "desc": "Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but also how they interpret observations, execute actions, and respond to changing environmental states. We develop a mechanism-rich maze substrate to probe multi-"
+    }
+  ],
+  "tools": [
+    {
+      "title": "ThreatDefence/agentic-attack-detections",
+      "url": "https://github.com/ThreatDefence/agentic-attack-detections",
+      "source": "GitHub",
+      "stars": 2286,
+      "language": "Python",
+      "desc": "Detection rules, IOCs and randomized cloud decoys for AI agent attack frameworks: ARTEX, Cairn, PentAGI, HexStrike, CyberStrikeAI, Strix, Hermes Agent, Agent Zero, RedAmon, Xalgorix, Pentest Swarm AI. KQL for Sentinel and Defender XDR, Sigma, Suricata, Zeek, YARA, Splunk, Elastic, STIX 2.1. Decoys span Entra ID, M365, Azure and AWS."
+    },
+    {
+      "title": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "source": "GitHub",
+      "stars": 1283,
+      "language": "Rust",
+      "desc": "Find the holes before someone else does. A security reviewer for your code and your AI agent: 110 rules · 9 languages · 15 lockfile formats · MCP server, Claude Code plugin and GitHub Action. 100% Rust."
+    },
+    {
+      "title": "huizhi-ai/AI-IAM",
+      "url": "https://github.com/huizhi-ai/AI-IAM",
+      "source": "GitHub",
+      "stars": 754,
+      "language": "Java",
+      "desc": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)"
+    },
+    {
+      "title": "Developing-Gamer/agent-sim",
+      "url": "https://github.com/Developing-Gamer/agent-sim",
+      "source": "GitHub",
+      "stars": 737,
+      "language": "Rust",
+      "desc": "MacOS & iOS simulators for AI agents, on Linux VMs (No GPU)."
+    },
+    {
+      "title": "meka-im/google-trends-for-agent",
+      "url": "https://github.com/meka-im/google-trends-for-agent",
+      "source": "GitHub",
+      "stars": 689,
+      "language": "TypeScript",
+      "desc": "Open-source (MIT) pytrends alternative for AI agents, CLI & MCP — calibrated daily search volume via 59 Google Ads anchors"
+    },
+    {
+      "title": "igorsyrbu/openboard",
+      "url": "https://github.com/igorsyrbu/openboard",
+      "source": "GitHub",
+      "stars": 575,
+      "language": "Rust",
+      "desc": "A modern local-first project manager for Mac, Windows, and Linux, with a CLI and MCP server for AI agents."
+    },
+    {
+      "title": "agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust",
+      "source": "GitHub",
+      "stars": 567,
+      "language": "Rust",
+      "desc": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting."
+    },
+    {
+      "title": "xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb",
+      "source": "GitHub",
+      "stars": 520,
+      "language": "TypeScript",
+      "desc": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker."
+    }
+  ]
+}
