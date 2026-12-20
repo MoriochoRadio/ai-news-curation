@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>12월 20일 일요일 · 제82호 — The AI Brief</title>
+<meta name="description" content="2026년 12월 20일 AI 브리프 — 트렌딩 2 · 논문 8 · 오픈소스 8" />
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+<meta name="theme-color" content="#131316" media="(prefers-color-scheme: dark)" />
+<meta property="og:title" content="12월 20일 일요일 · 제82호 — The AI Brief" />
+<meta property="og:description" content="2026년 12월 20일 AI 브리프 — 트렌딩 2 · 논문 8 · 오픈소스 8" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2318181b'/%3E%3Cpath d='M8 10h16M8 16h11M8 22h7' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
+<script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../assets/style.css?v=3" />
+<script src="../assets/site.js?v=3" defer></script>
+</head>
+<body class="page-issue">
+<a class="skip" href="#contents">본문으로 건너뛰기</a>
+
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect width="20" height="20" rx="5"/><path d="M5 6.5h10M5 10h7M5 13.5h4"/></svg><span translate="no">The AI Brief</span></a>
+    <nav class="topnav" aria-label="사이트">
+      <a href="../index.html" aria-current="page">오늘 호</a>
+      <a href="../archive.html">지난 호</a>
+    </nav>
+    <div class="tools" role="search">
+      <label class="search">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7.5"/><path d="m21 21-4.3-4.3"/></svg>
+        <span class="sr-only">검색</span>
+        <input id="siteSearch" type="search" placeholder="이 호에서 찾기" autocomplete="off" enterkeyhint="search" />
+        <kbd class="kbd" aria-hidden="true">/</kbd>
+      </label>
+    </div>
+    <button class="icon-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><span class="tb-label sr-only">어둡게</span></button>
+  </div>
+</header>
+
+<div class="layout">
+  
+  <aside class="rail">
+    <nav class="toc" aria-labelledby="toc-h">
+      <p class="rail-h" id="toc-h">이 호의 차례</p>
+      <ol class="toc-groups">
+        <li class="toc-g">
+          <a class="toc-sec" href="#trending" data-spy="trending"><i class="src src-trending" aria-hidden="true"></i>트렌딩<span class="n tnum">2</span></a>
+          <ol class="toc-items"><li><a href="#trending-1" data-spy="trending-1"><span>Google releases an open-source tool that reduces coding agent token usage</span></a></li><li><a href="#trending-2" data-spy="trending-2"><span>U.S. Bankers &#x27;Rattled&#x27; by Wave of AI-Agent-Powered, Self-Directing Cyberattacks</span></a></li></ol>
+        </li>
+        <li class="toc-g">
+          <a class="toc-sec" href="#papers" data-spy="papers"><i class="src src-papers" aria-hidden="true"></i>논문<span class="n tnum">8</span></a>
+          <ol class="toc-items"><li><a href="#papers-1" data-spy="papers-1"><span>FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation</span></a></li><li><a href="#papers-2" data-spy="papers-2"><span>PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?</span></a></li><li><a href="#papers-3" data-spy="papers-3"><span>Coordinating AI Agent Emergency Shutdowns</span></a></li><li><a href="#papers-4" data-spy="papers-4"><span>What Should Students of Machine Learning Still Learn?</span></a></li><li><a href="#papers-5" data-spy="papers-5"><span>Hidden Malicious Behaviors in Intent-to-Transaction Agents</span></a></li><li><a href="#papers-6" data-spy="papers-6"><span>Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation</span></a></li><li><a href="#papers-7" data-spy="papers-7"><span>Religion-like dynamics can emerge in toy models of AI agent collectives</span></a></li><li><a href="#papers-8" data-spy="papers-8"><span>Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task</span></a></li></ol>
+        </li>
+        <li class="toc-g">
+          <a class="toc-sec" href="#tools" data-spy="tools"><i class="src src-tools" aria-hidden="true"></i>오픈소스<span class="n tnum">8</span></a>
+          <ol class="toc-items"><li><a href="#tools-1" data-spy="tools-1"><span>Bndrwe/bob</span></a></li><li><a href="#tools-2" data-spy="tools-2"><span>51bodila/awesome-chatgpt-trading</span></a></li><li><a href="#tools-3" data-spy="tools-3"><span>lumtekvn/lumreels</span></a></li><li><a href="#tools-4" data-spy="tools-4"><span>rustyardorg/rustyard</span></a></li><li><a href="#tools-5" data-spy="tools-5"><span>hridaya423/kelvin</span></a></li><li><a href="#tools-6" data-spy="tools-6"><span>mbzuai-oryx/LoopedWSP</span></a></li><li><a href="#tools-7" data-spy="tools-7"><span>bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide</span></a></li><li><a href="#tools-8" data-spy="tools-8"><span>fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide</span></a></li></ol>
+        </li>
+      </ol>
+    </nav>
+  </aside>
+  <main id="contents" class="main">
+  
+  <header class="issue-head">
+    <h1><span class="tnum">12월 20일</span> 일요일</h1>
+    <p class="issue-meta"><span><span class="tnum">2026</span>년 제<span class="tnum">82</span>호</span><span>모두 <span class="tnum">18</span>건</span></p>
+    <nav class="days" aria-label="날짜별 호">
+      <a class="day-arrow" rel="prev" href="../issues/2026-12-19.html" aria-label="이전 호 12월 19일"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></a>
+      <ol class="day-list"><li><a class="day is-far" href="../issues/2026-12-14.html" aria-label="12월 14일 월요일, 제77호"><span class="day-wd">월</span><span class="day-n tnum">14</span></a></li><li><span class="day is-far is-empty" title="이날은 발행하지 않았습니다"><span class="day-wd">화</span><span class="day-n tnum">15</span><span class="sr-only">, 발행 안 함</span></span></li><li><a class="day" href="../issues/2026-12-16.html" aria-label="12월 16일 수요일, 제78호"><span class="day-wd">수</span><span class="day-n tnum">16</span></a></li><li><a class="day" href="../issues/2026-12-17.html" aria-label="12월 17일 목요일, 제79호"><span class="day-wd">목</span><span class="day-n tnum">17</span></a></li><li><a class="day" href="../issues/2026-12-18.html" aria-label="12월 18일 금요일, 제80호"><span class="day-wd">금</span><span class="day-n tnum">18</span></a></li><li><a class="day" href="../issues/2026-12-19.html" aria-label="12월 19일 토요일, 제81호"><span class="day-wd">토</span><span class="day-n tnum">19</span></a></li><li><a class="day is-current" href="../issues/2026-12-20.html" aria-current="page" aria-label="12월 20일 일요일, 지금 보는 호"><span class="day-wd">일</span><span class="day-n tnum">20</span></a></li></ol>
+      <span class="day-arrow is-off" aria-hidden="true"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></span>
+    </nav>
+    <div class="translate"><span class="translate-label">페이지 번역</span><div id="gt-mount" class="gt"></div></div>
+  </header>
+  <nav class="sec-tabs" aria-label="섹션 바로가기"><a href="#trending" data-spy="trending">트렌딩<span class="n tnum">2</span></a><a href="#papers" data-spy="papers">논문<span class="n tnum">8</span></a><a href="#tools" data-spy="tools">오픈소스<span class="n tnum">8</span></a></nav>
+  <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
+  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 목록으로 돌아갑니다.</p>
+  
+  <section class="sec" id="trending" aria-labelledby="trending-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="trending-h"><i class="src src-trending" aria-hidden="true"></i>트렌딩</h2>
+      <p class="sec-src"><span translate="no">HackerNews</span>에서 <span class="tnum">2</span>건</p>
+      <p class="sec-note">모든 글에 한국어 한 줄 요약을 붙였습니다.</p>
+    </header>
+    <ol class="items">
+      <li class="item" id="trending-1" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner" target="_blank" rel="noopener">Google releases an open-source tool that reduces coding agent token usage<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-ko" lang="ko">구글이 코딩 에이전트 토큰 사용을 획기적으로 줄이는 오픈소스 도구를 공개해, 개발 비용 절감과 AI 코딩 효율성을 높였다.</p>
+        <p class="item-meta"><span><span class="dom" translate="no">cloud.google.com</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg><span class="tnum">95</span><span class="sr-only">점</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="sr-only">댓글 </span><span class="tnum">27</span></span><span><span class="tnum">12.19</span> 게시</span></p>
+      </li>
+      <li class="item" id="trending-2" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089" target="_blank" rel="noopener">U.S. Bankers &#x27;Rattled&#x27; by Wave of AI-Agent-Powered, Self-Directing Cyberattacks<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-ko" lang="ko">미국 은행원들이 AI에 자율적으로 공격하는 사이버 위협에 흔들리며, 금융 보안 취약점이 현실화돼 업계 전반에 경각심이 확산되고 있다.</p>
+        <p class="item-meta"><span><span class="dom" translate="no">gizmodo.com</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg><span class="tnum">15</span><span class="sr-only">점</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="sr-only">댓글 </span><span class="tnum">5</span></span><span><span class="tnum">12.19</span> 게시</span></p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="papers" aria-labelledby="papers-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="papers-h"><i class="src src-papers" aria-hidden="true"></i>논문</h2>
+      <p class="sec-src"><span translate="no">arXiv</span>에서 <span class="tnum">8</span>건</p>
+      
+    </header>
+    <ol class="items">
+      <li class="item" id="papers-1" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2612.29424v1" target="_blank" rel="noopener">FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Qingle Liu, Chunyu Liu, Wenyi Li</p><p class="item-abs" lang="en">Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">12.17</span></span></p>
+      </li>
+      <li class="item" id="papers-2" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2612.29306v1" target="_blank" rel="noopener">PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Alan Zhu, Joseph E. Gonzalez</p><p class="item-abs" lang="en">LM agents will soon be tasked with advancing their user&#x27;s interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">12.17</span></span></p>
+      </li>
+      <li class="item" id="papers-3" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2612.29291v1" target="_blank" rel="noopener">Coordinating AI Agent Emergency Shutdowns<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Leon Staufer, Sam Boger, Oskar Galeev</p><p class="item-abs" lang="en">AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent&#x27;s activity. To enable such intervention…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">12.17</span></span></p>
+      </li>
+      <li class="item" id="papers-4" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2612.28743v1" target="_blank" rel="noopener">What Should Students of Machine Learning Still Learn?<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Jörg Frochte</p><p class="item-abs" lang="en">Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">12.17</span></span></p>
+      </li>
+      <li class="item" id="papers-5" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2612.28362v1" target="_blank" rel="noopener">Hidden Malicious Behaviors in Intent-to-Transaction Agents<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Oğuzhan Ersoy</p><p class="item-abs" lang="en">AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">12.17</span></span></p>
+      </li>
+      <li class="item" id="papers-6" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2612.28265v1" target="_blank" rel="noopener">Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Jingchen Nie, Ningyue Wang, Rongjin Zheng</p><p class="item-abs" lang="en">How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to reproduce, while simulation requires accurate predictions of object responses to new actions. Our key…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">12.17</span></span></p>
+      </li>
+      <li class="item" id="papers-7" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2612.28195v1" target="_blank" rel="noopener">Religion-like dynamics can emerge in toy models of AI agent collectives<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Joshua Z. Stadlan</p><p class="item-abs" lang="en">Religion has shaped how humans organize, value, fight, self-regulate, and govern. Might some features of religion emerge in collectives of AI agents? We look to the behavioral and social sciences of religion and decision-making to motivate three illustrative…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">12.17</span></span></p>
+      </li>
+      <li class="item" id="papers-8" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2612.28098v1" target="_blank" rel="noopener">Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task<span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-authors" lang="en">Pranav Guruprasad, Arushi Jain, Sean Rivera</p><p class="item-abs" lang="en">Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but also how they interpret observations, execute actions, and respond to changing environmental states. We develop a mechanism-rich maze…</p>
+        <p class="item-meta"><span>제출 <span class="tnum">12.17</span></span></p>
+      </li>
+    </ol>
+  </section>
+  <section class="sec" id="tools" aria-labelledby="tools-h" data-search-group>
+    <header class="sec-head">
+      <h2 id="tools-h"><i class="src src-tools" aria-hidden="true"></i>오픈소스</h2>
+      <p class="sec-src"><span translate="no">GitHub</span>에서 <span class="tnum">8</span>건</p>
+      
+    </header>
+    <ol class="items">
+      <li class="item" id="tools-1" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener"><span translate="no"><span class="owner">Bndrwe/</span>bob</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">3D modeling, lighting and path tracing for AI agents. One 1.08 MB file, no dependencies.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">1.2k</span></span></p>
+      </li>
+      <li class="item" id="tools-2" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/51bodila/awesome-chatgpt-trading" target="_blank" rel="noopener"><span translate="no"><span class="owner">51bodila/</span>awesome-chatgpt-trading</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">1.2k</span></span></p>
+      </li>
+      <li class="item" id="tools-3" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/lumtekvn/lumreels" target="_blank" rel="noopener"><span translate="no"><span class="owner">lumtekvn/</span>lumreels</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Text to vertical video in 160+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. Edit your own footage, auto b-roll, long video to reels. MCP, CLI and REST for AI agents.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#f1e05a" aria-hidden="true"></i><span translate="no">JavaScript</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">953</span></span></p>
+      </li>
+      <li class="item" id="tools-4" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/rustyardorg/rustyard" target="_blank" rel="noopener"><span translate="no"><span class="owner">rustyardorg/</span>rustyard</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#dea584" aria-hidden="true"></i><span translate="no">Rust</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">663</span></span></p>
+      </li>
+      <li class="item" id="tools-5" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/hridaya423/kelvin" target="_blank" rel="noopener"><span translate="no"><span class="owner">hridaya423/</span>kelvin</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">PCB design, reimagined. A free, open-source PCB design tool in Rust that opens and saves KiCad 10 projects, with an MCP server for AI agents.</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#dea584" aria-hidden="true"></i><span translate="no">Rust</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">540</span></span></p>
+      </li>
+      <li class="item" id="tools-6" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/mbzuai-oryx/LoopedWSP" target="_blank" rel="noopener"><span translate="no"><span class="owner">mbzuai-oryx/</span>LoopedWSP</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning</p>
+        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">158</span></span></p>
+      </li>
+      <li class="item" id="tools-7" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/bortburrito-cyber/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide" target="_blank" rel="noopener"><span translate="no"><span class="owner">bortburrito-cyber/</span>coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Alibaba unveiled its multimodal video generation model HappyWan and high-speed HappyWan Prime (Dec 12–14, 2026)—see how AI video creators, short-drama studios, and ad agencies cap credit-pack spend across global video engines with CoreGold.</p>
+        <p class="item-meta"><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">50</span></span></p>
+      </li>
+      <li class="item" id="tools-8" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/fgsdg7590-sys/coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide" target="_blank" rel="noopener"><span translate="no"><span class="owner">fgsdg7590-sys/</span>coregold-usdt-vcc-alibaba-happywan-prime-ai-video-rendering-studio-billing-guide</span><span class="sr-only"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en">Alibaba unveiled its multimodal video generation model HappyWan and high-speed HappyWan Prime (Dec 12–14, 2026)—see how AI video creators, short-drama studios, and ad agencies cap credit-pack spend across global video engines with CoreGold.</p>
+        <p class="item-meta"><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">43</span></span></p>
+      </li>
+    </ol>
+  </section>
+  <p class="topics">이 호가 살펴본 주제: AI 에이전트, LLM 추론, 멀티모달 모델, 오픈소스 AI, AI 도구의 Rust, AI 안전성</p>
+  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-12-19.html"><span class="pg-k">이전 호</span><span class="pg-d">12월 19일 토요일 <span class="pg-n">제81호</span></span></a><span class="pg pg-none pg-next">가장 최신 호입니다</span></nav>
+  
+  </main>
+</div>
+
+<footer class="site-foot">
+  <div class="foot-in">
+    <p class="foot-brand" translate="no">The AI Brief</p>
+    <p>HackerNews, arXiv, GitHub 공개 API에서 키 없이 모아 매일 아침(KST 7시대) 자동으로 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
+    
+    <p class="foot-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드<span class="sr-only"> (새 창)</span></a></p>
+  </div>
+</footer>
+</body>
+</html>
