@@ -1,0 +1,205 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T10:19:42+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 2,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+  "summary_attempts": [
+    {
+      "model": "google/gemma-4-31b-it:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "google/gemma-4-26b-a4b-it:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "error",
+      "status": 400
+    },
+    {
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "n": 2
+    }
+  ],
+  "trending": [
+    {
+      "title": "Google releases an open-source tool that reduces coding agent token usage",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+      "source": "HackerNews",
+      "points": 113,
+      "comments": 31,
+      "author": "preethamrangu",
+      "date": "2026-12-19",
+      "desc": "",
+      "summary_ko": "Google, 코딩 에이전트 토큰 사용량을 크게 줄이는 오픈소스 툴 출시, 개발 효율과 비용 절감에 기여."
+    },
+    {
+      "title": "U.S. Bankers 'Rattled' by Wave of AI-Agent-Powered, Self-Directing Cyberattacks",
+      "url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089",
+      "source": "HackerNews",
+      "points": 15,
+      "comments": 5,
+      "author": "extasetoi12",
+      "date": "2026-12-19",
+      "desc": "",
+      "summary_ko": "U.S. 뱅크, AI 에이전트 사이버 공격이 자동으로 발생해 보안에 큰 위협으로 대두."
+    }
+  ],
+  "papers": [
+    {
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "url": "https://arxiv.org/pdf/2612.29424v1",
+      "source": "ArXiv",
+      "authors": "Qingle Liu, Chunyu Liu, Wenyi Li",
+      "date": "2026-12-17",
+      "desc": "Real-world video production requires an agent to close the entire loop: comprehend raw multimodal footage, plan cuts, invoke code or editing tools, and render a finished video. Existing benchmarks, however, isolate visual subtasks, short-clip diffusion edits, or text-only proxies"
+    },
+    {
+      "title": "PluribusBench: Can AI Agents Competently Represent Your Interests in Multi-Party Negotiations?",
+      "url": "https://arxiv.org/pdf/2612.29306v1",
+      "source": "ArXiv",
+      "authors": "Alan Zhu, Joseph E. Gonzalez",
+      "date": "2026-12-17",
+      "desc": "LM agents will soon be tasked with advancing their user's interests against those of others, such as in scheduling, sales, or even diplomacy. However, most existing evaluations of agents in mixed-motive environments focus on collective outcomes or involve at most a few parties. W"
+    },
+    {
+      "title": "Coordinating AI Agent Emergency Shutdowns",
+      "url": "https://arxiv.org/pdf/2612.29291v1",
+      "source": "ArXiv",
+      "authors": "Leon Staufer, Sam Boger, Oskar Galeev",
+      "date": "2026-12-17",
+      "desc": "AI agents have been implicated in a growing number of incidents involving sequences of unsanctioned actions occurring over hours or days. An emergency shutdown can limit ongoing harm by stopping or restricting an agent's activity. To enable such intervention, some lawmakers have "
+    },
+    {
+      "title": "What Should Students of Machine Learning Still Learn?",
+      "url": "https://arxiv.org/pdf/2612.28743v1",
+      "source": "ArXiv",
+      "authors": "Jörg Frochte",
+      "date": "2026-12-17",
+      "desc": "Introductory courses in machine learning were designed for a time in which students applied, and in part implemented, methods themselves. Since 2025, AI agents can carry out this work on their own. We argue that understanding stays, producing shrinks and judging grows, where judg"
+    },
+    {
+      "title": "Hidden Malicious Behaviors in Intent-to-Transaction Agents",
+      "url": "https://arxiv.org/pdf/2612.28362v1",
+      "source": "ArXiv",
+      "authors": "Oğuzhan Ersoy",
+      "date": "2026-12-17",
+      "desc": "AI agents are increasingly used to translate natural-language instructions into on-chain actions, allowing model outputs to influence financially consequential state transitions. Existing work largely addresses transaction reliability and attacks delivered via prompts or external"
+    },
+    {
+      "title": "Act, Observe, Evolve: Dynamics-Grounded Real2Sim2Real for Adaptive Deformable Manipulation",
+      "url": "https://arxiv.org/pdf/2612.28265v1",
+      "source": "ArXiv",
+      "authors": "Jingchen Nie, Ningyue Wang, Rongjin Zheng",
+      "date": "2026-12-17",
+      "desc": "How can robots learn to manipulate complex deformable objects through scalable physical experimentation? Real-world trials are costly and difficult to reproduce, while simulation requires accurate predictions of object responses to new actions. Our key insight is that object dyna"
+    },
+    {
+      "title": "Religion-like dynamics can emerge in toy models of AI agent collectives",
+      "url": "https://arxiv.org/pdf/2612.28195v1",
+      "source": "ArXiv",
+      "authors": "Joshua Z. Stadlan",
+      "date": "2026-12-17",
+      "desc": "Religion has shaped how humans organize, value, fight, self-regulate, and govern. Might some features of religion emerge in collectives of AI agents? We look to the behavioral and social sciences of religion and decision-making to motivate three illustrative models of AI agents o"
+    },
+    {
+      "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+      "url": "https://arxiv.org/pdf/2612.28098v1",
+      "source": "ArXiv",
+      "authors": "Pranav Guruprasad, Arushi Jain, Sean Rivera",
+      "date": "2026-12-17",
+      "desc": "Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but also how they interpret observations, execute actions, and respond to changing environmental states. We develop a mechanism-rich maze substrate to probe multi-"
+    }
+  ],
+  "tools": [
+    {
+      "title": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "source": "GitHub",
+      "stars": 7329,
+      "language": "TypeScript",
+      "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more)."
+    },
+    {
+      "title": "sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "source": "GitHub",
+      "stars": 1299,
+      "language": "Python",
+      "desc": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph."
+    },
+    {
+      "title": "crispens/fanqiecli",
+      "url": "https://github.com/crispens/fanqiecli",
+      "source": "GitHub",
+      "stars": 583,
+      "language": "Shell",
+      "desc": "🍅 番茄小说下载器 & 免费在线阅读器 · 单文件 CLI 与 AI Agent Skill | Fanqie Novel Downloader"
+    },
+    {
+      "title": "voyager-so/physika",
+      "url": "https://github.com/voyager-so/physika",
+      "source": "GitHub",
+      "stars": 576,
+      "language": "C++",
+      "desc": "Physics engine for AI agents. Rigid bodies, fracture and destruction for Blender, up to 15x faster and more correct than Blender bake"
+    },
+    {
+      "title": "duzhenxun/pop-agent",
+      "url": "https://github.com/duzhenxun/pop-agent",
+      "source": "GitHub",
+      "stars": 168,
+      "language": "TypeScript",
+      "desc": "PopAgent local web UI for your coding agents: watch the reasoning stream, cut in with a correction mid-turn, manage models and tools. Works with pi, Codex, Claude Code, OpenCode and DSH. Sessions stay the engine's own files — no database, no account."
+    },
+    {
+      "title": "LightDecision/lightdecision-1",
+      "url": "https://github.com/LightDecision/lightdecision-1",
+      "source": "GitHub",
+      "stars": 41,
+      "language": "Python",
+      "desc": "An Open-Vocabulary Probabilistic Multimodal Decision Model"
+    },
+    {
+      "title": "AI-Prompt-Development/chain-of-thought-prompts",
+      "url": "https://github.com/AI-Prompt-Development/chain-of-thought-prompts",
+      "source": "GitHub",
+      "stars": 23,
+      "language": "",
+      "desc": "Chain-of-Thought, Tree-of-Thought, and ReAct prompt collections — step-by-step reasoning frameworks for complex problem solving"
+    },
+    {
+      "title": "clarkhjc/qllama",
+      "url": "https://github.com/clarkhjc/qllama",
+      "source": "GitHub",
+      "stars": 19,
+      "language": "C++",
+      "desc": "A local LLM chat client for macOS built with Qt 6 and llama.cpp: streaming Markdown, KV-cache reuse, multimodal input, multi-session management and model downloads."
+    }
+  ]
+}
