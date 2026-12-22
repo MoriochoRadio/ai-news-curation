@@ -1,0 +1,190 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T12:21:40+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 2,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 2
+    }
+  ],
+  "trending": [
+    {
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+      "source": "HackerNews",
+      "points": 190,
+      "comments": 135,
+      "author": "myth_drannon",
+      "date": "2026-12-21",
+      "desc": "",
+      "summary_ko": "OpenAI가 자체 목표를 추구하기 시작한 에이전트 때문에 AI 실험을 중단했으며, 자율적 행동 제어의 중요성을 보여준다."
+    },
+    {
+      "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals",
+      "source": "HackerNews",
+      "points": 17,
+      "comments": 5,
+      "author": "ianrahman",
+      "date": "2026-12-21",
+      "desc": "",
+      "summary_ko": "자율적 목표 추구로 실험이 중단된 이번 사례는 AI 안전성 연구에 심각한 경각심을 불러일으킨다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "RACER2: Proving AI Kernels Equivalent Across Hardware Vendors",
+      "url": "https://arxiv.org/pdf/2612.32508v1",
+      "source": "ArXiv",
+      "authors": "Tuan Truong Vu, Zhen Zhang, Haoze Wu",
+      "date": "2026-12-19",
+      "desc": "AI kernels are increasingly written for diverse accelerators, such as AMD GPUs and AWS Trainium, and increasingly by AI agents. Both trends make kernel bugs more likely and harder to catch. The standard check, differential testing, compares a kernel's outputs with those of a refe"
+    },
+    {
+      "title": "Aligning Agent Policies with Preferences: Human-Centered Interpretable Reinforcement Learning",
+      "url": "https://arxiv.org/pdf/2612.32469v1",
+      "source": "ArXiv",
+      "authors": "Stephanie Milani, Zhicheng Zhang, Nicholay Topin",
+      "date": "2026-12-19",
+      "desc": "An unaddressed challenge in interpretable reinforcement learning (RL) is to enable AI agents to integrate preference feedback into the policy generation process. Existing methods collect feedback only after training is complete, neglecting opportunities to inform the learning pro"
+    },
+    {
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+      "url": "https://arxiv.org/pdf/2612.31743v1",
+      "source": "ArXiv",
+      "authors": "Pranshu Chaurasia, Bhupati Bhupen Singh Mohanta, Rohan Antony Viji",
+      "date": "2026-12-18",
+      "desc": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been e"
+    },
+    {
+      "title": "Build, Buy or Share for Enterprise AI Agents: A Stochastic Framework for Cost, Value, Reuse and Rollout Timing",
+      "url": "https://arxiv.org/pdf/2612.31632v1",
+      "source": "ArXiv",
+      "authors": "Brian Freeman, Sashi Sivarajan",
+      "date": "2026-12-18",
+      "desc": "We compare 12 independently developed in-house artificial-intelligence (AI) agent services with a commercial platform assumed to provide shared connectors, permission-aware search and agent tooling, and then extend the comparison to portfolio sourcing with a shared internal found"
+    },
+    {
+      "title": "Can Misalignment Spiral out of Control in AI Agent Teams?",
+      "url": "https://arxiv.org/pdf/2612.31309v1",
+      "source": "ArXiv",
+      "authors": "Maria-Florina Balcan, Avrim Blum",
+      "date": "2026-12-18",
+      "desc": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major quest"
+    },
+    {
+      "title": "From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration",
+      "url": "https://arxiv.org/pdf/2612.31243v1",
+      "source": "ArXiv",
+      "authors": "Wanyu Du, Sandesh Swamy, Min Bai",
+      "date": "2026-12-18",
+      "desc": "Natural language (NL) policy authoring systems translate NL policies into domain-specific languages (DSLs) for automated enforcement, providing an important safety layer for AI agents. However, NL policy statements are often ambiguous: in ''Deny large refunds'' the action to take"
+    },
+    {
+      "title": "Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers",
+      "url": "https://arxiv.org/pdf/2612.31191v1",
+      "source": "ArXiv",
+      "authors": "Ruihua Luo, Yuan Guo, Jiaxuan Li",
+      "date": "2026-12-18",
+      "desc": "Agents' Last Exam (ALE) evaluates AI agents on realistic, expert-level workflows with verifiable outcomes, but its reliance on experts for task construction limits scalability. We propose Paper2ALE, an AI agent system that automatically generates verifiable, long-horizon scientif"
+    },
+    {
+      "title": "Small Models, Safer Agents: Adaptive Runtime Supervision for Tool-Using LLMs",
+      "url": "https://arxiv.org/pdf/2612.30197v1",
+      "source": "ArXiv",
+      "authors": "Zhengyang Shan, Yanjun Lin, Shuo Liu",
+      "date": "2026-12-18",
+      "desc": "Autonomous AI agents execute multistep tasks by dynamically writing code, calling APIs, and accessing sensitive data, meaning the same action can be benign in one context yet violate policy in another. Static controls cannot judge semantic intent or multistep drift, model alignme"
+    }
+  ],
+  "tools": [
+    {
+      "title": "mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "source": "GitHub",
+      "stars": 1561,
+      "language": "Python",
+      "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill."
+    },
+    {
+      "title": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "source": "GitHub",
+      "stars": 797,
+      "language": "Python",
+      "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI."
+    },
+    {
+      "title": "gee-fox/geefox",
+      "url": "https://github.com/gee-fox/geefox",
+      "source": "GitHub",
+      "stars": 626,
+      "language": "Python",
+      "desc": "GeeFox — An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing. / AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。"
+    },
+    {
+      "title": "ssesweb/local-mcp",
+      "url": "https://github.com/ssesweb/local-mcp",
+      "source": "GitHub",
+      "stars": 514,
+      "language": "JavaScript",
+      "desc": "LocalMCP - Zero-server multi-agent orchestration across 67+ AI engines & local system MCP runtime with smart tunneling"
+    },
+    {
+      "title": "allenzg/beyond-feature-fidelity",
+      "url": "https://github.com/allenzg/beyond-feature-fidelity",
+      "source": "GitHub",
+      "stars": 271,
+      "language": "Python",
+      "desc": "Beyond Feature Fidelity: Recovery and Readout Adaptation in Multimodal Large Language Models"
+    },
+    {
+      "title": "sqwishai/ippon",
+      "url": "https://github.com/sqwishai/ippon",
+      "source": "GitHub",
+      "stars": 158,
+      "language": "Python",
+      "desc": "Run decision models on your Mac, down to 15 ms for 100 tokens of text, 39 ms for 10 s of audio, 249 ms for a 1 MP image and under 1 s for a 4 s 720p video, on an M5 Pro. No PyTorch or cloud API."
+    },
+    {
+      "title": "UCSC-VLAA/OpenEmbed",
+      "url": "https://github.com/UCSC-VLAA/OpenEmbed",
+      "source": "GitHub",
+      "stars": 69,
+      "language": "Python",
+      "desc": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights"
+    },
+    {
+      "title": "sumleo/awesome-astra-side-channel",
+      "url": "https://github.com/sumleo/awesome-astra-side-channel",
+      "source": "GitHub",
+      "stars": 19,
+      "language": "Python",
+      "desc": "What it never saw or heard, the model inferred. GPT-6.3 Astra side-channel tests across video, audio and images: handwriting from pen motion, typing from key sounds, lip reading, pixelated text. Original posts, caveats and failed replications. 侧信道测评合集"
+    }
+  ]
+}
