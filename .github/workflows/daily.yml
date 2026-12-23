@@ -5,6 +5,11 @@ on:
     # KST 07:23 — 정각은 GitHub 스케줄 혼잡 시간대라 피하고, 평균 2시간대 지연을 감안해 앞당겼다
     - cron: "23 22 * * *"
   workflow_dispatch:
+  # 화면·생성기를 고쳐 push하면 수집(요약 모델 호출) 없이 다시 빌드해 배포만 한다.
+  # 봇 커밋은 GITHUB_TOKEN push라 이 트리거를 다시 부르지 않는다.
+  push:
+    branches: [main]
+    paths: [index.html, "assets/**", "scripts/build.py", ".github/workflows/**"]
 
 permissions:
   contents: write
@@ -42,6 +47,7 @@ jobs:
       # 특정 모델로 고정하려면 SUMMARY_MODEL 환경변수를 추가하면 된다(선택).
       - name: Collect news (keyless)
         id: curate
+        if: github.event_name != 'push'
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
           # GitHub 검색 API 한도(비인증 분당 10회)를 넉넉히 — 스크립트는 공개 검색 조회에만 쓴다
