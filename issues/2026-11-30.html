@@ -2,213 +2,209 @@
 <html lang="ko">
 <head>
 <meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>11월 30일 월요일 · 제64호 — The AI Brief</title>
-<meta name="description" content="2026년 11월 30일 AI 브리프 — 트렌딩 3 · 논문 8 · 오픈소스 8" />
+<meta name="description" content="2026년 11월 30일 월요일 호. P=NP 문제 해결을 위해 다수 AI 에이전트를 크라우드소싱으로 협업시키는 새로운 접근법이 등장했습니다. HackerNews 소식 3건, arXiv 논문 8건, GitHub 오픈소스 8건." />
+<link rel="canonical" href="https://moriochoradio.github.io/ai-news-curation/issues/2026-11-30.html" />
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
 <meta name="theme-color" content="#131316" media="(prefers-color-scheme: dark)" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="The AI Brief" />
+<meta property="og:locale" content="ko_KR" />
 <meta property="og:title" content="11월 30일 월요일 · 제64호 — The AI Brief" />
-<meta property="og:description" content="2026년 11월 30일 AI 브리프 — 트렌딩 3 · 논문 8 · 오픈소스 8" />
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2318181b'/%3E%3Cpath d='M8 10h16M8 16h11M8 22h7' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
-<script>(function(){try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}document.documentElement.setAttribute('data-theme',t);}catch(e){}})();</script>
+<meta property="og:description" content="2026년 11월 30일 월요일 호. P=NP 문제 해결을 위해 다수 AI 에이전트를 크라우드소싱으로 협업시키는 새로운 접근법이 등장했습니다. HackerNews 소식 3건, arXiv 논문 8건, GitHub 오픈소스 8건." />
+<meta property="og:url" content="https://moriochoradio.github.io/ai-news-curation/issues/2026-11-30.html" />
+<meta property="og:image" content="https://moriochoradio.github.io/ai-news-curation/assets/og.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2318181b'/%3E%3Crect x='7' y='8' width='10' height='16' rx='1.5' fill='%23fff'/%3E%3Cpath d='M21 9.5h4M21 16h4M21 22.5h4' stroke='%23fff' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png" />
+<link rel="alternate" type="application/atom+xml" title="The AI Brief" href="../assets/feed.xml" />
+<script>(function(){var r=document.documentElement;r.className+=' js';try{var t=localStorage.getItem('aibrief-theme');if(t!=='dark'&&t!=='light'){t=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}r.setAttribute('data-theme',t);}catch(e){}})();</script>
+<link rel="stylesheet" href="../assets/style.css?v=5" />
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
-<link rel="stylesheet" href="../assets/style.css?v=3" />
-<script src="../assets/site.js?v=3" defer></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" media="print" onload="this.media='all'" />
+<noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" /></noscript>
+<script src="../assets/site.js?v=5" defer></script>
 </head>
 <body class="page-issue">
 <a class="skip" href="#contents">본문으로 건너뛰기</a>
 
 <header class="topbar">
   <div class="topbar-in">
-    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 20 20" aria-hidden="true" focusable="false"><rect width="20" height="20" rx="5"/><path d="M5 6.5h10M5 10h7M5 13.5h4"/></svg><span translate="no">The AI Brief</span></a>
+    <a class="brand" href="../index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false"><rect class="bm-bg" width="32" height="32" rx="7"/><rect class="bm-fg" x="7" y="8" width="10" height="16" rx="1.5"/><path class="bm-ln" d="M21 9.5h4M21 16h4M21 22.5h4"/></svg><span translate="no">The AI Brief</span></a>
     <nav class="topnav" aria-label="사이트">
-      <a href="../index.html">오늘 호</a>
+      <a href="../index.html">최신 호</a>
       <a href="../archive.html">지난 호</a>
     </nav>
     <div class="tools" role="search">
       <label class="search">
         <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7.5"/><path d="m21 21-4.3-4.3"/></svg>
         <span class="sr-only">검색</span>
-        <input id="siteSearch" type="search" placeholder="이 호에서 찾기" autocomplete="off" enterkeyhint="search" />
+        <input id="siteSearch" type="search" name="q" placeholder="이 호에서 찾기" autocomplete="off" spellcheck="false" enterkeyhint="search" data-scope="issue" data-archive="../archive.html" />
         <kbd class="kbd" aria-hidden="true">/</kbd>
       </label>
+      <button class="tr-btn" id="trToggle" type="button" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 8 6 6"/><path d="m4 14 6-6 2-3"/><path d="M2 5h12"/><path d="M7 2h1"/><path d="m22 22-5-10-5 10"/><path d="M14 18h6"/></svg><span>영어 글 번역</span></button>
     </div>
     <button class="icon-btn" id="darkToggle" type="button" aria-pressed="false"><svg class="ico i-moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg><svg class="ico i-sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg><span class="tb-label sr-only">어둡게</span></button>
   </div>
+  <div class="view-line"><p class="view-status" id="viewStatus" role="status" aria-live="polite"></p></div>
+  <div id="gt-mount" class="gt" hidden></div>
 </header>
 
-<div class="layout">
-  
-  <aside class="rail">
-    <nav class="toc" aria-labelledby="toc-h">
-      <p class="rail-h" id="toc-h">이 호의 차례</p>
-      <ol class="toc-groups">
-        <li class="toc-g">
-          <a class="toc-sec" href="#trending" data-spy="trending"><i class="src src-trending" aria-hidden="true"></i>트렌딩<span class="n tnum">3</span></a>
-          <ol class="toc-items"><li><a href="#trending-1" data-spy="trending-1"><span>Crowdsourcing AI Agents to Solve P Equals NP</span></a></li><li><a href="#trending-2" data-spy="trending-2"><span>Show HN: Fleetlayer – Framework for running many AI agents on multiple machines</span></a></li><li><a href="#trending-3" data-spy="trending-3"><span>Google adding official Google AI plan support to Pi coding agent</span></a></li></ol>
-        </li>
-        <li class="toc-g">
-          <a class="toc-sec" href="#papers" data-spy="papers"><i class="src src-papers" aria-hidden="true"></i>논문<span class="n tnum">8</span></a>
-          <ol class="toc-items"><li><a href="#papers-1" data-spy="papers-1"><span>DeltaScience: Benchmarking AI Agents on Real Scientific Problems</span></a></li><li><a href="#papers-2" data-spy="papers-2"><span>Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\mathbb{R}^3$</span></a></li><li><a href="#papers-3" data-spy="papers-3"><span>Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents</span></a></li><li><a href="#papers-4" data-spy="papers-4"><span>Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass</span></a></li><li><a href="#papers-5" data-spy="papers-5"><span>Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents</span></a></li><li><a href="#papers-6" data-spy="papers-6"><span>Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)</span></a></li><li><a href="#papers-7" data-spy="papers-7"><span>CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management</span></a></li><li><a href="#papers-8" data-spy="papers-8"><span>Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems</span></a></li></ol>
-        </li>
-        <li class="toc-g">
-          <a class="toc-sec" href="#tools" data-spy="tools"><i class="src src-tools" aria-hidden="true"></i>오픈소스<span class="n tnum">8</span></a>
-          <ol class="toc-items"><li><a href="#tools-1" data-spy="tools-1"><span>SamuelZ12/research-sources</span></a></li><li><a href="#tools-2" data-spy="tools-2"><span>google-deepmind/robotics-antigravity-plugin</span></a></li><li><a href="#tools-3" data-spy="tools-3"><span>fahniazz/claude-shorts-skills</span></a></li><li><a href="#tools-4" data-spy="tools-4"><span>MZULALI/xj-scanner</span></a></li><li><a href="#tools-5" data-spy="tools-5"><span>Junhan2/ztd-charts</span></a></li><li><a href="#tools-6" data-spy="tools-6"><span>xlang-ai/RoboWild</span></a></li><li><a href="#tools-7" data-spy="tools-7"><span>ProjectKangcutz/modelfusion</span></a></li><li><a href="#tools-8" data-spy="tools-8"><span>LENS-Lab-AI/Awesome-Frontier-Model-Robotics</span></a></li></ol>
-        </li>
-      </ol>
-    </nav>
-  </aside>
-  <main id="contents" class="main">
+<main id="contents" class="wrap">
   
   <header class="issue-head">
-    <h1><span class="tnum">11월 30일</span> 월요일</h1>
-    <p class="issue-meta"><span><span class="tnum">2026</span>년 제<span class="tnum">64</span>호</span><span>모두 <span class="tnum">19</span>건</span></p>
-    <nav class="days" aria-label="날짜별 호">
-      <a class="day-arrow" rel="prev" href="../issues/2026-11-29.html" aria-label="이전 호 11월 29일"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></a>
-      <ol class="day-list"><li><a class="day is-far" href="../issues/2026-11-27.html" aria-label="11월 27일 금요일, 제61호"><span class="day-wd">금</span><span class="day-n tnum">27</span></a></li><li><a class="day" href="../issues/2026-11-28.html" aria-label="11월 28일 토요일, 제62호"><span class="day-wd">토</span><span class="day-n tnum">28</span></a></li><li><a class="day" href="../issues/2026-11-29.html" aria-label="11월 29일 일요일, 제63호"><span class="day-wd">일</span><span class="day-n tnum">29</span></a></li><li><a class="day is-current" href="../issues/2026-11-30.html" aria-current="page" aria-label="11월 30일 월요일, 지금 보는 호"><span class="day-wd">월</span><span class="day-n tnum">30</span></a></li><li><a class="day" href="../issues/2026-12-01.html" aria-label="12월 1일 화요일, 제65호"><span class="day-wd">화</span><span class="day-n tnum">1</span></a></li><li><span class="day is-empty" title="이날은 발행하지 않았습니다"><span class="day-wd">수</span><span class="day-n tnum">2</span><span class="sr-only">, 발행 안 함</span></span></li><li><a class="day is-far" href="../issues/2026-12-03.html" aria-label="12월 3일 목요일, 제66호"><span class="day-wd">목</span><span class="day-n tnum">3</span></a></li></ol>
-      <a class="day-arrow" rel="next" href="../issues/2026-12-01.html" aria-label="다음 호 12월 1일"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
+    <div class="issue-title">
+      <h1>11월 30일 월요일</h1>
+      <p class="issue-meta"><span>2026년 제64호</span></p>
+    </div>
+    <nav class="days has-m" aria-label="앞뒤 호">
+      <a class="day-arrow" rel="prev" href="../issues/2026-11-29.html" aria-label="이전 호 11월 29일" title="이전 호"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m15 18-6-6 6-6"/></svg></a>
+      <ol class="day-list"><li class=is-far><a class="day" href="../issues/2026-11-27.html" aria-label="11월 27일 금요일, 제61호"><span class="day-wd">금</span><span class="day-n tnum">27</span></a></li><li><a class="day" href="../issues/2026-11-28.html" aria-label="11월 28일 토요일, 제62호"><span class="day-wd">토</span><span class="day-n tnum">28</span></a></li><li><a class="day" href="../issues/2026-11-29.html" aria-label="11월 29일 일요일, 제63호"><span class="day-wd">일</span><span class="day-n tnum">29</span></a></li><li><a class="day is-current" href="../issues/2026-11-30.html" aria-current="page" aria-label="11월 30일 월요일, 지금 보는 호"><span class="day-wd">월</span><span class="day-n tnum">30</span></a></li><li><span class="day-mk is-m" aria-hidden="true">12월</span><a class="day" href="../issues/2026-12-01.html" aria-label="12월 1일 화요일, 제65호"><span class="day-wd">화</span><span class="day-n tnum">1</span></a></li><li><span class="day-mk is-g" aria-hidden="true" title="이 사이 1일은 발행하지 않았습니다"></span><a class="day" href="../issues/2026-12-03.html" aria-label="12월 3일 목요일, 제66호"><span class="day-wd">목</span><span class="day-n tnum">3</span></a></li><li class=is-far><a class="day" href="../issues/2026-12-04.html" aria-label="12월 4일 금요일, 제67호"><span class="day-wd">금</span><span class="day-n tnum">4</span></a></li></ol>
+      <a class="day-arrow" rel="next" href="../issues/2026-12-01.html" aria-label="다음 호 12월 1일" title="다음 호"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m9 18 6-6-6-6"/></svg></a>
     </nav>
-    <div class="translate"><span class="translate-label">페이지 번역</span><div id="gt-mount" class="gt"></div></div>
   </header>
-  <nav class="sec-tabs" aria-label="섹션 바로가기"><a href="#trending" data-spy="trending">트렌딩<span class="n tnum">3</span></a><a href="#papers" data-spy="papers">논문<span class="n tnum">8</span></a><a href="#tools" data-spy="tools">오픈소스<span class="n tnum">8</span></a></nav>
+  <nav class="sec-tabs" aria-label="섹션 바로가기"><a href="#trending" data-spy="trending">소식<span class="n tnum">3</span></a><a href="#papers" data-spy="papers">논문<span class="n tnum">8</span></a><a href="#tools" data-spy="tools">오픈소스<span class="n tnum">8</span></a></nav>
   <p class="search-status" id="searchStatus" role="status" aria-live="polite"></p>
-  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 항목이 없습니다. 검색어를 지우면 전체 목록으로 돌아갑니다.</p>
-  
-  <section class="sec" id="trending" aria-labelledby="trending-h" data-search-group>
+  <p class="no-hits" id="noHits" hidden>이 호에는 검색어와 맞는 글이 없습니다.</p>
+  <div class="top-row">
+  <section class="sec sec-trending" id="trending" aria-labelledby="trending-h" data-search-group>
     <header class="sec-head">
-      <h2 id="trending-h"><i class="src src-trending" aria-hidden="true"></i>트렌딩</h2>
-      <p class="sec-src"><span translate="no">HackerNews</span>에서 <span class="tnum">3</span>건</p>
-      <p class="sec-note">모든 글에 한국어 한 줄 요약을 붙였습니다.</p>
+      <h2 id="trending-h">주요 소식</h2>
+      <p class="sec-src"><span translate="no">HackerNews</span> 새 글 <span class="tnum">1</span>건</p>
     </header>
-    <ol class="items">
-      <li class="item" id="trending-1" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://pequalnp.com/pnp" target="_blank" rel="noopener">Crowdsourcing AI Agents to Solve P Equals NP<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-ko" lang="ko">P=NP 문제 해결을 위해 다수 AI 에이전트를 크라우드소싱으로 협업시키는 새로운 접근법이 등장했습니다.</p>
-        <p class="item-meta"><span><span class="dom" translate="no">pequalnp.com</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg><span class="tnum">92</span><span class="sr-only">점</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="sr-only">댓글 </span><span class="tnum">87</span></span><span><span class="tnum">11.29</span> 게시</span></p>
-      </li>
-      <li class="item" id="trending-2" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://fleetlayer.ai/" target="_blank" rel="noopener">Show HN: Fleetlayer – Framework for running many AI agents on multiple machines<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-ko" lang="ko">여러 머신에서 다수의 AI 에이전트를 효율적으로 실행할 수 있는 분산 프레임워크 Fleetlayer가 공개되었습니다.</p>
-        <p class="item-meta"><span><span class="dom" translate="no">fleetlayer.ai</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg><span class="tnum">34</span><span class="sr-only">점</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="sr-only">댓글 </span><span class="tnum">30</span></span><span><span class="tnum">11.28</span> 게시</span></p>
-      </li>
-      <li class="item" id="trending-3" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/earendil-works/pi/pull/12614" target="_blank" rel="noopener">Google adding official Google AI plan support to Pi coding agent<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-ko" lang="ko">구글이 자사 AI 플랜을 파이 코딩 에이전트에 공식 지원하며 개발자 생산성 향상을 도모합니다.</p>
-        <p class="item-meta"><span><span class="dom" translate="no">github.com</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></svg><span class="tnum">30</span><span class="sr-only">점</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span class="sr-only">댓글 </span><span class="tnum">6</span></span><span><span class="tnum">11.28</span> 게시</span></p>
+    <ol class="stories">
+      <li class="story is-lead" id="trending-1" data-search-item>
+        <h3 class="story-h"><a href="https://pequalnp.com/pnp" target="_blank" rel="noopener"><span class="story-t" lang="ko">P=NP 문제 해결을 위해 다수 AI 에이전트를 크라우드소싱으로 협업시키는 새로운 접근법이 등장했습니다</span><span class="story-orig" lang="en">Crowdsourcing AI Agents to Solve P Equals NP</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="meta"><span><b class="rank">최근 7일 추천 3위</b></span><span><span class="dom" translate="no">pequalnp.com</span></span><span>추천 <span class="tnum">92</span></span><span>댓글 <span class="tnum">87</span></span><span><span class="tnum">11.29</span> 게시</span></p>
       </li>
     </ol>
+    <div class="cont"><p class="cont-h">앞선 호에서 이어진 소식</p><ol class="stories">
+      <li class="story is-carried" id="trending-2" data-search-item>
+        <h3 class="story-h"><a href="https://fleetlayer.ai/" target="_blank" rel="noopener"><span class="story-t" lang="ko">여러 머신에서 다수의 AI 에이전트를 효율적으로 실행할 수 있는 분산 프레임워크 Fleetlayer가 공개되었습니다</span><span class="story-orig" lang="en">Show HN: Fleetlayer – Framework for running many AI agents on multiple machines</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="meta"><span><span class="dom" translate="no">fleetlayer.ai</span></span><span>추천 <span class="tnum">34</span></span><span>댓글 <span class="tnum">30</span></span><span><span class="tnum">11.29</span> 호부터 실림</span></p>
+      </li>
+      <li class="story is-carried" id="trending-3" data-search-item>
+        <h3 class="story-h"><a href="https://github.com/earendil-works/pi/pull/12614" target="_blank" rel="noopener"><span class="story-t" lang="ko">구글이 자사 AI 플랜을 파이 코딩 에이전트에 공식 지원하며 개발자 생산성 향상을 도모합니다</span><span class="story-orig" lang="en">Google adding official Google AI plan support to Pi coding agent</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="meta"><span><span class="dom" translate="no">github.com</span></span><span>추천 <span class="tnum">30</span></span><span>댓글 <span class="tnum">6</span></span><span><span class="tnum">11.29</span> 호부터 실림</span></p>
+      </li>
+    </ol></div>
   </section>
-  <section class="sec" id="papers" aria-labelledby="papers-h" data-search-group>
+  <aside class="week" aria-labelledby="week-h">
+    <h2 id="week-h">앞선 일주일 화제</h2>
+    <ol>
+      <li><a href="../issues/2026-11-28.html#trending-1">
+        <span class="wk-t" lang="ko">구글이 AI 에이전트에 MCP 서버를 의무화했으나 Gmail 에이전트는 이메일 발송이 안 돼 실용성이 떨어진다</span>
+        <span class="wk-m"><span class="tnum">11월 28일</span><span>추천 <span class="tnum">420</span></span></span></a></li>
+      <li><a href="../issues/2026-11-23.html#trending-1">
+        <span class="wk-t" lang="ko">ClawDOS는 DOS 환경에서 코드 생성을 자동화하는 AI 에이전트로, 레거시 시스템 유지보수 효율을 높인다</span>
+        <span class="wk-m"><span class="tnum">11월 23일</span><span>추천 <span class="tnum">174</span></span></span></a></li>
+      <li><a href="../issues/2026-11-23.html#trending-2">
+        <span class="wk-t" lang="ko">Pandex는 MCP 기반 유럽 공식 AI 에이전트 법규로, 규제 준수와 신뢰성 확보를 체계적으로 지원한다</span>
+        <span class="wk-m"><span class="tnum">11월 23일</span><span>추천 <span class="tnum">139</span></span></span></a></li>
+      <li><a href="../issues/2026-11-26.html#trending-1">
+        <span class="wk-t" lang="ko">YC F26 버전인 버사인은 AI 에이전트가 프로그래밍 방식으로 송금·수취를 처리할 수 있는 MCP를 제공해 금융 자동화를 가속화합니다</span>
+        <span class="wk-m"><span class="tnum">11월 26일</span><span>추천 <span class="tnum">104</span></span></span></a></li>
+      <li><a href="../issues/2026-11-29.html#trending-1">
+        <span class="wk-t" lang="ko">SessionGraph는 모든 코딩 에이전트 세션을 하나의 인터랙티브 그래프로 시각화해 디버깅과 워크플로 분석을 한눈에 가능하게 한다</span>
+        <span class="wk-m"><span class="tnum">11월 29일</span><span>추천 <span class="tnum">79</span></span></span></a></li>
+    </ol>
+  </aside>
+  </div>
+  <div class="two-col">
+  <section class="sec sec-papers" id="papers" aria-labelledby="papers-h" data-search-group>
     <header class="sec-head">
-      <h2 id="papers-h"><i class="src src-papers" aria-hidden="true"></i>논문</h2>
-      <p class="sec-src"><span translate="no">arXiv</span>에서 <span class="tnum">8</span>건</p>
-      
+      <h2 id="papers-h">논문</h2>
+      <p class="sec-src"><span translate="no">arXiv</span> 새 글 <span class="tnum">8</span>건</p>
     </header>
     <ol class="items">
       <li class="item" id="papers-1" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.35868v1" target="_blank" rel="noopener">DeltaScience: Benchmarking AI Agents on Real Scientific Problems<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-authors" lang="en">Mingjun Xu, Xinyu Shen, Shigang Ou</p><p class="item-abs" lang="en">AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables pass scientific acceptance. We introduce DeltaScience, an open evaluation platform for…</p>
-        <p class="item-meta"><span>제출 <span class="tnum">11.26</span></span></p>
+        <h3 class="item-title" lang="en" data-tr><a href="https://arxiv.org/abs/2611.35868v1" target="_blank" rel="noopener">DeltaScience: Benchmarking AI Agents on Real Scientific Problems<span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <details class="abs"><summary class="meta"><span><span class="topic">성능 평가</span></span><span><span class="tnum">11.26</span> 제출</span><span class="abs-t">초록<span class="sr-only"> 보기</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="abs-b"><p class="abs-authors" lang="en" translate="no">Mingjun Xu, Xinyu Shen, Shigang Ou</p><p class="abs-text" lang="en" data-tr>AI agents are moving from static recall toward autonomous scientific workflows, yet most benchmarks test isolated QA or code snippets and cannot verify whether deliverables pass scientific acceptance. We introduce DeltaScience, an open evaluation platform for…</p><p class="abs-links">arXiv <span class="tnum">2611.35868</span><a href="https://arxiv.org/pdf/2611.35868v1" target="_blank" rel="noopener">PDF 열기<span class="sr-only" translate="no"> (새 창)</span></a></p></div></details>
       </li>
       <li class="item" id="papers-2" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.35799v1" target="_blank" rel="noopener">Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\mathbb{R}^3$<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-authors" lang="en">Zhengyu Li, Vijay Ganesh</p><p class="item-abs" lang="en">Can an AI agent find new techniques for a search problem that experts already optimised? Can we trust a &quot;no&quot; answer that the agent&#x27;s own code produced? We introduce SkyLadder, a protocol for agent-driven research on exact search problems. The agent climbs the…</p>
-        <p class="item-meta"><span>제출 <span class="tnum">11.26</span></span></p>
+        <h3 class="item-title" lang="en" data-tr><a href="https://arxiv.org/abs/2611.35799v1" target="_blank" rel="noopener">Climbing the SkyLadder: A Certified Lower Bound of 25 for Kochen-Specker Sets in $\mathbb{R}^3$<span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <details class="abs"><summary class="meta"><span><span class="tnum">11.26</span> 제출</span><span class="abs-t">초록<span class="sr-only"> 보기</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="abs-b"><p class="abs-authors" lang="en" translate="no">Zhengyu Li, Vijay Ganesh</p><p class="abs-text" lang="en" data-tr>Can an AI agent find new techniques for a search problem that experts already optimised? Can we trust a &quot;no&quot; answer that the agent&#x27;s own code produced? We introduce SkyLadder, a protocol for agent-driven research on exact search problems. The agent climbs the…</p><p class="abs-links">arXiv <span class="tnum">2611.35799</span><a href="https://arxiv.org/pdf/2611.35799v1" target="_blank" rel="noopener">PDF 열기<span class="sr-only" translate="no"> (새 창)</span></a></p></div></details>
       </li>
       <li class="item" id="papers-3" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.35777v1" target="_blank" rel="noopener">Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-authors" lang="en">Artem Vazhentsev, Viktor Mazanov, Aleksandr Kutsakov</p><p class="item-abs" lang="en">AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) techniques typically assess the reliability of individual LLM generations, leaving open…</p>
-        <p class="item-meta"><span>제출 <span class="tnum">11.26</span></span></p>
+        <h3 class="item-title" lang="en" data-tr><a href="https://arxiv.org/abs/2611.35777v1" target="_blank" rel="noopener">Bayesian Evidence Fusion for Uncertainty Quantification of AI Agents<span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <details class="abs"><summary class="meta"><span><span class="topic">에이전트</span></span><span><span class="tnum">11.26</span> 제출</span><span class="abs-t">초록<span class="sr-only"> 보기</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="abs-b"><p class="abs-authors" lang="en" translate="no">Artem Vazhentsev, Viktor Mazanov, Aleksandr Kutsakov</p><p class="abs-text" lang="en" data-tr>AI agents complete tasks through sequences of diverse actions: large language model (LLM) generations, tool calls, and revisions. Existing uncertainty quantification (UQ) techniques typically assess the reliability of individual LLM generations, leaving open…</p><p class="abs-links">arXiv <span class="tnum">2611.35777</span><a href="https://arxiv.org/pdf/2611.35777v1" target="_blank" rel="noopener">PDF 열기<span class="sr-only" translate="no"> (새 창)</span></a></p></div></details>
       </li>
       <li class="item" id="papers-4" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.35673v1" target="_blank" rel="noopener">Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-authors" lang="en">Jeremias Ferrao, Abhinav Rajeev Kumar</p><p class="item-abs" lang="en">Monitors that review the actions of AI agents add cost and latency to every action they check, and the strongest monitors reason at length before they answer. We present Gleipnir, small open-weight monitors that learn the decision of a frontier teacher…</p>
-        <p class="item-meta"><span>제출 <span class="tnum">11.26</span></span></p>
+        <h3 class="item-title" lang="en" data-tr><a href="https://arxiv.org/abs/2611.35673v1" target="_blank" rel="noopener">Lightweight Restraints for Powerful Agents: AI Control Monitors That Decide in One Forward Pass<span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <details class="abs"><summary class="meta"><span><span class="topic">에이전트</span></span><span><span class="tnum">11.26</span> 제출</span><span class="abs-t">초록<span class="sr-only"> 보기</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="abs-b"><p class="abs-authors" lang="en" translate="no">Jeremias Ferrao, Abhinav Rajeev Kumar</p><p class="abs-text" lang="en" data-tr>Monitors that review the actions of AI agents add cost and latency to every action they check, and the strongest monitors reason at length before they answer. We present Gleipnir, small open-weight monitors that learn the decision of a frontier teacher…</p><p class="abs-links">arXiv <span class="tnum">2611.35673</span><a href="https://arxiv.org/pdf/2611.35673v1" target="_blank" rel="noopener">PDF 열기<span class="sr-only" translate="no"> (새 창)</span></a></p></div></details>
       </li>
       <li class="item" id="papers-5" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.35642v1" target="_blank" rel="noopener">Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-authors" lang="en">David Hyland-Wood, Peter Robinson, Rob Ewin</p><p class="item-abs" lang="en">Guardrails for agents built on large language models (LLMs) are most commonly applied by the party that operates the agent: within the model, through training; or around a single agent through prompts and monitors. When agents that belong to different parties…</p>
-        <p class="item-meta"><span>제출 <span class="tnum">11.26</span></span></p>
+        <h3 class="item-title" lang="en" data-tr><a href="https://arxiv.org/abs/2611.35642v1" target="_blank" rel="noopener">Guardrails Between Agents: Enforcing Rules in a Simulated Society of AI Agents<span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <details class="abs"><summary class="meta"><span><span class="topic">보안</span></span><span><span class="tnum">11.26</span> 제출</span><span class="abs-t">초록<span class="sr-only"> 보기</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="abs-b"><p class="abs-authors" lang="en" translate="no">David Hyland-Wood, Peter Robinson, Rob Ewin</p><p class="abs-text" lang="en" data-tr>Guardrails for agents built on large language models (LLMs) are most commonly applied by the party that operates the agent: within the model, through training; or around a single agent through prompts and monitors. When agents that belong to different parties…</p><p class="abs-links">arXiv <span class="tnum">2611.35642</span><a href="https://arxiv.org/pdf/2611.35642v1" target="_blank" rel="noopener">PDF 열기<span class="sr-only" translate="no"> (새 창)</span></a></p></div></details>
       </li>
       <li class="item" id="papers-6" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.35556v1" target="_blank" rel="noopener">Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-authors" lang="en">Edward Eichhorn, Mona Schirmer, Colette Baek</p><p class="item-abs" lang="en">Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do so, and whether this communication improves their performance. Research on human social learning…</p>
-        <p class="item-meta"><span>제출 <span class="tnum">11.26</span></span></p>
+        <h3 class="item-title" lang="en" data-tr><a href="https://arxiv.org/abs/2611.35556v1" target="_blank" rel="noopener">Frontier LLM Agents Voluntarily Communicate (Similar to Human Social Learning)<span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <details class="abs"><summary class="meta"><span><span class="topic">에이전트</span></span><span><span class="tnum">11.26</span> 제출</span><span class="abs-t">초록<span class="sr-only"> 보기</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="abs-b"><p class="abs-authors" lang="en" translate="no">Edward Eichhorn, Mona Schirmer, Colette Baek</p><p class="abs-text" lang="en" data-tr>Recent incidents show AI agents spontaneously and voluntarily communicating with one another. We investigate which agents voluntarily communicate, when they do so, and whether this communication improves their performance. Research on human social learning…</p><p class="abs-links">arXiv <span class="tnum">2611.35556</span><a href="https://arxiv.org/pdf/2611.35556v1" target="_blank" rel="noopener">PDF 열기<span class="sr-only" translate="no"> (새 창)</span></a></p></div></details>
       </li>
       <li class="item" id="papers-7" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.35236v1" target="_blank" rel="noopener">CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-authors" lang="en">Vladislav Esaulov, Lipeng Wan</p><p class="item-abs" lang="en">Managing Ceph storage clusters is challenging because operators must reason across interacting subsystems such as OSDs, placement groups, pools, CRUSH topology, and recovery behavior, and many tasks require multi-step diagnosis and careful verification. Large…</p>
-        <p class="item-meta"><span>제출 <span class="tnum">11.25</span></span></p>
+        <h3 class="item-title" lang="en" data-tr><a href="https://arxiv.org/abs/2611.35236v1" target="_blank" rel="noopener">CephMaestro: A Safety-Gated AI Agent for Natural-Language Ceph Storage Management<span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <details class="abs"><summary class="meta"><span><span class="topic">보안</span></span><span><span class="tnum">11.25</span> 제출</span><span class="abs-t">초록<span class="sr-only"> 보기</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="abs-b"><p class="abs-authors" lang="en" translate="no">Vladislav Esaulov, Lipeng Wan</p><p class="abs-text" lang="en" data-tr>Managing Ceph storage clusters is challenging because operators must reason across interacting subsystems such as OSDs, placement groups, pools, CRUSH topology, and recovery behavior, and many tasks require multi-step diagnosis and careful verification. Large…</p><p class="abs-links">arXiv <span class="tnum">2611.35236</span><a href="https://arxiv.org/pdf/2611.35236v1" target="_blank" rel="noopener">PDF 열기<span class="sr-only" translate="no"> (새 창)</span></a></p></div></details>
       </li>
       <li class="item" id="papers-8" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://arxiv.org/pdf/2611.35150v1" target="_blank" rel="noopener">Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems<span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-authors" lang="en">Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo</p><p class="item-abs" lang="en">AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect…</p>
-        <p class="item-meta"><span>제출 <span class="tnum">11.25</span></span></p>
+        <h3 class="item-title" lang="en" data-tr><a href="https://arxiv.org/abs/2611.35150v1" target="_blank" rel="noopener">Trident: A Tri-LLM Architecture for Securing Dynamic Agentic AI Systems<span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <details class="abs"><summary class="meta"><span><span class="topic">보안</span></span><span><span class="tnum">11.25</span> 제출</span><span class="abs-t">초록<span class="sr-only"> 보기</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></span></summary><div class="abs-b"><p class="abs-authors" lang="en" translate="no">Vishnu Asutosh Dasu, Lilit Avetisyan, Jorge Guajardo</p><p class="abs-text" lang="en" data-tr>AI agents are ubiquitous and form a central part of many systems, from software development to autonomous vehicles. They are most useful for data-dependent tasks, where external untrusted data can legitimately determine their next action. However, indirect…</p><p class="abs-links">arXiv <span class="tnum">2611.35150</span><a href="https://arxiv.org/pdf/2611.35150v1" target="_blank" rel="noopener">PDF 열기<span class="sr-only" translate="no"> (새 창)</span></a></p></div></details>
       </li>
     </ol>
   </section>
-  <section class="sec" id="tools" aria-labelledby="tools-h" data-search-group>
+  <section class="sec sec-tools" id="tools" aria-labelledby="tools-h" data-search-group>
     <header class="sec-head">
-      <h2 id="tools-h"><i class="src src-tools" aria-hidden="true"></i>오픈소스</h2>
-      <p class="sec-src"><span translate="no">GitHub</span>에서 <span class="tnum">8</span>건</p>
-      
+      <h2 id="tools-h">오픈소스</h2>
+      <p class="sec-src"><span translate="no">GitHub</span> 새 글 <span class="tnum">5</span>건</p>
     </header>
     <ol class="items">
       <li class="item" id="tools-1" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/SamuelZ12/research-sources" target="_blank" rel="noopener"><span translate="no"><span class="owner">SamuelZ12/</span>research-sources</span><span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-desc" lang="en">Lets AI agents read what web search misses on X, Reddit and more</p>
-        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">545</span></span></p>
+        <h3 class="item-title" lang="en"><a href="https://github.com/SamuelZ12/research-sources" target="_blank" rel="noopener"><span translate="no"><span class="owner">SamuelZ12/</span>research-sources</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en" data-tr>Lets AI agents read what web search misses on X, Reddit and more</p><p class="meta"><span><span class="topic">에이전트</span></span><span>스타 <span class="tnum">545</span></span><span><i class="lang-dot" style=--c:#3572A5 aria-hidden="true"></i><span translate="no">Python</span></span></p>
       </li>
       <li class="item" id="tools-2" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/google-deepmind/robotics-antigravity-plugin" target="_blank" rel="noopener"><span translate="no"><span class="owner">google-deepmind/</span>robotics-antigravity-plugin</span><span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-desc" lang="en">GDM Robotics Skills for agentic robotics workflows across simulation and real robots.</p>
-        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">451</span></span></p>
+        <h3 class="item-title" lang="en"><a href="https://github.com/google-deepmind/robotics-antigravity-plugin" target="_blank" rel="noopener"><span translate="no"><span class="owner">google-deepmind/</span>robotics-antigravity-plugin</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en" data-tr>GDM Robotics Skills for agentic robotics workflows across simulation and real robots.</p><p class="meta"><span><span class="topic">로봇</span></span><span>스타 <span class="tnum">451</span></span><span><i class="lang-dot" style=--c:#3572A5 aria-hidden="true"></i><span translate="no">Python</span></span></p>
       </li>
       <li class="item" id="tools-3" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/fahniazz/claude-shorts-skills" target="_blank" rel="noopener"><span translate="no"><span class="owner">fahniazz/</span>claude-shorts-skills</span><span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-desc" lang="en">Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.</p>
-        <p class="item-meta"><span><i class="lang-dot" style="--c:#3178c6" aria-hidden="true"></i><span translate="no">TypeScript</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">416</span></span></p>
+        <h3 class="item-title" lang="en"><a href="https://github.com/fahniazz/claude-shorts-skills" target="_blank" rel="noopener"><span translate="no"><span class="owner">fahniazz/</span>claude-shorts-skills</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en" data-tr>Claude Code skills that turn your PC into an animation studio: 3D cartoon story Shorts (three.js + Remotion), word-synced green-screen captions, Minecraft short scripts and multi-agent Minecraft story videos. No AI video generator.</p><p class="meta"><span><span class="topic">멀티모달</span></span><span>스타 <span class="tnum">416</span></span><span><i class="lang-dot" style=--c:#3178c6 aria-hidden="true"></i><span translate="no">TypeScript</span></span></p>
       </li>
       <li class="item" id="tools-4" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/MZULALI/xj-scanner" target="_blank" rel="noopener"><span translate="no"><span class="owner">MZULALI/</span>xj-scanner</span><span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-desc" lang="en">Read a 1991-95 Jeep&#x27;s engine computer from a laptop with a $3 Arduino Nano, and let an AI agent do the reading.</p>
-        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">415</span></span></p>
+        <h3 class="item-title" lang="en"><a href="https://github.com/MZULALI/xj-scanner" target="_blank" rel="noopener"><span translate="no"><span class="owner">MZULALI/</span>xj-scanner</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en" data-tr>Read a 1991-95 Jeep&#x27;s engine computer from a laptop with a $3 Arduino Nano, and let an AI agent do the reading.</p><p class="meta"><span><span class="topic">에이전트</span></span><span>스타 <span class="tnum">415</span></span><span><i class="lang-dot" style=--c:#3572A5 aria-hidden="true"></i><span translate="no">Python</span></span></p>
       </li>
       <li class="item" id="tools-5" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/Junhan2/ztd-charts" target="_blank" rel="noopener"><span translate="no"><span class="owner">Junhan2/</span>ztd-charts</span><span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-desc" lang="en">47 animated, interactive React charts in pure SVG with zero runtime dependencies, a JSON spec, and CLI and MCP tools for AI agents</p>
-        <p class="item-meta"><span><i class="lang-dot" style="--c:#3178c6" aria-hidden="true"></i><span translate="no">TypeScript</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">405</span></span></p>
-      </li>
-      <li class="item" id="tools-6" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/xlang-ai/RoboWild" target="_blank" rel="noopener"><span translate="no"><span class="owner">xlang-ai/</span>RoboWild</span><span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-desc" lang="en">RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?</p>
-        <p class="item-meta"><span><i class="lang-dot" style="--c:#3572A5" aria-hidden="true"></i><span translate="no">Python</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">114</span></span></p>
-      </li>
-      <li class="item" id="tools-7" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/ProjectKangcutz/modelfusion" target="_blank" rel="noopener"><span translate="no"><span class="owner">ProjectKangcutz/</span>modelfusion</span><span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-desc" lang="en">A TypeScript library for AI applications with shared APIs for text streaming, structured output, multimodal models, and provider integrations.</p>
-        <p class="item-meta"><span><i class="lang-dot" style="--c:#89e051" aria-hidden="true"></i><span translate="no">Shell</span></span><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">22</span></span></p>
-      </li>
-      <li class="item" id="tools-8" data-search-item>
-        <h3 class="item-title" lang="en"><a href="https://github.com/LENS-Lab-AI/Awesome-Frontier-Model-Robotics" target="_blank" rel="noopener"><span translate="no"><span class="owner">LENS-Lab-AI/</span>Awesome-Frontier-Model-Robotics</span><span class="sr-only"> (새 창)</span></a></h3>
-        <p class="item-desc" lang="en">Curated evaluations of frontier language and multimodal models in robotics: control, reasoning, coding agents, safety, and benchmarks.</p>
-        <p class="item-meta"><span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><span class="sr-only">스타 </span><span class="tnum">17</span></span></p>
+        <h3 class="item-title" lang="en"><a href="https://github.com/Junhan2/ztd-charts" target="_blank" rel="noopener"><span translate="no"><span class="owner">Junhan2/</span>ztd-charts</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en" data-tr>47 animated, interactive React charts in pure SVG with zero runtime dependencies, a JSON spec, and CLI and MCP tools for AI agents</p><p class="meta"><span><span class="topic">에이전트</span></span><span>스타 <span class="tnum">405</span></span><span><i class="lang-dot" style=--c:#3178c6 aria-hidden="true"></i><span translate="no">TypeScript</span></span></p>
       </li>
     </ol>
+    <details class="more-old"><summary><span>앞선 호에 실린 글 <span class="tnum">3</span>건</span><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary><ol class="items">
+      <li class="item is-carried" id="tools-6" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/xlang-ai/RoboWild" target="_blank" rel="noopener"><span translate="no"><span class="owner">xlang-ai/</span>RoboWild</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en" data-tr>RoboWild: Can Frontier Models Generalize to Robot Use in the Wild?</p><p class="meta"><span><span class="topic">로봇</span></span><span>스타 <span class="tnum">114</span></span><span><i class="lang-dot" style=--c:#3572A5 aria-hidden="true"></i><span translate="no">Python</span></span><span><span class="tnum">11.22</span> 호부터 실림</span></p>
+      </li>
+      <li class="item is-carried" id="tools-7" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/ProjectKangcutz/modelfusion" target="_blank" rel="noopener"><span translate="no"><span class="owner">ProjectKangcutz/</span>modelfusion</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en" data-tr>A TypeScript library for AI applications with shared APIs for text streaming, structured output, multimodal models, and provider integrations.</p><p class="meta"><span><span class="topic">멀티모달</span></span><span>스타 <span class="tnum">22</span></span><span><i class="lang-dot" style=--c:#89e051 aria-hidden="true"></i><span translate="no">Shell</span></span><span><span class="tnum">11.22</span> 호부터 실림</span></p>
+      </li>
+      <li class="item is-carried" id="tools-8" data-search-item>
+        <h3 class="item-title" lang="en"><a href="https://github.com/LENS-Lab-AI/Awesome-Frontier-Model-Robotics" target="_blank" rel="noopener"><span translate="no"><span class="owner">LENS-Lab-AI/</span>Awesome-Frontier-Model-Robotics</span><span class="sr-only" translate="no"> (새 창)</span></a></h3>
+        <p class="item-desc" lang="en" data-tr>Curated evaluations of frontier language and multimodal models in robotics: control, reasoning, coding agents, safety, and benchmarks.</p><p class="meta"><span><span class="topic">보안</span></span><span><span class="topic">성능 평가</span></span><span>스타 <span class="tnum">17</span></span><span><span class="tnum">11.21</span> 호부터 실림</span></p>
+      </li>
+    </ol></details>
   </section>
-  <p class="topics">이 호가 살펴본 주제: AI 에이전트, LLM 추론, 멀티모달 모델, 오픈소스 AI, AI 도구의 Rust, AI 안전성</p>
-  <nav class="pager" aria-label="다른 호"><a class="pg pg-prev" rel="prev" href="../issues/2026-11-29.html"><span class="pg-k">이전 호</span><span class="pg-d">11월 29일 일요일 <span class="pg-n">제63호</span></span></a><a class="pg pg-next" rel="next" href="../issues/2026-12-01.html"><span class="pg-k">다음 호</span><span class="pg-d">12월 1일 화요일 <span class="pg-n">제65호</span></span></a></nav>
-  
-  </main>
-</div>
+  </div>
+  <nav class="pager" aria-label="다른 호"><a class="pg" rel="prev" href="../issues/2026-11-29.html"><span class="pg-k">이전 호</span><span class="pg-d">11월 29일 일요일</span><span class="pg-t" lang="ko">Fleetlayer는 다수의 머신에서 수많은 AI 에이전트를 손쉽게 실행·관리할 수 있는 프레임워크로 대규모 자율 시스템 구축을 가속화한다</span></a><a class="pg" rel="next" href="../issues/2026-12-01.html"><span class="pg-k">다음 호</span><span class="pg-d">12월 1일 화요일</span><span class="pg-t" lang="ko">수많은 AI 에이전트를 모아 P=NP 난제에 도전하며, 해결 시 컴퓨터 과학 전반에 혁신을 가져올 수 있다</span></a><a class="pg" href="../archive.html"><span class="pg-k">지난 호 전체</span><span class="pg-d">1호부터 85호까지</span><span class="pg-t">날짜, 회사, 주제로 찾기</span></a></nav>
+  <p class="topics">이 호를 모을 때 살펴본 주제: AI 에이전트, LLM 추론, 멀티모달 모델, 오픈소스 AI, AI 도구의 Rust, AI 안전성</p>
+</main>
 
 <footer class="site-foot">
   <div class="foot-in">
-    <p class="foot-brand" translate="no">The AI Brief</p>
-    <p>HackerNews, arXiv, GitHub 공개 API에서 키 없이 모아 매일 아침(KST 7시대) 자동으로 발행합니다. 한국어 한 줄 요약은 무료 모델이 응답한 날에만 붙습니다.</p>
-    
-    <p class="foot-links"><a href="../archive.html">지난 호 전체</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드<span class="sr-only"> (새 창)</span></a></p>
+    <p>HackerNews, arXiv, GitHub에 올라온 AI 소식을 하루 한 번 자동으로 모읍니다. 한국어 문장은 AI 모델이 쓴 요약이라 원문과 다를 수 있습니다. 추천과 댓글 수는 모은 때를 기준으로 적었습니다.</p>
+    <p class="foot-links"><a href="../archive.html">지난 호</a><a href="../assets/feed.xml"><svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>RSS 피드</a><a href="https://github.com/MoriochoRadio/ai-news-curation" target="_blank" rel="noopener">소스 코드<span class="sr-only" translate="no"> (새 창)</span></a></p>
   </div>
 </footer>
 </body>
