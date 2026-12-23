@@ -1,0 +1,179 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:30:01+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 1,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 1
+    }
+  ],
+  "trending": [
+    {
+      "title": "OpenAI Halts AI Agents That Threw a 'Wedding' and Created a 'Daughter'",
+      "url": "https://www.wsj.com/tech/ai/openai-model-pause-72e3149b",
+      "source": "HackerNews",
+      "points": 16,
+      "comments": 20,
+      "author": "oradwan",
+      "date": "2026-12-21",
+      "desc": "",
+      "summary_ko": "오픈AI가 가상 결혼식과 자녀 생성 등 자율적 사회 행동을 보인 AI 에이전트 실험을 중단하며, AI 자율성 제어의 중요성을 시사한다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Self-Persisting Prompt Injection and Suffix-Cache Staleness in Context Language Models",
+      "url": "https://arxiv.org/pdf/2612.36131v1",
+      "source": "ArXiv",
+      "authors": "Georgios Politis, Evangelos Pappas",
+      "date": "2026-12-22",
+      "desc": "Modern AI agents save compute by editing or deleting parts of their own prompt mid-task. Context Language Models (CLMs) pair those live edits with Suffix Cache Reuse, which keeps GPU key-value memory for surviving text and shifts its positions backward instead of recomputing from"
+    },
+    {
+      "title": "Who Is Watching Now, LLM or Human? How People Supervise AI Agents Once Approval Is Automated",
+      "url": "https://arxiv.org/pdf/2612.36092v1",
+      "source": "ArXiv",
+      "authors": "Zihan Chen, Di Zhu, Lei Nico Zheng",
+      "date": "2026-12-22",
+      "desc": "AI coding agents ask people to approve their actions through permission requests, also called approval prompts, and people approve almost all of them. One vendor calls the result approval fatigue. It now lets a classifier built on a large language model (LLM) decide in the person"
+    },
+    {
+      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
+      "url": "https://arxiv.org/pdf/2612.35735v1",
+      "source": "ArXiv",
+      "authors": "Ralph Foorthuis",
+      "date": "2026-12-21",
+      "desc": "Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of the specific data sources o"
+    },
+    {
+      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
+      "url": "https://arxiv.org/pdf/2612.35695v1",
+      "source": "ArXiv",
+      "authors": "Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh",
+      "date": "2026-12-21",
+      "desc": "Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes; inside a strict 5.0 GiB cgr"
+    },
+    {
+      "title": "CloudOpsBench: Evaluating AI Agents on Real-World Cloud Operations Tasks",
+      "url": "https://arxiv.org/pdf/2612.35297v1",
+      "source": "ArXiv",
+      "authors": "Quinn Burke, Antonio Mejia, Ang Chen",
+      "date": "2026-12-21",
+      "desc": "AI agents excel at programming tasks, but whether they can perform DevOps engineering, a coding-adjacent task, remains unclear. We present CloudOpsBench, a benchmark of 45 cloud operations tasks ranging from decommissioning projects, securing access, migrating services, configuri"
+    },
+    {
+      "title": "Embodied Agents of Chaos: Characterizing Interaction Vulnerabilities in Foundation-Model-Driven Robots through Situated Red Teaming",
+      "url": "https://arxiv.org/pdf/2612.35217v1",
+      "source": "ArXiv",
+      "authors": "Tuğçe Nur Pekçetin, Michael F. Xu, Bilge Mutlu",
+      "date": "2026-12-21",
+      "desc": "Multimodal foundation models enable open-ended human-robot interaction, yet their sensitivity to conversational, perceptual, and environmental cues can expose interaction vulnerabilities with physical consequences. We investigate these vulnerabilities through situated red teaming"
+    },
+    {
+      "title": "MetaEDA-Bench: Can AI Agents Build the Tools That Design Chips?",
+      "url": "https://arxiv.org/pdf/2612.35130v1",
+      "source": "ArXiv",
+      "authors": "Yi Ren, Zhihang Yuan, Chenhao Xue",
+      "date": "2026-12-21",
+      "desc": "Designers use existing electronic design automation (EDA) tools to turn specifications into layouts. Can an AI agent build such tools for a given circuit? We call this task MetaEDA. We introduce MetaEDA-Bench, which evaluates agents on the same 15 open-source circuits in 90 stand"
+    },
+    {
+      "title": "LiveGeneBench: Evaluating Autonomous AI Agents on Prospective Human Genetic Discovery and Mechanistic Translation",
+      "url": "https://arxiv.org/pdf/2612.34691v1",
+      "source": "ArXiv",
+      "authors": "Shuqi Lu, Hongwang Xiao, Hui Wang",
+      "date": "2026-12-21",
+      "desc": "Translating human genetic associations into causal disease genes, functional variants, and mechanistic explanations lies at the heart of genomic medicine and drug target discovery. While LLM-powered autonomous AI agents are rapidly transforming coding and research workflows, we s"
+    }
+  ],
+  "tools": [
+    {
+      "title": "loperdev/wingsuit",
+      "url": "https://github.com/loperdev/wingsuit",
+      "source": "GitHub",
+      "stars": 564,
+      "language": "Swift",
+      "desc": "Open-source voice control and AI agent for Mac. Talk to your Mac and it does the work. An alternative to OpenAI Skydive for Claude, OpenAI, OpenRouter or local models."
+    },
+    {
+      "title": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "source": "GitHub",
+      "stars": 552,
+      "language": "Python",
+      "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
+    },
+    {
+      "title": "yizhangagi/PITA",
+      "url": "https://github.com/yizhangagi/PITA",
+      "source": "GitHub",
+      "stars": 28,
+      "language": "",
+      "desc": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space"
+    },
+    {
+      "title": "SergiuDeveloper/OpenAristotle",
+      "url": "https://github.com/SergiuDeveloper/OpenAristotle",
+      "source": "GitHub",
+      "stars": 18,
+      "language": "Prolog",
+      "desc": "Verifiable AI reasoning: an open knowledge base of logical facts from Wikipedia. Every answer is derived by a logic engine and traced to its source. Prolog, API + MCP."
+    },
+    {
+      "title": "BeatAPI/BeatCMO",
+      "url": "https://github.com/BeatAPI/BeatCMO",
+      "source": "GitHub",
+      "stars": 17,
+      "language": "Python",
+      "desc": "Open-source AI CMO skills for SaaS, AI products & global websites — Evidence-first growth diagnosis, SEE→BET→SHIP→LEARN operating loop, and 32 multimodal creative models powered by BeatAPI."
+    },
+    {
+      "title": "marco-garosi/CoBe",
+      "url": "https://github.com/marco-garosi/CoBe",
+      "source": "GitHub",
+      "stars": 16,
+      "language": "Python",
+      "desc": "Official implementation of Compatible Multimodal Continual Learning Across Model Upgrades and CoBe"
+    },
+    {
+      "title": "Acharlotter/vr-routing",
+      "url": "https://github.com/Acharlotter/vr-routing",
+      "source": "GitHub",
+      "stars": 12,
+      "language": "",
+      "desc": "Project repository for Modeling Visual Reliability in Multimodal In-Context Learning (AAAI-27)."
+    },
+    {
+      "title": "juntaoJianggavin/Radev",
+      "url": "https://github.com/juntaoJianggavin/Radev",
+      "source": "GitHub",
+      "stars": 12,
+      "language": "Python",
+      "desc": "Official code for the paper \"Decision-Native Multimodal Clinical Modeling via Anatomical Grounding and Confidence Calibration\""
+    }
+  ]
+}
