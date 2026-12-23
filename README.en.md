@@ -2,7 +2,7 @@
 
 🇰🇷 [한국어](README.md) · 🇬🇧 English
 
-> A newsletter-style curation that sums up the AI industry at a glance, every morning.
+> One issue a day: AI news you can read in Korean.
 
 [🌐 Live site](https://MoriochoRadio.github.io/ai-news-curation/)
 
@@ -17,15 +17,16 @@ publishes them as a static newsletter. It runs free forever, with no API keys or
 ## Key Features
 
 - **Fully keyless**: no paid keys (Firecrawl, OpenAI, etc.) required at all.
-- **3 sections**: Trending (HN) · Papers (ArXiv) · Open Source (GitHub)
-- **Korean-friendly UX** (the site targets Korean readers):
-  - Section names shown in Korean (트렌딩/논문/오픈소스 — Trending/Papers/Open Source)
-  - 📌 **Contents and date strip**: on wide screens a full table of contents sits on the left (marks where you are reading); on phones, section tabs. A date strip jumps to the neighbouring days' issues
-  - 🔎 **In-issue search**: live filtering with highlighter marks (archive: dates and lead stories); press `/` to search
-  - 🌙 **Dark mode**: follows the system setting; the toggle stores your choice locally
-  - 🌐 **Korean translation**: Google Translate widget (English original → Korean)
-- **Static site**: HTML generated at build time → no browser-side parser bugs
-- **Archive**: every issue kept by month (publishing calendar shaded by that day's trending count, previous/next navigation, opened issues marked)
+- **3 sections**: Top stories (HackerNews) · Papers (arXiv) · Open Source (GitHub)
+- **Korean first** (the site targets Korean readers): the one-line Korean summary is the headline and the original title sits under it. On days without summaries the original title is the headline.
+- **What an issue contains**
+  - **Top stories**: stories new that day, ordered by upvotes; stories carried over from earlier issues come after, separately
+  - **Earlier coverage**: when a company such as OpenAI or Google appears, its earlier stories are linked with dates
+  - **The week before**: five highly upvoted stories from the last 7 days, so a slow day still gives context
+  - **Papers and open source**: title and topic only; the abstract opens on tap
+- **Finding past issues**: a publishing calendar (shaded by how many new items ran that day), shortcuts by company and topic, and search across every past item ("구글" also finds "Google")
+- **Also**: dark mode, Google Translate for the English parts only, `/` to search, an Atom feed (`assets/feed.xml`)
+- **Static site**: HTML is complete at build time, so it reads fine with JavaScript off
 
 ## View on the Web
 
