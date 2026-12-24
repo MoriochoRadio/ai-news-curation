@@ -1,118 +1,148 @@
-# The AI Brief
+<img src="docs/readme/banner.png" width="100%" alt="The AI Brief — 하루 한 호, 한국어로 읽는 AI 소식. 1인 개인 프로젝트, AI 코딩 도구로 만든 자동 발행 사이트, 2026.06 ~ 12. 85호 발행(그중 83호는 09-30 이후), 09-30 ~ 12-23의 85일 중 83일 발행, 지난 글 867건을 회사 · 주제 · 낱말로 검색. 오른쪽은 12월 22일 호 화면">
 
-🇰🇷 한국어 · 🇬🇧 [English](README.en.md)
+<div align="center">
 
-> 하루 한 호, 한국어로 읽는 AI 소식.
+[![Daily AI Curation](https://github.com/MoriochoRadio/ai-news-curation/actions/workflows/daily.yml/badge.svg)](https://github.com/MoriochoRadio/ai-news-curation/actions/workflows/daily.yml) ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-매일_예약_실행-2088FF?logo=githubactions&logoColor=white) ![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-정적_사이트-222222?logo=githubpages&logoColor=white) ![OpenRouter](https://img.shields.io/badge/OpenRouter-무료_모델_요약-6467F2)
 
-[🌐 라이브 사이트](https://MoriochoRadio.github.io/ai-news-curation/)
+**바로 보기 → [moriochoradio.github.io/ai-news-curation](https://moriochoradio.github.io/ai-news-curation/)**
 
----
+**한국어** | [English](README.en.md)
 
-## 한 줄 요약
+</div>
 
-키 없이 동작하는 무료 소스 3곳(HackerNews · ArXiv · GitHub)에서
-매일 AI 관련 **트렌딩 / 논문 / 오픈소스**를 자동 수집해
-정적 뉴스레터로 발행합니다. 별도 API 키·크레딧 없이 영구 무료로 운영됩니다.
+> [!IMPORTANT]
+> AI 코딩 도구(Claude)로 만든 개인 자동화 프로젝트입니다. 실린 글은 HackerNews · arXiv · GitHub에서 자동으로 모은 것이고, 한국어 문장은 AI 모델이 쓴 요약이라 원문과 다를 수 있습니다. 내가 한 일과 AI가 한 일은 [아래](#ai와-나눈-일)에 나눠 적었습니다.
 
-## 주요 특징
+## 한눈에 보기
 
-- **완전 키리스(Keyless)**: Firecrawl·OpenAI 등 유료 키가 전혀 필요 없습니다.
-- **3개 섹션**: 주요 소식(HackerNews) · 논문(arXiv) · 오픈소스(GitHub)
-- **한국어가 먼저**: 소식은 한국어 한 줄 요약이 제목 자리에, 원제목은 그 아래에 놓입니다. 요약이 없는 날은 원제목이 제목이 됩니다.
-- **한 호의 구성**
-  - **주요 소식**: 그날 새로 실린 글을 추천 많은 순으로. 앞선 호에서 이어진 글은 뒤에 따로 둡니다.
-  - **지난 호의 ○○ 소식**: OpenAI, Google 같은 회사가 나오면 그 회사의 앞선 소식을 날짜와 함께 이어 붙입니다.
-  - **앞선 일주일 화제**: 새 소식이 적은 날에도 흐름을 알 수 있게, 최근 7일에 추천이 많았던 글 다섯 건을 보입니다.
-  - **논문 · 오픈소스**: 제목과 주제만 짧게, 초록은 눌러서 폅니다.
-- **지난 호 찾기**: 발행 달력(칸 농도 = 그날 새로 실린 글 수), 회사와 주제 바로가기, 지난 글 전체 검색. "구글"로 찾아도 Google 글이 나옵니다.
-- **그 밖에**: 다크모드, 영어 글만 옮기는 Google 번역, `/` 키로 검색, RSS 피드(`assets/feed.xml`)
-- **정적 사이트**: 빌드할 때 HTML을 완성하므로 자바스크립트가 꺼져 있어도 읽을 수 있습니다.
+<table>
+<tr><th width="110" align="left">기획 의도</th><td>HackerNews · arXiv · GitHub에 흩어진 AI 소식을 하루 한 번 모아, 서버와 유료 키 없이 한국어 한 줄로 읽게 하자</td></tr>
+<tr><th align="left">기간 · 인원</th><td>2026.06 ~ 12 · 1인 · 개인 프로젝트 (예약 실행으로 매일 발행, 2026-12-23 호까지 확인)</td></tr>
+<tr><th align="left">기술</th><td>Python 3.11 (표준 라이브러리 + PyYAML) · GitHub Actions · GitHub Pages · OpenRouter 무료 모델 · HTML · CSS · JavaScript (프레임워크 없음)</td></tr>
+<tr><th align="left">내 역할</th><td><b>주제와 요구사항을 정하고, AI 코딩 도구(Claude)가 만든 코드를 실행해 확인한 뒤 반영 · API 키 등록과 GitHub Pages 배포 설정</b></td></tr>
+<tr><th align="left">주요 결과</th><td><b>85호</b> 발행 (지금 형식의 날짜별 파일 기준, 2026-06-13 ~ 12-23, 그중 83호는 발행이 끊긴 원인을 고친 09-30 이후)<br>09-30 ~ 12-23의 85일 가운데 <b>83일</b> 발행<br>지난 글 <b>867건</b>을 회사 · 주제 · 낱말로 검색, 자동 테스트 38개 통과</td></tr>
+</table>
 
-## 웹으로 보기
+<p align="center">
+<a href="#1-왜-만들었나">왜 만들었나</a> ·
+<a href="#2-무엇을-하나">무엇을 하나</a> ·
+<a href="#3-어떻게-만들었나">어떻게 만들었나</a> ·
+<a href="#4-결과와-한계">결과와 한계</a> ·
+<a href="#5-리뷰">리뷰</a> ·
+<a href="#코드와-실행">코드와 실행</a>
+</p>
 
-- 메인: https://MoriochoRadio.github.io/ai-news-curation/
-- 아카이브: https://MoriochoRadio.github.io/ai-news-curation/archive.html
-- 개별 호 예시: `issues/2026-07-08.html`
+## 1. 왜 만들었나
 
-## 구성 / 키워드
+AI 소식은 커뮤니티(HackerNews), 논문(arXiv), 오픈소스(GitHub)에 따로 올라오고 대부분 영어입니다. 처음에는 크레딧을 쓰는 검색 서비스로 모았는데, 크레딧이 떨어진 날에는 빈 호가 나갔습니다(옛 형식 23호 중 16호).
 
-| 항목 | 내용 |
-|------|------|
-| 수집 주제 | AI 에이전트, LLM 추론, 멀티모달, 오픈소스 AI, AI 도구의 Rust, AI 안전성 |
-| 소스 | HackerNews Algolia API · ArXiv API · GitHub Search API |
-| 산출물 | `data/YYYY-MM-DD.json` → `index.html` / `archive.html` / `issues/*.html` / `assets/search-index.json` / `assets/feed.xml` |
-| 배포 | GitHub Pages (자동) |
-| 실행 | GitHub Actions (매일 KST 07:23 예약 — 스케줄 지연 감안) |
+| 문제 | 지금은 | 이 프로젝트는 |
+|---|---|---|
+| **흩어진&nbsp;출처** | 소식 · 논문 · 오픈소스를 세 곳에서 따로 찾아봄 | 세 곳을 하루 한 번 모아 한 호로 묶고, 앞선 호에 이미 실린 글은 새 글과 나눠 보여 줌 |
+| **영어&nbsp;제목** | 제목만 봐서는 무슨 일인지 바로 알기 어려움 | 추천 많은 소식 5건까지 한국어 한 줄 요약을 제목 자리에 두고, 원제목은 그 아래에 둠 |
+| **끊기는&nbsp;자동화** | 크레딧제 서비스가 멈추면 빈 호가 나가고, 고정한 모델 하나가 사라지면 요약이 끊김 | 키 없이 쓸 수 있는 공개 API 세 곳으로 모으고, 요약이 실패해도 원문 제목으로 발행 |
 
-## 자동화
+## 2. 무엇을 하나
 
-- 매일 **KST 07:23**(UTC 22:23)에 GitHub Actions가 실행되도록 예약돼 있습니다(정각 혼잡을 피하고, GitHub 스케줄의 평균 2시간대 지연을 감안).
-- 수집 → 빌드(정적 HTML) → 커밋·push → GitHub Pages 배포까지 전 과정이 자동입니다.
-- **사람이 손봐야 할 때만 실패합니다.** 마지막 `health` 잡이 키 거부, 며칠 연속 요약 0건, 일주일 연속 소스 0건, push 실패 같은 경우에만 빨간불을 켜고 GitHub이 실패 메일을 보냅니다. 일시 장애는 재시도와 다음 날 실행으로 스스로 풀리므로 알리지 않습니다.
-- `workflow_dispatch`로 수동 실행도 가능합니다(Actions 탭 → Run workflow).
+매일 한 번 세 곳에서 AI 관련 글을 모아 하루치 JSON으로 저장하고, 그 파일들로 그날의 호 · 지난 호 목록 · 검색 색인 · 피드를 만들어 GitHub Pages에 올립니다.
 
-## 왜 이렇게 만들었나 — 기술 선택 Q&A
+<img src="docs/readme/screens.png" width="100%" alt="배포된 사이트의 휴대폰 화면 세 장(2026-12-24 캡처). 1번 하루치 호: 12월 22일 화요일 제84호. 주요 소식의 제목 자리에 한국어 한 줄 요약이 놓이고 그 아래에 영어 원제목과 추천 190 · 댓글 135, 이어서 지난 호의 OpenAI 소식이 날짜와 함께 붙는다. 2번 지난 호: 2026년 6월 13일부터 85호, 회사와 주제 바로가기(Anthropic 45, Google 23, OpenAI 15, 성능 평가 95, 멀티모달 93 등), 그날 새로 실린 글 수로 칠한 12월 발행 달력. 3번 지난 글 검색: 구글로 찾으면 23건이 나오고 한국어 요약의 구글과 원제목의 Google이 함께 칠해진다">
 
-**Q. 왜 정적 사이트인가?**
-A. 하루 한 번 갱신되는 콘텐츠라 요청마다 렌더링할 이유가 없습니다. 빌드 시점에 HTML을 완성해 두면 서버·DB 없이 GitHub Pages만으로 배포되고, 브라우저 쪽 자바스크립트 파싱·렌더링 의존이 없어 어떤 환경에서도 깨지지 않습니다.
+| 쓰는 사람 | 할 수 있는 일 |
+|---|---|
+| **그날 소식을 훑는 사람** | 한국어 한 줄로 주요 소식을 읽고, 같은 회사의 앞선 소식과 앞선 일주일 화제 5건을 이어 봄. 논문은 제목과 주제를 먼저 보고 초록은 눌러서 폄 |
+| **지난 글을 찾는 사람** | 발행 달력, 회사 8곳 · 주제 10개 바로가기, 전체 검색으로 찾음 ("구글"로 찾아도 Google 글이 나옴) |
+| **구독하는 사람** | RSS 리더에서 피드(`assets/feed.xml`, Atom 형식)로 최근 20호를 받아 봄 |
 
-**Q. 왜 HackerNews·ArXiv·GitHub 세 소스인가?**
-A. 셋 다 API 키·크레딧 없이 호출할 수 있는 공개 API이면서, 트렌딩(커뮤니티 반응)·논문(연구)·오픈소스(실제 구현)라는 서로 다른 관점을 보완적으로 커버합니다. 초기에 쓰던 Firecrawl 같은 크레딧제 소스는 크레딧 소진이 곧 서비스 중단이라 제거했습니다.
+## 3. 어떻게 만들었나
 
-**Q. 수집 스크립트는 왜 표준 라이브러리 위주인가?**
-A. 외부 의존성은 `pyyaml` 하나뿐이고 HTTP 호출도 `urllib`로 직접 합니다. 의존성이 적을수록 매일 도는 GitHub Actions 러너에서 설치가 빠르고, 몇 년 뒤에도 깨질 여지가 적기 때문입니다. `pyyaml`조차 없으면 내장 기본 설정으로 폴백해 동작합니다.
+수집(`curate.py`)과 화면 만들기(`build.py`)를 나눴습니다. 하루치 JSON이 원본으로 남아서, 화면 틀을 바꾸면 다음 빌드에서 지난 호 전체가 새 틀로 다시 만들어집니다(12월에 화면을 세 번 바꿨습니다).
 
-**Q. LLM 한국어 요약은 왜 '옵션'으로 설계했나?**
-A. `OPENROUTER_API_KEY`가 있으면 무료 모델로 한 줄 요약을 덧붙이고, 없거나 호출이 실패해도 원문 그대로 발행합니다. 외부 유료 서비스가 단일 실패 지점이 되어 "영구 무료·무중단" 원칙을 깨는 일을 막기 위해서입니다. 무료 모델은 몇 달 단위로 생기고 사라지므로 모델 이름을 고정하지 않고, 실행할 때마다 OpenRouter 공개 모델 목록에서 살아 있는 무료 모델을 골라 씁니다. 최근 며칠 계속 429·404로 막힌 모델은 뒤로 미루고, 마지막 시도는 항상 무료 라우터 `openrouter/free`에 남겨 둡니다.
+```mermaid
+flowchart LR
+    S[주제 · 키 · 배포 설정<br/>config.yaml · Secrets · Pages] --> A[예약 실행<br/>GitHub Actions 매일]
+    A --> B[수집<br/>HackerNews · arXiv · GitHub]
+    B --> C[한국어 한 줄 요약<br/>OpenRouter 무료 모델]
+    C --> D[하루치 원본<br/>날짜별 JSON]
+    D --> E[정적 빌드<br/>호 · 지난 호 · 검색 색인 · 피드]
+    E --> F[커밋 · push<br/>GitHub Pages 배포]
+    F --> H[상태 점검 health<br/>사람이 볼 일만 실패]
+    H -.-> R[결과 확인<br/>고친 코드 반영]
+    classDef mine fill:#FFFFFF,stroke:#C8322B,stroke-width:3px,color:#C8322B
+    classDef plain fill:#FFFFFF,stroke:#9AA0A8,stroke-width:1px,color:#2B3038
+    class S,R mine
+    class A,B,C,D,E,F,H plain
+```
 
-**Q. 왜 GitHub Actions 스케줄로 수집하나?**
-A. 별도 서버 없이 매일 크론으로 실행되고, 결과를 저장소에 커밋·push하므로 매 호의 데이터 이력이 git 히스토리로 남습니다. 수집 결과가 0건이면 런을 의도적으로 실패 처리해, 소스 장애를 조용히 넘기지 않고 Actions 알림으로 드러냅니다.
+<p align="center"><sub>빨간 굵은 테두리 = 내가 정하고 확인하는 부분 · 회색 = AI 코딩 도구로 만든 자동 단계</sub></p>
 
-**Q. 수집 결과를 왜 JSON으로 먼저 저장하고 HTML은 따로 빌드하나?**
-A. 수집(`curate.py`)과 표현(`build.py`)을 분리하기 위해서입니다. `data/*.json`이 원본 아카이브 역할을 하므로, 디자인을 바꿔도 과거 호 전체를 새 템플릿으로 재빌드할 수 있습니다.
+### AI와 나눈 일
 
-## 로컬에서 직접 실행하기
+| | 맡은 일 |
+|---|---|
+| **AI&nbsp;코딩&nbsp;도구** | 수집기 · 빌드 스크립트 · 화면(CSS · JavaScript) · 워크플로 · 테스트 38개 작성, 고장 원인 정리와 수리. 지금 코드(스크립트 · 테스트 · 화면 · 워크플로 · 설정) 3,551줄 중 3,086줄(87%)이 `Co-Authored-By: Claude`가 붙은 커밋에서 마지막으로 바뀐 줄이고, 나머지 465줄은 도구 표기가 없는 2026-06 ~ 07 커밋에서 온 줄입니다 (git blame, 2026-12-24) |
+| **나** | 주제와 요구사항을 정함, AI가 만든 코드를 실행해 확인한 뒤 내 계정으로 반영, OpenRouter 키 등록과 GitHub Pages 배포 설정 |
+
+<img src="docs/readme/recovery.png" width="100%" alt="고치기 전(2026-07-09 ~ 09-29): 예약 실행 83회가 모두 성공으로 끝났지만, 커밋만 하고 push하지 않아 저장소에 남은 호는 0개. 고친 뒤(2026-09-30 ~ 12-23) 워크플로가 매일 하는 순서: 수집 · 빌드(한 건도 못 모으면 그 자리에서 실패), 커밋 · push(실패하면 3번까지 다시 시도), Pages 배포(그날 호를 사이트에 올림), health 점검(사람이 볼 일만 실패로 알림). 결과는 85일 중 83일 발행, 10-01부터의 예약 실행 84회 중 82회 성공">
+
+<p align="center"><sub>실행 횟수는 GitHub Actions 기록, 발행한 날은 <code>data/</code>의 날짜별 파일로 셌습니다 (2026-12-24).</sub></p>
+
+<table>
+<tr><th width="70" align="left">상황</th><td>2026-07-09 ~ 09-29의 예약 실행 83회가 모두 성공으로 끝났는데, 저장소에 남은 호는 하나도 없었습니다. 워크플로가 커밋만 하고 push하지 않아 전날 호의 주소가 열리지 않았고, 고정해 둔 무료 요약 모델도 사라져 요약이 0건이었습니다.</td></tr>
+<tr><th align="left">한 일</th><td>Claude와 함께 만든 수정(커밋 <code>012463f</code>)으로 재시도하는 push 단계를 넣고, 요약 모델은 실행 때마다 공개 목록에서 고르게 바꿨습니다. 키 거부 · 요약 3회 연속 0건 · 소스 7회 연속 0건 · push 실패일 때만 실패하는 <code>health</code> 작업을 맨 뒤에 붙였습니다.</td></tr>
+<tr><th align="left">결과</th><td>09-30부터 12-23까지 <b>85일 중 83일</b> 호가 저장소에 남았습니다. 11-16에 겹친 실행으로 push가 실패하자 <code>health</code>가 실패로 알렸고, 같은 날 고쳤습니다.</td></tr>
+</table>
+
+## 4. 결과와 한계
+
+| 항목 | 결과 |
+|---|---|
+| 발행 | **85호** (2026-06-13 ~ 12-23, 지금 형식인 `data/`의 날짜별 파일 기준), 그중 83호가 09-30 이후. 옛 형식 마크다운 호 23개는 06-13 하나만 지금 형식으로 옮겨 이 수에 들어 있고, 나머지 22개는 세지 않음. 09-30 ~ 12-23의 85일 가운데 **83일** 발행했고, 빠진 이틀은 예약 실행이 자정을 넘겨 시작된 날 |
+| 예약&nbsp;실행 | 10-01 ~ 12-23 **84회 중 82회 성공** (GitHub Actions 기록, 09-30 아침 실행은 고치기 전 코드로 돌아 뺌). 실패는 Pages 배포 단계 1회, 겹친 실행의 push 충돌 1회 |
+| 한국어&nbsp;요약 | 09-30 이후 83호 중 **71호**에 한 건 이상 실림. 11-26부터 26호는 모두 실림 |
+| 지난&nbsp;글 | 검색 색인 **867건** (소식 210 · 논문 450 · 오픈소스 207), 같은 글은 한 번만 셈 |
+| 테스트 | 수집 · 빌드 규칙 **38개 통과** (네트워크 없이 실행) |
+
+숫자는 2026-12-24에 저장소 파일과 실행 기록에서 다시 센 값이고, 호 수와 색인은 매일 늘어납니다.
+
+> [!WARNING]
+> **한계** — 한국어 요약은 HackerNews 소식 상위 5건에만 붙고, 무료 모델이 쓴 문장을 사람 검수 없이 실어서 원문과 다를 수 있습니다. 2026-07-09 ~ 09-29의 호는 저장되지 않아 남아 있지 않습니다. 예약 시각은 07:23(KST)이지만 실제 시작은 중앙값으로 3.9시간 늦었고(10-01 ~ 12-23의 84회), 설정한 주제 6개 중 앞의 3개만 검색에 쓰입니다. 읽는 사람 수는 재지 않았습니다.
+
+## 5. 리뷰
+
+여섯 달 동안 자동 발행은 세 가지로 조용히 고장 났습니다 — 크레딧이 떨어져 빈 호가 나갔고(6 ~ 7월), push가 빠져 호가 남지 않았고(7 ~ 9월), 요약이 두 차례 끊겼습니다(고정한 무료 모델이 사라졌을 때, 그리고 시도 횟수 상한에 걸려 마지막 무료 모델이 불리지 않던 10 ~ 11월). 세 가지 모두 **실행은 성공으로 표시되는데 기대한 결과(내용 · 저장된 호 · 요약)가 빠져 있었고**, 그때마다 결과를 직접 세는 점검(0건이면 실패 · 연속 0건 알림 · push 실패 알림)을 더했습니다.
+
+**다시 한다면** 실행이 성공했는지가 아니라 그날 호 파일이 저장소에 생겼는지를 처음부터 성공 조건으로 두겠습니다.
+
+## 코드와 실행
+
+| 위치 | 내용 |
+|---|---|
+| [`scripts/curate.py`](scripts/curate.py) | 수집(HackerNews · arXiv · GitHub), 한국어 요약, 하루치 JSON 저장, 알릴 일 판단 |
+| [`scripts/build.py`](scripts/build.py) | 하루치 JSON 전체 → 최신 호 · 지난 호 · 호별 페이지 · 검색 색인 · 피드 |
+| [`assets/`](assets/) | 화면 스타일(`style.css`), 검색 · 다크모드 · 번역(`site.js`), 생성된 검색 색인과 피드 |
+| [`tests/`](tests/) | 수집 · 빌드 규칙 테스트 38개 |
+| [`.github/workflows/daily.yml`](.github/workflows/daily.yml) | 예약 실행 · 수집 · 빌드 · push · Pages 배포 · 상태 점검 |
+| [`data/`](data/) · [`issues/`](issues/) | 날짜별 원본 JSON · 호별 고정 주소 페이지 |
 
 ```bash
-# 1) 저장소 복제
-git clone https://github.com/MoriochoRadio/ai-news-curation.git
-cd ai-news-curation
-
-# 2) 수집 (키 불필요)
 pip install pyyaml
-python scripts/curate.py
-
-# 3) 정적 사이트 빌드
-python scripts/build.py
-python -m unittest tests/test_build.py   # 선택: 빌드 규칙 검사
-
-# 4) 로컬 확인
-python -m http.server 8000
-# 브라우저에서 http://localhost:8000 접속
+python -m unittest discover -s tests   # 테스트 38개 (네트워크 없이)
+python scripts/build.py                # data/*.json으로 사이트 전체를 다시 만듦
+python -m http.server 8000             # http://localhost:8000 에서 확인
 ```
 
-> 💡 `OPENROUTER_API_KEY` 환경변수를 설정하면
-> 트렌딩 항목에 **한국어 한 줄 요약**이 자동 추가됩니다(선택 사항).
-> 키가 없어도 파이프라인은 정상 동작합니다.
+Python 3.11(워크플로 기준, 위 명령은 3.12에서 확인)과 PyYAML이 필요하고, Windows에서 출력 인코딩 오류가 나면 `PYTHONUTF8=1`을 붙입니다. 수집(`scripts/curate.py`)은 GitHub Actions에서 돌고, 한국어 요약에는 `OPENROUTER_API_KEY`가 필요합니다.
 
-## 설정 커스터마이징
+## 더 보기
 
-`config.yaml`에서 수집 주제와 한국어 라벨을 바꿀 수 있습니다.
+| 문서 | 내용 |
+|---|---|
+| [프로젝트&nbsp;기록&nbsp;전체](docs/프로젝트_기록.md) | 이전 README 전체 (주요 특징 · 자동화 설명 · 기술 선택 Q&A · 설정 바꾸기) |
+| [기술&nbsp;선택&nbsp;Q&A](docs/프로젝트_기록.md#왜-이렇게-만들었나--기술-선택-qa) | 정적 사이트 · 세 소스 · 표준 라이브러리 · 요약을 옵션으로 둔 이유 |
+| [워크플로](.github/workflows/daily.yml) · [실행&nbsp;기록](https://github.com/MoriochoRadio/ai-news-curation/actions/workflows/daily.yml) | 매일 하는 순서와 날마다의 실행 결과 |
+| [최신&nbsp;호](https://moriochoradio.github.io/ai-news-curation/) · [지난&nbsp;호](https://moriochoradio.github.io/ai-news-curation/archive.html) · [피드](https://moriochoradio.github.io/ai-news-curation/assets/feed.xml) | 배포된 사이트 |
+| [옛&nbsp;형식&nbsp;발행물](daily/) | 2026-06-13 ~ 07-05의 마크다운 호 23개 (크레딧을 쓰는 검색 서비스로 모으던 때) |
+| [ai-daily-trends](https://github.com/MoriochoRadio/ai-daily-trends) | 같은 날 만든 다른 수집 사이트 (GitHub Trending · Hacker News · Reddit 등) |
 
-```yaml
-topics:
-  - "AI agents"
-  - "LLM reasoning"
-topic_labels:
-  "AI agents": "AI 에이전트"
-  "LLM reasoning": "LLM 추론"
-```
-
-## 기여 / 피드백
-
-관심 주제, 새로운 키리스 소스 제안, 디자인/UX 개선 의견은
-이슈나 PR로 자유롭게 남겨주세요.
-
----
-
-*자동 수집 · HackerNews · ArXiv · GitHub — 키 없이 매일 발행*
+<sub>출처: HackerNews (Algolia 검색 API) · arXiv API · GitHub Search API · 요약: OpenRouter 무료 모델 · 글꼴: Pretendard<br>한국어 문장은 AI 모델이 쓴 요약이라 원문과 다를 수 있고, 추천 · 댓글 수는 모은 때 기준입니다.</sub>
