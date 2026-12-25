@@ -1,0 +1,242 @@
+{
+  "date": "2026-12-25",
+  "generated_at": "2026-12-25T11:37:35+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 5,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": null,
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "not_found",
+      "status": 404
+    },
+    {
+      "model": "~z-ai/glm-latest:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "z-ai/glm-5.3:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "outcome": "empty",
+      "finish": "length"
+    },
+    {
+      "model": "openrouter/free",
+      "outcome": "empty",
+      "finish": "length"
+    },
+    {
+      "model": "openrouter/free",
+      "outcome": "empty",
+      "finish": "length"
+    }
+  ],
+  "trending": [
+    {
+      "title": "Firecracker vs. GVisor for AI Agent Sandboxes",
+      "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
+      "source": "HackerNews",
+      "points": 212,
+      "comments": 103,
+      "author": "rtam07",
+      "date": "2026-12-23",
+      "desc": ""
+    },
+    {
+      "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+      "url": "https://news.ycombinator.com/item?id=51039208",
+      "source": "HackerNews",
+      "points": 121,
+      "comments": 121,
+      "author": "tabs_and_coffee",
+      "date": "2026-12-24",
+      "desc": ""
+    },
+    {
+      "title": "Anthropic's \"shadow company\" of AI agents",
+      "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+      "source": "HackerNews",
+      "points": 100,
+      "comments": 93,
+      "author": "yigalirani",
+      "date": "2026-12-23",
+      "desc": ""
+    },
+    {
+      "title": "Ask HN: How are you staying sane with Agentic coding?",
+      "url": "https://news.ycombinator.com/item?id=51028081",
+      "source": "HackerNews",
+      "points": 41,
+      "comments": 38,
+      "author": "krishmakochhar",
+      "date": "2026-12-23",
+      "desc": ""
+    },
+    {
+      "title": "Show HN: Jade – A local-first Markdown workspace for humans and AI agents",
+      "url": "https://github.com/ianchitdas/Jade",
+      "source": "HackerNews",
+      "points": 18,
+      "comments": 7,
+      "author": "anchit555",
+      "date": "2026-12-23",
+      "desc": ""
+    }
+  ],
+  "papers": [
+    {
+      "title": "Open-Ended Capability Expansion for Robots with General-Purpose Agents",
+      "url": "https://arxiv.org/pdf/2612.40243v1",
+      "source": "ArXiv",
+      "authors": "Xingrong Diao, Hui Cheng",
+      "date": "2026-12-24",
+      "desc": "Research on general-purpose robots often focuses on policies that generalize across tasks, environments, and embodiments. Meanwhile, general-purpose AI agents can increasingly solve unfamiliar problems, and open-source communities give them access to algorithms, models, and softw"
+    },
+    {
+      "title": "Mobility General Intelligence: A Conceptual Exploration",
+      "url": "https://arxiv.org/pdf/2612.40144v1",
+      "source": "ArXiv",
+      "authors": "Xingyi He, Zhijie Qiao, Xujie Song",
+      "date": "2026-12-24",
+      "desc": "Mobility AI, exemplified by autonomous vehicles and drones, has made substantial progress and is increasingly deployed in the physical world, while the prevailing approach remains to train each model on large datasets collected for its particular embodiment and operating tasks. T"
+    },
+    {
+      "title": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+      "url": "https://arxiv.org/pdf/2612.39766v1",
+      "source": "ArXiv",
+      "authors": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao",
+      "date": "2026-12-23",
+      "desc": "Can AI agents rebuild a website simply by interacting with it? We introduce WebsiteBench, a benchmark of 70 full-stack websites built and reviewed by experts. In each task, an agent has 16 hours to explore a reference website through a browser and build an offline replica that ma"
+    },
+    {
+      "title": "New Record Variational Energy Certificate for FeMoCo via an AI-Discovered Orbital Basis",
+      "url": "https://arxiv.org/pdf/2612.39749v1",
+      "source": "ArXiv",
+      "authors": "Shang Li, Muheng Li, Mohan Jiang",
+      "date": "2026-12-23",
+      "desc": "We asked two teams of AI agents to tighten the ground-state energy bound for the 76-orbital model of nitrogenase's iron-molybdenum cofactor (FeMoCo). Although the exact energy is unknown, each trial wavefunction gives a verifiable upper bound. One team discovered response compres"
+    },
+    {
+      "title": "Approval Is Not Discovery: When Can a Model of the Scientist Steer a Discovery Agent?",
+      "url": "https://arxiv.org/pdf/2612.39205v1",
+      "source": "ArXiv",
+      "authors": "Nicholas Chen",
+      "date": "2026-12-23",
+      "desc": "AI agents increasingly propose scientific experiments, and scientists often decide which ones to pursue before outcomes are available. One criterion for delegating this review to a model is whether it agrees with a scientist as often as two independent reviews by that scientist a"
+    },
+    {
+      "title": "MetaEnv: Learning to Build an Agent-Native World",
+      "url": "https://arxiv.org/pdf/2612.39189v1",
+      "source": "ArXiv",
+      "authors": "Zihao Li, Sirui Chen, Xuying Ning",
+      "date": "2026-12-23",
+      "desc": "While much of AI agent research asks how agents can adapt to the real world, the world is not necessarily well-suited to AI agents. We advance an alternative perspective that the world itself can be adapted to better support AI agents. We introduce Agentic World Optimization, a n"
+    },
+    {
+      "title": "The Agent That Didn't Look: Causally Verified Detection of Investigative Omission as Insider Risk in Autonomous Agents",
+      "url": "https://arxiv.org/pdf/2612.39179v1",
+      "source": "ArXiv",
+      "authors": "Malvika Singh",
+      "date": "2026-12-23",
+      "desc": "Autonomous AI agents with standing credentials are a new kind of insider, yet every detector for them scores only the actions an agent executed. This paper studies the opposite failure: an agent that never takes a high-value investigative action it could have taken, through negli"
+    },
+    {
+      "title": "Some Things Are Best Left Remembered: The Privacy Cost of Forgetting in AI Agents",
+      "url": "https://arxiv.org/pdf/2612.39085v1",
+      "source": "ArXiv",
+      "authors": "Igor Santos-Grueiro",
+      "date": "2026-12-23",
+      "desc": "Language-model agents now act for the same user again and again, on services that keep a linked record of every choice. Deleting the agent's memory is the standard way to protect the user. We show that, against a service that links choices, deletion can reveal more than keeping t"
+    }
+  ],
+  "tools": [
+    {
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "source": "GitHub",
+      "stars": 1697,
+      "language": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+    },
+    {
+      "title": "StanislavV01/pdfctx",
+      "url": "https://github.com/StanislavV01/pdfctx",
+      "source": "GitHub",
+      "stars": 1223,
+      "language": "Python",
+      "desc": "Document retrieval for AI agents (PDF, Word, PowerPoint, HTML). Same FinanceBench accuracy as PageIndex (97%) with no LLM at indexing; local MCP server, ~50 ms search."
+    },
+    {
+      "title": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "source": "GitHub",
+      "stars": 956,
+      "language": "Java",
+      "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root."
+    },
+    {
+      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "source": "GitHub",
+      "stars": 914,
+      "language": "TypeScript",
+      "desc": "LokoSpace AI Desktop — Multi-agent workspace, Agent Harness & AI plugin framework. Bring Claude Code, Codex and DeepSeek Harness into group chats. Build and monetize AI plugins with native UI, SOP orchestration and FDE solutions. 多智能体协作、智能体群聊、AI 插件开发与商业化、企业级 FDE 解决方案。"
+    },
+    {
+      "title": "clipy-recorder/video-to-markdown",
+      "url": "https://github.com/clipy-recorder/video-to-markdown",
+      "source": "GitHub",
+      "stars": 839,
+      "language": "Shell",
+      "desc": "Convert any video to Markdown for AI agents: YouTube, Loom or MP4 to a timestamped transcript, key moments and screenshots. Open source, no account. Powered by Clipy."
+    },
+    {
+      "title": "thom-heinrich/piratecontextprotocol",
+      "url": "https://github.com/thom-heinrich/piratecontextprotocol",
+      "source": "GitHub",
+      "stars": 787,
+      "language": "Python",
+      "desc": "A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich."
+    },
+    {
+      "title": "bubugx/lumo",
+      "url": "https://github.com/bubugx/lumo",
+      "source": "GitHub",
+      "stars": 763,
+      "language": "TypeScript",
+      "desc": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署"
+    },
+    {
+      "title": "mocasus/unprompted",
+      "url": "https://github.com/mocasus/unprompted",
+      "source": "GitHub",
+      "stars": 746,
+      "language": "JavaScript",
+      "desc": "Art-directed web design engine & anti-slop filter for AI coding agents: 7 WCAG-checked archetypes, Tailwind v4 & shadcn exporters, 67-check evidence gate + auto-fixer, and a 6-tool MCP server."
+    }
+  ]
+}
