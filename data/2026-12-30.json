@@ -1,0 +1,217 @@
+{
+  "date": "2026-12-30",
+  "generated_at": "2026-12-30T11:45:03+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 4,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "particle-ai/particle-1:free",
+  "summary_attempts": [
+    {
+      "model": "prime-intellect/intellect-4:free",
+      "outcome": "rate_limited",
+      "status": 429
+    },
+    {
+      "model": "particle-ai/particle-1:free",
+      "outcome": "ok",
+      "served_by": "particle-ai/particle-1:free",
+      "n": 4
+    }
+  ],
+  "trending": [
+    {
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "HackerNews",
+      "points": 72,
+      "comments": 7,
+      "author": "champike",
+      "date": "2026-12-29",
+      "desc": "",
+      "summary_ko": "AI 공격 에이전트를 무한 미끼 미로에 가두는 Trapman은 자율 공격 실험과 방어 연구를 안전하게 확장하는 도구다."
+    },
+    {
+      "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+      "url": "https://buildwithchorus.com/review",
+      "source": "HackerNews",
+      "points": 55,
+      "comments": 1,
+      "author": "arielr",
+      "date": "2026-12-29",
+      "desc": "",
+      "summary_ko": "Chorus Review는 멀티모달 리뷰로 코드 리뷰 병목을 줄여 팀의 변경 검토 속도와 품질을 함께 높이려는 도구다."
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "HackerNews",
+      "points": 42,
+      "comments": 0,
+      "author": "mikemo88",
+      "date": "2026-12-29",
+      "desc": "",
+      "summary_ko": "Niels Provos가 bcrypt와 허니팟, AI 에이전트의 실패 시나리오를 짚어 보안 설계에서 사전 대비가 왜 중요한지 보여준다."
+    },
+    {
+      "title": "Show HN: Multiplayer ADE for Teams Alignment",
+      "url": "https://chord.xerus.ai",
+      "source": "HackerNews",
+      "points": 17,
+      "comments": 5,
+      "author": "raghav0610",
+      "date": "2026-12-28",
+      "desc": "",
+      "summary_ko": "Multiplayer ADE는 팀 정렬을 위한 협업 개발 환경으로 여러 에이전트와 사람이 같은 맥락에서 작업하게 돕는다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "GATOR: What Makes Conversations Successful in Collaborative Navigation?",
+      "url": "https://arxiv.org/pdf/2612.45603v1",
+      "source": "ArXiv",
+      "authors": "Kourosh T. Baghaei, Dieter Pfoser, Antonis Anastasopoulos",
+      "date": "2026-12-28",
+      "desc": "When people navigate together, they acquire knowledge from the environment and communicate through language to build a shared mental model of it. How they do so when neither knows where the other is remains understudied, particularly outdoors. To study this setting, we developed "
+    },
+    {
+      "title": "Agentic Interactive Real-to-Sim for Robotic Manipulation",
+      "url": "https://arxiv.org/pdf/2612.45572v1",
+      "source": "ArXiv",
+      "authors": "Jiaxin Yang, Zofie Christian, Pranay Thangeda",
+      "date": "2026-12-28",
+      "desc": "Images and video alone often fail to provide enough information to be able to faithfully recover a scene in its entirety, as occlusions hide geometry, and physical parameters such as mass and friction cannot be identified without interaction. Traditional active-perception methods"
+    },
+    {
+      "title": "Zeta: One Log, Many Consumers -- A Database Family Built for AI Agents",
+      "url": "https://arxiv.org/pdf/2612.45476v1",
+      "source": "ArXiv",
+      "authors": "Gene Zhang",
+      "date": "2026-12-28",
+      "desc": "AI agents are becoming a new kind of database user. They build and operate enterprise applications whose business data is as large as any, and they keep state of their own: they explore and back out, keep append-only records of what they did, run everywhere from a browser tab to "
+    },
+    {
+      "title": "The Cost of Autonomy for AI Agents with Hidden Errors",
+      "url": "https://arxiv.org/pdf/2612.45280v1",
+      "source": "ArXiv",
+      "authors": "Kavya Saluja, Ehsan Aghazadeh, Hossein Pishro-Nik",
+      "date": "2026-12-28",
+      "desc": "AI agents are starting to make many decisions on their own, such as approving payments or changing bookings, and they often get no sign when a decision is wrong. We ask how such an agent can act on its own and still guarantee, with high probability, that the total harm of its mis"
+    },
+    {
+      "title": "Bounded AI Agents for Small Security Teams: An Open-Source Agentic SOC on a Basic SIEM",
+      "url": "https://arxiv.org/pdf/2612.45199v1",
+      "source": "ArXiv",
+      "authors": "Edwin Kairu, Noah Shumba",
+      "date": "2026-12-28",
+      "desc": "Security teams protecting Digital Public Infrastructure in resource-constrained regions, such as much of sub-Saharan Africa, face far more SIEM alerts than they can read, with few analysts and little budget for commercial AI products. We present an open-source agentic security op"
+    },
+    {
+      "title": "Real Work Takes Time: Durable Event-Driven Continuation for AI Agents",
+      "url": "https://arxiv.org/pdf/2612.45175v1",
+      "source": "ArXiv",
+      "authors": "Mukul Singh",
+      "date": "2026-12-28",
+      "desc": "An agent need not run continuously to keep a long-lived objective. We propose TriggerDSL, a restricted contract for future continuation conditions. A conventional control plane owns checkpoints, observations, and wake delivery; the model runs only for bounded reasoning episodes. "
+    },
+    {
+      "title": "Gamification Is All You Need",
+      "url": "https://arxiv.org/pdf/2612.45075v1",
+      "source": "ArXiv",
+      "authors": "Bill X. Huang, Hui Xie, Jinxin Yao",
+      "date": "2026-12-28",
+      "desc": "We propose a cloud robotics architecture based on a persistent multiplayer world shared by human teachers and AI agents. HARIX Cloud Brain maintains the digital-twin world model. The super-agent plays the game as the robot apprentice and controls the robot's digital twin. The hum"
+    },
+    {
+      "title": "LiveTrainBench: Evaluating AI Agents as Online Training Supervisors",
+      "url": "https://arxiv.org/pdf/2612.44999v1",
+      "source": "ArXiv",
+      "authors": "Xinbo Wu, Yueheng Zhang, Hongyi Cai",
+      "date": "2026-12-28",
+      "desc": "Deep neural network training often encounters mid-run instabilities and regime shifts, including language-model curvature spikes, noisy-label memorization, long-tail classifier skew, continual plasticity loss, and stiff PDE plateaus, that fixed pre-run recipes struggle to handle."
+    }
+  ],
+  "tools": [
+    {
+      "title": "andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai",
+      "source": "GitHub",
+      "stars": 2085,
+      "language": "TypeScript",
+      "desc": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts."
+    },
+    {
+      "title": "mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "source": "GitHub",
+      "stars": 1994,
+      "language": "Python",
+      "desc": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill."
+    },
+    {
+      "title": "n8n-io/werk",
+      "url": "https://github.com/n8n-io/werk",
+      "source": "GitHub",
+      "stars": 931,
+      "language": "TypeScript",
+      "desc": "Your daily workspace for AI work with agents and bots"
+    },
+    {
+      "title": "nassim-arifette/mobile-runner",
+      "url": "https://github.com/nassim-arifette/mobile-runner",
+      "source": "GitHub",
+      "stars": 844,
+      "language": "Rust",
+      "desc": "Run Android and iPhone side by side on your own computer. Tap them yourself or let your AI agent test your app on both."
+    },
+    {
+      "title": "xsser/agx",
+      "url": "https://github.com/xsser/agx",
+      "source": "GitHub",
+      "stars": 841,
+      "language": "Python",
+      "desc": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI."
+    },
+    {
+      "title": "UCSC-VLAA/OpenEmbed",
+      "url": "https://github.com/UCSC-VLAA/OpenEmbed",
+      "source": "GitHub",
+      "stars": 73,
+      "language": "Python",
+      "desc": "OpenEmbed: frontier multimodal embedding models (0.8B to 9B) with open data, code, and weights"
+    },
+    {
+      "title": "sumleo/awesome-astra-side-channel",
+      "url": "https://github.com/sumleo/awesome-astra-side-channel",
+      "source": "GitHub",
+      "stars": 22,
+      "language": "Python",
+      "desc": "What it never saw or heard, the model inferred. GPT-6.3 Astra side-channel tests across video, audio and images: handwriting from pen motion, typing from key sounds, lip reading, pixelated text. Original posts, caveats and failed replications. 侧信道测评合集"
+    },
+    {
+      "title": "NeuroPlato/NeuroPlato",
+      "url": "https://github.com/NeuroPlato/NeuroPlato",
+      "source": "GitHub",
+      "stars": 22,
+      "language": "Python",
+      "desc": "NeuroPlato: a foundation model of visual brain activity across modalities and species"
+    }
+  ]
+}
