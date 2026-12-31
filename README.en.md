@@ -145,4 +145,4 @@ It needs Python 3.11 (the workflow's version; the commands above were checked on
 | [Old-format&nbsp;issues](daily/) | 23 markdown issues from 2026-06-13 – 07-05 (when a credit-based search service did the collecting) |
 | [ai-daily-trends](https://github.com/MoriochoRadio/ai-daily-trends) | Another collecting site started on the same day (GitHub Trending · Hacker News · Reddit and more) |
 
-<sub>Sources: HackerNews (Algolia search API) · arXiv API · GitHub Search API · Summaries: OpenRouter free models · Font: Pretendard<br>The Korean sentences are summaries written by an AI model and can differ from the source; point and comment counts are as of collection time.</sub>
+<sub>Sources: HackerNews (Algolia search API) · arXiv API · GitHub Search API · Summaries: OpenRouter free models · Font: Pretendard · code under the [MIT License](LICENSE) · [third-party terms](THIRD_PARTY_NOTICES.md)<br>The Korean sentences are summaries written by an AI model and can differ from the source; point and comment counts are as of collection time.</sub>

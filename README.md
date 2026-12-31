@@ -145,4 +145,4 @@ Python 3.11(워크플로 기준, 위 명령은 3.12에서 확인)과 PyYAML이 �
 | [옛&nbsp;형식&nbsp;발행물](daily/) | 2026-06-13 ~ 07-05의 마크다운 호 23개 (크레딧을 쓰는 검색 서비스로 모으던 때) |
 | [ai-daily-trends](https://github.com/MoriochoRadio/ai-daily-trends) | 같은 날 만든 다른 수집 사이트 (GitHub Trending · Hacker News · Reddit 등) |
 
-<sub>출처: HackerNews (Algolia 검색 API) · arXiv API · GitHub Search API · 요약: OpenRouter 무료 모델 · 글꼴: Pretendard<br>한국어 문장은 AI 모델이 쓴 요약이라 원문과 다를 수 있고, 추천 · 댓글 수는 모은 때 기준입니다.</sub>
+<sub>출처: HackerNews (Algolia 검색 API) · arXiv API · GitHub Search API · 요약: OpenRouter 무료 모델 · 글꼴: Pretendard · 코드 [MIT License](LICENSE) · [가져온 자료의 조건](THIRD_PARTY_NOTICES.md)<br>한국어 문장은 AI 모델이 쓴 요약이라 원문과 다를 수 있고, 추천 · 댓글 수는 모은 때 기준입니다.</sub>
