@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-31",
+  "generated_at": "2026-12-31T11:48:36+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 5,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "particle-ai/particle-1:free",
+  "summary_attempts": [
+    {
+      "model": "particle-ai/particle-1:free",
+      "outcome": "ok",
+      "served_by": "particle-ai/particle-1:free",
+      "n": 5
+    }
+  ],
+  "trending": [
+    {
+      "title": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX",
+      "url": "https://github.com/colombo-77/trapman",
+      "source": "HackerNews",
+      "points": 190,
+      "comments": 51,
+      "author": "champike",
+      "date": "2026-12-29",
+      "desc": "",
+      "summary_ko": "AI 공격 에이전트를 무한 미끼 함정으로 유인하는 Trapman이 공개돼 공격 패턴 수집과 방어 자동화 가능성을 보여줍니다."
+    },
+    {
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "source": "HackerNews",
+      "points": 114,
+      "comments": 87,
+      "author": "bennydog224",
+      "date": "2026-12-30",
+      "desc": "",
+      "summary_ko": "Claude 5.6이 족보·가계 연구를 차단한다는 주장이 나와 안전 필터의 과도한 제한 논란이 제기됐습니다."
+    },
+    {
+      "title": "Show HN: Chorus Review – multimodal review to solve the code review bottleneck",
+      "url": "https://buildwithchorus.com/review",
+      "source": "HackerNews",
+      "points": 77,
+      "comments": 1,
+      "author": "arielr",
+      "date": "2026-12-29",
+      "desc": "",
+      "summary_ko": "Chorus Review는 멀티모달 리뷰로 코드 리뷰 병목을 줄이려는 시도로, 리뷰 자동화 경쟁이 심화됨을 보여줍니다."
+    },
+    {
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "HackerNews",
+      "points": 45,
+      "comments": 0,
+      "author": "mikemo88",
+      "date": "2026-12-29",
+      "desc": "",
+      "summary_ko": "bcrypt 개발자 니엘스 프로보스가 허니팟과 AI 에이전트, 실패 시나리오 설계에 대한 통찰을 공유했습니다."
+    },
+    {
+      "title": "Ask HN: How has your attention span changed in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51119725",
+      "source": "HackerNews",
+      "points": 38,
+      "comments": 43,
+      "author": "sundar_p",
+      "date": "2026-12-30",
+      "desc": "",
+      "summary_ko": "2026년 개발자들의 주의력 변화를 묻는 Ask HN 스레드가 화제로, AI 시대 집중력 관리가 새 이슈로 부상했습니다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Elastic Unified-Memory Co-Packing: Bidirectional KV-Sandbox Slab Swapping and Lifecycle-Aware Admission for Local AI Agent Fleets",
+      "url": "https://arxiv.org/pdf/2612.47674v1",
+      "source": "ArXiv",
+      "authors": "Avinash Patnala, Sai Srinivas Somarouthu, Reetu Singh",
+      "date": "2026-12-30",
+      "desc": "Single-node unified-memory workstations such as NVIDIA DGX Spark (121 GiB) remove the PCIe wall between CPU and GPU, making it practical to co-locate an open-weights LLM with dozens or hundreds of stateful AI agent sandboxes. Yet stock engines still pin a static host KV cache poo"
+    },
+    {
+      "title": "SLMesh Guard: A Small-Model Security Gateway for AI Agents, With a Study of Prompt-Injection Detection on Tool Calls",
+      "url": "https://arxiv.org/pdf/2612.47444v1",
+      "source": "ArXiv",
+      "authors": "Vivek Kumar Singh",
+      "date": "2026-12-29",
+      "desc": "AI agents read untrusted content and call tools, so hidden text can turn an agent against its user. We present SLMesh Guard, an open gateway that a developer adopts by changing one base URL. It masks data, checks four stages of an agent's work with small CPU classifiers and rules"
+    },
+    {
+      "title": "One Trajectory, Whole-Body Control",
+      "url": "https://arxiv.org/pdf/2612.47406v1",
+      "source": "ArXiv",
+      "authors": "Zhongxiang Lei, Jinyan Liu, Xuesong Li",
+      "date": "2026-12-29",
+      "desc": "AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the motions studied, one timed XYZ path for a wrist or ankle suffices. The agent gives the path in the initial upright "
+    },
+    {
+      "title": "Machine Studying",
+      "url": "https://arxiv.org/pdf/2612.47254v1",
+      "source": "ArXiv",
+      "authors": "Jacob Xiaochen Li, Rick Battle, Omar Khattab",
+      "date": "2026-12-29",
+      "desc": "We introduce Machine Studying, a problem in which an AI agent prepares to work in a novel domain using nothing but a raw corpus, and is then tested open-book. Agents can always use inference scaling to turn more compute into higher accuracy, so we define their expertise as how ef"
+    },
+    {
+      "title": "Aligned by Default, Divergent on Request:Human LLM Judgments of Social Touch for Embodied AI",
+      "url": "https://arxiv.org/pdf/2612.46877v1",
+      "source": "ArXiv",
+      "authors": "Hiroki Ishizuka, Chiaki Ishiguro",
+      "date": "2026-12-29",
+      "desc": "Embodied AI agents must decide when and how to touch people. An explicit request for touch expresses a person's preference but does not make every form of touch appropriate. We investigated whether large language models (LLMs) adjust their social touch judgments in response to su"
+    },
+    {
+      "title": "Discovering explicit mechanics formulations with agentic AI",
+      "url": "https://arxiv.org/pdf/2612.46805v1",
+      "source": "ArXiv",
+      "authors": "Chang Sun, Zhaoyang Hu, Daijun Hu",
+      "date": "2026-12-29",
+      "desc": "Discovering explicit formulations in mechanics requires determining which physical mechanisms govern a response and how to represent their interactions mathematically. This work investigates whether artificial intelligence (AI) agents can undertake these scientific tasks across e"
+    },
+    {
+      "title": "DrugArc: Evaluating AI Agents from Scientific Investigation to Drug Development Decisions",
+      "url": "https://arxiv.org/pdf/2612.46573v1",
+      "source": "ArXiv",
+      "authors": "Ryan Kim, Euijong Jung, Sang Lee",
+      "date": "2026-12-29",
+      "desc": "Drug development objectives define which scientific questions must be answered and what evidence can support the next research action. We introduce DrugArc, an oncology-led benchmark of 191 research tasks spanning seven areas of therapeutic discovery and development. Tasks requir"
+    },
+    {
+      "title": "Benchmarks, Skills and Workflows: Agentic AI for Materials Simulations",
+      "url": "https://arxiv.org/pdf/2612.47202v1",
+      "source": "ArXiv",
+      "authors": "Guoyuan Liu, Aleksandr Poliukhin, Junfeng Qiao",
+      "date": "2026-12-29",
+      "desc": "Artificial intelligence (AI) agents can now autonomously perform tasks of varying complexity, from advanced software engineering tasks to frontier mathematical problems. We assess the capabilities needed in computational condensed-matter physics and materials science, with the go"
+    }
+  ],
+  "tools": [
+    {
+      "title": "Taichu-AI/ZDTaichu5.1-4B",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "source": "GitHub",
+      "stars": 3382,
+      "language": "Python",
+      "desc": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action"
+    },
+    {
+      "title": "DeadInternetStudios/wet-pixels",
+      "url": "https://github.com/DeadInternetStudios/wet-pixels",
+      "source": "GitHub",
+      "stars": 2213,
+      "language": "Python",
+      "desc": "Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot."
+    },
+    {
+      "title": "colombo-77/Trapman",
+      "url": "https://github.com/colombo-77/Trapman",
+      "source": "GitHub",
+      "stars": 854,
+      "language": "JavaScript",
+      "desc": "Endless honeypot maze for AI attack agents"
+    },
+    {
+      "title": "yizhangagi/PITA",
+      "url": "https://github.com/yizhangagi/PITA",
+      "source": "GitHub",
+      "stars": 105,
+      "language": "",
+      "desc": "PITA: Unified Multimodal Flow Modeling in Raw Pixel Space"
+    },
+    {
+      "title": "OpenGWM/GWM-Elysium",
+      "url": "https://github.com/OpenGWM/GWM-Elysium",
+      "source": "GitHub",
+      "stars": 83,
+      "language": "Python",
+      "desc": "Official repository for GWM-Elysium-v1: An Agent-Driven Real-Time Streaming Interactive World Model (SII-OpenGWM Elysium Team)."
+    },
+    {
+      "title": "lyf0801/RGBT-ZeroShot-Bench",
+      "url": "https://github.com/lyf0801/RGBT-ZeroShot-Bench",
+      "source": "GitHub",
+      "stars": 38,
+      "language": "Python",
+      "desc": "Benchmarking Zero-Shot RGB-Thermal Visual Grounding with Multimodal Large Language Models"
+    },
+    {
+      "title": "SergiuDeveloper/OpenAristotle",
+      "url": "https://github.com/SergiuDeveloper/OpenAristotle",
+      "source": "GitHub",
+      "stars": 25,
+      "language": "Prolog",
+      "desc": "Verifiable AI reasoning: an open knowledge base of logical facts from Wikipedia. Every answer is derived by a logic engine and traced to its source. Prolog, API + MCP."
+    },
+    {
+      "title": "umitunc/gemini-best-practice-skills",
+      "url": "https://github.com/umitunc/gemini-best-practice-skills",
+      "source": "GitHub",
+      "stars": 23,
+      "language": "Python",
+      "desc": "Complete 2026 Gemini & Google Antigravity Constitution, Token-Optimal Model Router, Deterministic Hooks, and 16 Production Agent Skills (Engineering, UI/Motion, 3D/CAD, Game/VR, Music/Audio, Video & Art)."
+    }
+  ]
+}
