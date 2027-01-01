@@ -1,0 +1,216 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:47:40+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 3,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "particle-ai/particle-1:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "outcome": "empty",
+      "finish": "length"
+    },
+    {
+      "model": "nvidia/nemotron-3.5-super-vl:free",
+      "outcome": "empty",
+      "finish": "length"
+    },
+    {
+      "model": "nvidia/nemotron-3.5-lightning:free",
+      "outcome": "empty",
+      "finish": "length"
+    },
+    {
+      "model": "particle-ai/particle-1:free",
+      "outcome": "ok",
+      "served_by": "particle-ai/particle-1:free",
+      "n": 3
+    }
+  ],
+  "trending": [
+    {
+      "title": "Claude 5.6 now bans genealogical research?",
+      "url": "https://imgur.com/a/3YQon9a",
+      "source": "HackerNews",
+      "points": 124,
+      "comments": 91,
+      "author": "bennydog224",
+      "date": "2026-12-30",
+      "desc": "",
+      "summary_ko": "클로드 5.6이 족보·가계 조사 요청을 차단한다는 주장이 나와, AI의 연구 범위 제한과 개인정보 정책 논란이 커지고 있다."
+    },
+    {
+      "title": "Ask HN: How has your attention span changed in 2026?",
+      "url": "https://news.ycombinator.com/item?id=51119725",
+      "source": "HackerNews",
+      "points": 55,
+      "comments": 60,
+      "author": "sundar_p",
+      "date": "2026-12-30",
+      "desc": "",
+      "summary_ko": "해커뉴스에서 2026년 들어 집중력이 어떻게 변했는지 묻는 토론이 열려, AI 시대 인지 변화에 대한 개발자 경험이 공유되고 있다."
+    },
+    {
+      "title": "Show HN: Raxis – I rebuilt PyTorch's core to understand how it works",
+      "url": "https://github.com/pgmesa/raxis",
+      "source": "HackerNews",
+      "points": 48,
+      "comments": 2,
+      "author": "pgmesa",
+      "date": "2026-12-30",
+      "desc": "",
+      "summary_ko": "파이토치 핵심을 직접 재구현한 Raxis가 공개돼, 프레임워크 내부 동작을 학습하려는 개발자들에게 유용한 참고 자료가 되고 있다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
+      "url": "https://arxiv.org/pdf/2612.49532v1",
+      "source": "ArXiv",
+      "authors": "Suhaas Garre, Sushant Mehta, Edwin Chen",
+      "date": "2026-12-31",
+      "desc": "We introduce Newtonometry, a benchmark of 41 applied-science tasks, from engineering and chemistry to economics, written by practicing scientists and engineers. Each task pairs a request with a folder of files such as data, drawings, code, and emails, and in most of the folders s"
+    },
+    {
+      "title": "AI Agents for Chemical Process Safety: Incident and Enforcement Analysis",
+      "url": "https://arxiv.org/pdf/2612.49463v1",
+      "source": "ArXiv",
+      "authors": "Yichen Wang",
+      "date": "2026-12-30",
+      "desc": "Analyzing incidents and enforcement actions in chemical manufacturing requires engineers to extract evidence from investigation reports, recommendations, regulations and inspection records. Manual review is laborious, and differences in terminology and filing practices can obscur"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/pdf/2612.49247v1",
+      "source": "ArXiv",
+      "authors": "Mir Arshad Ali Talpur",
+      "date": "2026-12-30",
+      "desc": "Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the agents (AI Act Art. 14), and"
+    },
+    {
+      "title": "Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions",
+      "url": "https://arxiv.org/pdf/2612.49042v1",
+      "source": "ArXiv",
+      "authors": "Zihan Chen, Di Zhu, Zixuan Li",
+      "date": "2026-12-30",
+      "desc": "AI agents built on large language models (LLMs) stop to ask clarifying questions when a request is underspecified. Often the question is a multiple-choice menu. The agent writes the options itself, usually puts its favourite first, and may mark it as recommended. So is the agent "
+    },
+    {
+      "title": "AI Agents Replacing Human Players: Application in Game Balancing",
+      "url": "https://arxiv.org/pdf/2612.48927v1",
+      "source": "ArXiv",
+      "authors": "Carlos J. Costa, Manuela Aparicio, Joao Tiago Aparicio",
+      "date": "2026-12-30",
+      "desc": "Testing a game's difficulty with human players is slow and must be repeated after each change. We investigate whether an artificial agent can stand in for a human player when balancing a game. We build one small agent that plays any game exposed through a simple adapter and apply"
+    },
+    {
+      "title": "FidOpt: A frictionless research exchange for biomedical imaging",
+      "url": "https://arxiv.org/pdf/2612.48856v1",
+      "source": "ArXiv",
+      "authors": "Valentin Boussot, Matthew McCormick",
+      "date": "2026-12-30",
+      "desc": "To compare a new method with the state of the art in biomedical image analysis, researchers gather datasets, write a unique preprocessing pipeline, pick splits, reimplement metrics and generate baselines. Every paper does this again, and a little differently: of the 111 papers on"
+    },
+    {
+      "title": "Self-evolving AI agents acquire and transfer experimental know-how",
+      "url": "https://arxiv.org/pdf/2612.48797v1",
+      "source": "ArXiv",
+      "authors": "Kailu Zhou, Abdur-Raheem Al-Hallak, Logan Sundaram",
+      "date": "2026-12-30",
+      "desc": "Scientific discovery hinges on scientific knowledge and on experimental know-how, the practical judgment that makes apparatus deliver a result. Know-how is largely tacit and travels with people, so it accumulates slowly and spreads poorly. Artificial-intelligence agents now run e"
+    },
+    {
+      "title": "Scaling Laws for Evaluation Ambiguity in AI Control",
+      "url": "https://arxiv.org/pdf/2612.48776v1",
+      "source": "ArXiv",
+      "authors": "Cheng-You Ho",
+      "date": "2026-12-30",
+      "desc": "AI control studies how to use AI agents safely when we cannot fully trust them. Typically, a monitor scores each proposed action for signs of harm, and a supervisor selects a few of them for a trusted reviewer to audit. With a limited audit budget and potentially many harmful act"
+    }
+  ],
+  "tools": [
+    {
+      "title": "future-agi/omega",
+      "url": "https://github.com/future-agi/omega",
+      "source": "GitHub",
+      "stars": 8443,
+      "language": "TypeScript",
+      "desc": "Next-generation open-source framework for long-running, self-improving autonomous AI agents and agent teams (Apache-2.0)"
+    },
+    {
+      "title": "sai2fast/zword",
+      "url": "https://github.com/sai2fast/zword",
+      "source": "GitHub",
+      "stars": 7476,
+      "language": "Rust",
+      "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
+    },
+    {
+      "title": "PycKamil/skyfall",
+      "url": "https://github.com/PycKamil/skyfall",
+      "source": "GitHub",
+      "stars": 3443,
+      "language": "Swift",
+      "desc": "A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud."
+    },
+    {
+      "title": "corpdock-ai/corpdock",
+      "url": "https://github.com/corpdock-ai/corpdock",
+      "source": "GitHub",
+      "stars": 1030,
+      "language": "TypeScript",
+      "desc": "CorpDock (企坞) — 面向中小企业的轻量开源企业级 AI Agent 工作台｜2C4G 单机 Docker 3分钟部署 · 飞书/钉钉/企微三端融合 · 多模型/Ollama · 79% KV缓存 · 10接口可插拔 · 通用HITL审批 | Self-Hosted Enterprise AI Agent"
+    },
+    {
+      "title": "arkady7173/google-genkit",
+      "url": "https://github.com/arkady7173/google-genkit",
+      "source": "GitHub",
+      "stars": 588,
+      "language": "Rust",
+      "desc": "Google Genkit is an open source AI framework for building generative app flows. Supports TypeScript and Go SDKs, plugin model providers and local dev UI on Windows."
+    },
+    {
+      "title": "luo0207/PreciseGen",
+      "url": "https://github.com/luo0207/PreciseGen",
+      "source": "GitHub",
+      "stars": 27,
+      "language": "Python",
+      "desc": "PreciseGen: Enabling Precise Image Generation and Editing in Unified Multimodal Models"
+    },
+    {
+      "title": "clarkhjc/qllama",
+      "url": "https://github.com/clarkhjc/qllama",
+      "source": "GitHub",
+      "stars": 24,
+      "language": "C++",
+      "desc": "A local LLM chat client for macOS built with Qt 6 and llama.cpp: streaming Markdown, KV-cache reuse, multimodal input, multi-session management and model downloads."
+    },
+    {
+      "title": "Code2Bioinformatics/LLM2Bio",
+      "url": "https://github.com/Code2Bioinformatics/LLM2Bio",
+      "source": "GitHub",
+      "stars": 23,
+      "language": "Python",
+      "desc": "LLM2Bio evaluates a general-purpose multimodal model on 38 tasks in spatiotemporal transcriptomics and single-cell biology. Explore task inputs, model predictions and comparisons with traditional methods."
+    }
+  ]
+}
