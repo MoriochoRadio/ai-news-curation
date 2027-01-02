@@ -1,0 +1,212 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:43:36+09:00",
+  "topics": [
+    "AI agents",
+    "LLM reasoning",
+    "multimodal models",
+    "open source AI",
+    "Rust in AI tooling",
+    "AI safety"
+  ],
+  "topic_labels": {
+    "AI agents": "AI 에이전트",
+    "LLM reasoning": "LLM 추론",
+    "multimodal models": "멀티모달 모델",
+    "open source AI": "오픈소스 AI",
+    "Rust in AI tooling": "AI 도구의 Rust",
+    "AI safety": "AI 안전성"
+  },
+  "counts": {
+    "trending": 4,
+    "papers": 8,
+    "tools": 8
+  },
+  "summary_model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+  "summary_attempts": [
+    {
+      "model": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "outcome": "ok",
+      "served_by": "nvidia/nemotron-3-ultra-550b-a55b:free",
+      "n": 4
+    }
+  ],
+  "trending": [
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "source": "HackerNews",
+      "points": 302,
+      "comments": 275,
+      "author": "newswangerd",
+      "date": "2027-01-01",
+      "desc": "",
+      "summary_ko": "HN 사용자들이 AI 종속을 피하기 위해 어떤 도구를 쓰는지 묻고 있어, 멀티벤더 전략 수립에 참고할 만하다."
+    },
+    {
+      "title": "Show HN: PhotoBomb3D – Print any image and fold it into a 3D cube",
+      "url": "https://henrygetz.github.io/PhotoBomb3D/",
+      "source": "HackerNews",
+      "points": 54,
+      "comments": 5,
+      "author": "photofold3d",
+      "date": "2027-01-01",
+      "desc": "",
+      "summary_ko": "PhotoBomb3D는 이미지를 출력해 3D 큐브로 접을 수 있게 해, 간단한 종이 공예로 3D 시각화를 가능케 한다."
+    },
+    {
+      "title": "Claude fraud modules use prompt injection to deter agents from doing writeups",
+      "url": "https://news.ycombinator.com/item?id=51153304",
+      "source": "HackerNews",
+      "points": 26,
+      "comments": 5,
+      "author": "msp26",
+      "date": "2027-01-01",
+      "desc": "",
+      "summary_ko": "Claude의 사기 방지 모듈이 프롬프트 인젝션으로 에이전트의 작성 행위를 차단해, 모델 오용을 줄이는 보안 기법을 보여준다."
+    },
+    {
+      "title": "From Requests to Programs: Agent-Aware Scheduling in vLLM-Router",
+      "url": "https://vllm.ai/blog/2026-12-28-vllm-router-agent-aware-scheduling",
+      "source": "HackerNews",
+      "points": 17,
+      "comments": 0,
+      "author": "gmays",
+      "date": "2027-01-01",
+      "desc": "",
+      "summary_ko": "vLLM-Router가 요청을 프로그램 단위로 인식해 에이전트 스케줄링을 최적화, LLM 추론 효율을 높이는 연구다."
+    }
+  ],
+  "papers": [
+    {
+      "title": "A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives",
+      "url": "https://arxiv.org/pdf/2612.51111v1",
+      "source": "ArXiv",
+      "authors": "Hung-Nghiep Tran",
+      "date": "2026-12-31",
+      "desc": "People and AI agents can keep supplying one another with a false answer long after its original source is withdrawn. We develop a statistical framework for studying when such errors lead to systemic knowledge collapse, defined as uninterrupted majority endorsement of specified fa"
+    },
+    {
+      "title": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "url": "https://arxiv.org/pdf/2612.51073v1",
+      "source": "ArXiv",
+      "authors": "Zheng Jiang, Fang Niu, Deyao Hong",
+      "date": "2026-12-31",
+      "desc": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable "
+    },
+    {
+      "title": "Peacodec: Automatic Compressor Discovery with AI",
+      "url": "https://arxiv.org/pdf/2612.51042v1",
+      "source": "ArXiv",
+      "authors": "Dongyin Hu, Mingmin Zhao",
+      "date": "2026-12-31",
+      "desc": "Scalable learning for AI and sensing poses new challenges for efficient storage and transfer that existing approaches fail to fully address. We present Peacodec, an open-source tool with which AI agents automatically discover compressors. Provided with representative data from a "
+    },
+    {
+      "title": "FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?",
+      "url": "https://arxiv.org/pdf/2612.50532v1",
+      "source": "ArXiv",
+      "authors": "Yiru Dong, ChengLin Dai, Jihuan Shang",
+      "date": "2026-12-31",
+      "desc": "Alexander Fleming won a Nobel Prize for discovering penicillin after shifting his focus from bacteria to the mold that killed them. We call discovery beyond the original task ExDiscovery. How many such discoveries are AI agents missing as they work on scientific tasks? This quest"
+    },
+    {
+      "title": "Safety $\\times$ Security: AgentS$^2$Range for Evaluating Long-Horizon Cyber Attacks on Agent-based Systems",
+      "url": "https://arxiv.org/pdf/2612.50228v1",
+      "source": "ArXiv",
+      "authors": "Wenjie Xiao, Xinhong Duan, Sicheng He",
+      "date": "2026-12-31",
+      "desc": "The integration of AI agents into information systems introduces attack surfaces where agent safety failures and software vulnerabilities can interact across system components. Existing benchmarks largely evaluate these risks in isolation, leaving their interactions in end-to-end"
+    },
+    {
+      "title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+      "url": "https://arxiv.org/pdf/2612.50030v1",
+      "source": "ArXiv",
+      "authors": "Jeremy Blackburn, Tim Hines, Matthew Koepp",
+      "date": "2026-12-31",
+      "desc": "AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against current compliance evidence and the "
+    },
+    {
+      "title": "Curbing Reward Hacking in AI Agent Swarms Performing Knowledge Work: Evidence From Swarms of up to 100,000 Agents",
+      "url": "https://arxiv.org/pdf/2612.49975v1",
+      "source": "ArXiv",
+      "authors": "Sumer S. Vaid",
+      "date": "2026-12-31",
+      "desc": "AI agents increasingly perform knowledge work in swarms that build on a shared record of accepted work. One reward hack, defined as a submission that passes by exploiting a grading flaw, can reach thousands of agents. Five experiments, four preregistered, provide evidence that re"
+    },
+    {
+      "title": "InterReason: Sharing and Shaping Situated Reasoning with AR Agents",
+      "url": "https://arxiv.org/pdf/2612.49956v1",
+      "source": "ArXiv",
+      "authors": "Chenfei Zhu, Bingyi Liu, Xiyun Hu",
+      "date": "2026-12-31",
+      "desc": "Wearable AI agents increasingly support reasoning-intensive physical tasks, in which task reasoning is tightly coupled with inspecting and interpreting an evolving environment. Yet interaction with these agents remains largely centered on their outputs or communicated cues, offer"
+    }
+  ],
+  "tools": [
+    {
+      "title": "yetone/alma",
+      "url": "https://github.com/yetone/alma",
+      "source": "GitHub",
+      "stars": 8608,
+      "language": "Go",
+      "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
+    },
+    {
+      "title": "HyunSeob/droidpod",
+      "url": "https://github.com/HyunSeob/droidpod",
+      "source": "GitHub",
+      "stars": 1271,
+      "language": "Java",
+      "desc": "Give your AI agent a real phone. Turn a spare Android into a remote MCP server — one APK, no PC, no root."
+    },
+    {
+      "title": "clipy-recorder/video-to-markdown",
+      "url": "https://github.com/clipy-recorder/video-to-markdown",
+      "source": "GitHub",
+      "stars": 1216,
+      "language": "Shell",
+      "desc": "Convert video to Markdown for AI agents: YouTube to Markdown, Loom or MP4, with a timestamped transcript, key moments and screenshots. Open source, no account."
+    },
+    {
+      "title": "bubugx/lumo",
+      "url": "https://github.com/bubugx/lumo",
+      "source": "GitHub",
+      "stars": 1046,
+      "language": "TypeScript",
+      "desc": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署"
+    },
+    {
+      "title": "openindo/openindo.com",
+      "url": "https://github.com/openindo/openindo.com",
+      "source": "GitHub",
+      "stars": 845,
+      "language": "JavaScript",
+      "desc": "Free developer domains (.indo.dev), Anycast DNS, Custom NS, RDAP/WHOIS, MCP for AI agents & 259+ free tiers. Powered by indo.domains."
+    },
+    {
+      "title": "toyxyz/Anime-Character-AI-Guide",
+      "url": "https://github.com/toyxyz/Anime-Character-AI-Guide",
+      "source": "GitHub",
+      "stars": 833,
+      "language": "HTML",
+      "desc": "A 3D anime character modelling guide and Face Lab fitting toolkit for AI agents."
+    },
+    {
+      "title": "thisis-Blake/gguf-cassette",
+      "url": "https://github.com/thisis-Blake/gguf-cassette",
+      "source": "GitHub",
+      "stars": 22,
+      "language": "Python",
+      "desc": "Reversible 34MB expert-slot binary patches for quantized MoE GGUF models - zero serving overhead in stock llama.cpp, with a live per-request router dial."
+    },
+    {
+      "title": "GaryChen21/unbloat",
+      "url": "https://github.com/GaryChen21/unbloat",
+      "source": "GitHub",
+      "stars": 20,
+      "language": "Python",
+      "desc": "Fold your AI context window like origami: 68-88% fewer input tokens, zero lost lines, 100% full reasoning, 5-minute prompt-cache aware. Universal Agent Skill + MCP + CLI."
+    }
+  ]
+}
